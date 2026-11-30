@@ -1,0 +1,1498 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="assets/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png" />
+    <meta name="theme-color" content="#fbf9f4" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#16120d" media="(prefers-color-scheme: dark)" />
+    <title>Linha do Tempo — de Adão e Eva até hoje — A Linha da Fé</title>
+    <meta name="description" content="A linha do tempo da fé, de Adão e Eva até hoje: os patriarcas, o Êxodo, reis e profetas, o centro em Cristo, a Igreja pelos séculos, a fé que cruza o Atlântico até o Brasil — e o marcador «Você está aqui», onde a história chega a você." />
+    <link rel="canonical" href="https://linhadafe.com/linha-do-tempo" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --bg: #fbf9f4;
+        --surface: #ffffff;
+        --surface-2: #f3eee2;
+        --ink: #282219;
+        --ink-soft: #5d5342;
+        --line: #ddd2ba;
+        --wine: #7c1d2e;
+        --wine-soft: #f7e8ea;
+        --gold: #a07d1c;
+        --gold-soft: #f5edd3;
+        --shadow: 0 1px 3px rgba(60, 45, 10, .10), 0 8px 24px rgba(60, 45, 10, .06);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #16120d;
+          --surface: #211b14;
+          --surface-2: #2a2318;
+          --ink: #ece3d0;
+          --ink-soft: #b3a78d;
+          --line: #453a28;
+          --wine: #d98a97;
+          --wine-soft: #38222a;
+          --gold: #d3ab4a;
+          --gold-soft: #38300f;
+          --shadow: 0 1px 3px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3);
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Source Sans 3", system-ui, sans-serif;
+        line-height: 1.55;
+      }
+      h1, h2, h3, .serif { font-family: "EB Garamond", Georgia, serif; }
+      a { color: var(--wine); }
+      img { max-width: 100%; display: block; }
+      .wrap { max-width: 1060px; margin: 0 auto; padding: 0 20px; }
+
+      /* ---------- nav: barra fina + indice lateral recolhivel ---------- */
+      nav.topo {
+        position: sticky; top: 0; z-index: 60;
+        background: var(--bg);
+        border-bottom: 1px solid var(--line);
+      }
+      .barra {
+        max-width: 1060px; margin: 0 auto; padding: 7px 20px;
+        display: flex; align-items: center; gap: 10px;
+      }
+      summary.nav-toggle {
+        display: inline-flex; align-items: center; gap: 9px;
+        background: var(--wine); color: #fff; border: none; cursor: pointer;
+        font-family: inherit; font-weight: 700; font-size: .95rem;
+        padding: 8px 16px; border-radius: 999px; white-space: nowrap;
+        list-style: none; user-select: none;
+      }
+      summary.nav-toggle::-webkit-details-marker { display: none; }
+      details.indice[open ] summary.nav-toggle { filter: brightness(1.1); }
+      @media (prefers-color-scheme: dark) { .nav-toggle { color: #1c1216; } }
+      .nav-toggle .icone { font-size: 1.05rem; line-height: 1; }
+      .nav-toggle:hover { filter: brightness(1.08); }
+      .barra-atalhos { display: flex; align-items: center; gap: 2px; flex-wrap: wrap; flex: 1 1 auto; min-width: 0; }
+      .barra-atalhos a {
+        text-decoration: none; color: var(--ink-soft);
+        font-size: .88rem; font-weight: 600;
+        padding: 6px 11px; border-radius: 999px; white-space: nowrap;
+      }
+      .barra-atalhos a:hover { background: var(--surface-2); color: var(--wine); }
+      .barra .espaco { flex: 1; }
+      .barra-nota { font-size: .82rem; color: var(--ink-soft); font-style: italic; white-space: nowrap; }
+      @media (max-width: 860px) { .barra-nota { display: none; } }
+      /* Em telas estreitas, a barra vira uma faixa de rolagem horizontal:
+         todos os atalhos ficam alcancaveis por deslize, e o desvanecer
+         na borda direita indica que a faixa continua. */
+      @media (max-width: 620px) {
+        .barra-atalhos {
+          flex-wrap: nowrap; overflow-x: auto; overflow-y: hidden;
+          scrollbar-width: none; -webkit-overflow-scrolling: touch;
+          -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 30px), transparent);
+          mask-image: linear-gradient(to right, #000 calc(100% - 30px), transparent);
+        }
+        .barra-atalhos::-webkit-scrollbar { display: none; }
+        .barra-atalhos a { flex: 0 0 auto; }
+      }
+      @media (max-width: 430px) { .barra-atalhos a { padding: 6px 9px; font-size: .84rem; } }
+
+      /* painel lateral do indice (details: fechado, sai da arvore) */
+      details.indice { position: relative; }
+      details.indice:not([open]) .painel { display: none; }
+      details.grupo:not([open]) .grupo-links { display: none; }
+      .painel {
+        position: fixed; top: 0; left: 0; bottom: 0; z-index: 70;
+        width: min(330px, 88vw);
+        background: var(--surface);
+        border-right: 1px solid var(--line);
+        box-shadow: 12px 0 32px rgba(40, 30, 5, .22);
+        display: flex; flex-direction: column;
+      }
+      .nav-grupos { overflow-y: auto; padding: 8px 14px 28px; flex: 1; overscroll-behavior: contain; }
+      .grupo { border-bottom: 1px dashed var(--line); padding: 6px 0 10px; }
+      .grupo:last-child { border-bottom: none; }
+      summary.grupo-rotulo {
+        display: flex; align-items: center; justify-content: space-between; gap: 8px;
+        width: 100%; cursor: pointer; text-align: left;
+        font-family: inherit; font-size: .74rem; letter-spacing: .09em; text-transform: uppercase;
+        color: var(--gold); font-weight: 700; padding: 8px 6px 6px;
+        list-style: none; user-select: none;
+      }
+      summary.grupo-rotulo::-webkit-details-marker { display: none; }
+      summary.grupo-rotulo .grupo-seta { font-size: .72rem; transition: transform .15s ease; }
+      details.grupo:not([open ]) summary.grupo-rotulo .grupo-seta { transform: rotate(-90deg); }
+      .grupo-links { display: flex; flex-direction: column; gap: 1px; align-items: stretch; }
+      nav.topo .grupo-links a {
+        text-decoration: none; color: var(--ink-soft);
+        font-size: .94rem; font-weight: 600;
+        padding: 7px 10px; border-radius: 6px; white-space: normal; line-height: 1.35;
+        display: block;
+      }
+      nav.topo .grupo-links a:hover { background: var(--surface-2); color: var(--wine); }
+      nav.topo .grupo-links a.destaque { color: var(--wine); background: var(--wine-soft); }
+      nav.topo .grupo-links a.original { color: var(--wine); background: var(--wine-soft); font-weight: 700; }
+      .grupo-futuro { opacity: .66; }
+      .grupo-futuro summary.grupo-rotulo { color: var(--ink-soft); }
+      nav.topo .em-breve {
+        color: var(--ink-soft); font-size: .9rem; font-weight: 600;
+        padding: 6px 10px; white-space: normal; font-style: italic; display: block; line-height: 1.35;
+      }
+      @media (prefers-reduced-motion: reduce) { summary.grupo-rotulo .grupo-seta { transition: none; } }
+
+      /* ---------- hero ---------- */
+      header.hero { padding: 44px 0 8px; text-align: center; }
+      header.hero .cruz { color: var(--gold); font-size: 1.6rem; line-height: 1; }
+      header.hero h1 { font-size: clamp(2.6rem, 7vw, 4.2rem); margin: 6px 0 2px; font-weight: 600; letter-spacing: .01em; }
+      header.hero .sub { font-family: "EB Garamond", Georgia, serif; font-style: italic; font-size: clamp(1.15rem, 3vw, 1.45rem); color: var(--wine); margin: 0 0 18px; }
+      header.hero p.intro { max-width: 720px; margin: 0 auto; color: var(--ink-soft); font-size: 1.05rem; }
+      figure.hero-img { margin: 30px auto 0; max-width: 900px; }
+      figure.hero-img img { border-radius: 6px; box-shadow: var(--shadow); width: 100%; }
+      figcaption { font-size: .85rem; color: var(--ink-soft); font-style: italic; margin-top: 8px; text-align: center; }
+
+      /* ---------- sections ---------- */
+      section { padding: 40px 0 8px; scroll-margin-top: 72px; }
+      .sec-head { border-bottom: 2px solid var(--gold); padding-bottom: 8px; margin-bottom: 22px; }
+      .sec-head h2 { font-size: clamp(1.7rem, 4.5vw, 2.3rem); margin: 0; font-weight: 600; }
+      .sec-head p { margin: 4px 0 0; color: var(--ink-soft); }
+
+      /* ---------- consulta rápida ---------- */
+      table.consulta { width: 100%; border-collapse: collapse; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; box-shadow: var(--shadow); }
+      table.consulta th {
+        text-align: left; font-size: .78rem; letter-spacing: .08em; text-transform: uppercase;
+        color: var(--ink-soft); background: var(--surface-2); padding: 10px 14px; border-bottom: 1px solid var(--line);
+      }
+      table.consulta td { padding: 9px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
+      table.consulta tr:last-child td { border-bottom: none; }
+      table.consulta td.quem { font-family: "EB Garamond", Georgia, serif; font-size: 1.12rem; font-weight: 600; white-space: nowrap; }
+      table.consulta td.quem a { text-decoration: none; }
+      table.consulta td.quem a:hover { text-decoration: underline; }
+      table.consulta td.epoca { color: var(--gold); font-weight: 600; white-space: nowrap; font-size: .92rem; }
+      table.consulta td.porque { color: var(--ink-soft); }
+
+      /* ---------- eras ---------- */
+      .era { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 18px 20px 10px; margin-bottom: 16px; box-shadow: var(--shadow); }
+      .era h3 { margin: 0; font-size: 1.35rem; font-weight: 600; }
+      .era h3 span { color: var(--gold); font-size: 1.02rem; font-family: "Source Sans 3", sans-serif; font-weight: 600; margin-left: 8px; }
+      .era ul { list-style: none; margin: 10px 0 8px; padding: 0; }
+      .era li { display: flex; gap: 12px; padding: 7px 0; border-top: 1px dashed var(--line); flex-wrap: wrap; }
+      .era li:first-child { border-top: none; }
+      .era .marco { flex: 1 1 260px; }
+      .era .quem { flex: 0 1 240px; font-weight: 600; }
+      .era .quem a { text-decoration: none; }
+      .era .quem a:hover { text-decoration: underline; }
+      .era .onde { flex: 0 1 180px; color: var(--ink-soft); font-style: italic; }
+
+      /* ---------- mapa da linha ---------- */
+      .mapa { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+      .mapa a, .mapa span.elo {
+        background: var(--surface); border: 1px solid var(--line); border-radius: 999px;
+        padding: 6px 14px; text-decoration: none; color: var(--ink);
+        font-family: "EB Garamond", Georgia, serif; font-size: 1.05rem; font-weight: 600;
+        box-shadow: var(--shadow);
+      }
+      .mapa a:hover { border-color: var(--gold); color: var(--wine); }
+      .mapa .seta { color: var(--gold); font-weight: 700; }
+
+      /* ---------- linha do tempo ---------- */
+      .tl-nota {
+        background: var(--surface-2); border: 1px solid var(--line); border-radius: 8px;
+        padding: 14px 18px 6px; margin: 0 0 20px; max-width: 860px;
+      }
+      .tl-nota h3 { margin: 0 0 6px; font-size: 1.18rem; font-weight: 600; }
+      .tl-nota p, .tl-nota li { color: var(--ink-soft); }
+      .tl-nota strong { color: var(--ink); }
+      .tl-nota ul { margin: 0 0 8px; padding-left: 20px; }
+      .tl-nota li { margin-bottom: 5px; }
+      .tl-eixo-legenda {
+        display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+        font-size: .8rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase;
+        color: var(--ink-soft); margin: 4px 2px 8px;
+      }
+      .tl-eixo { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 6px; }
+      .tl-eixo span {
+        background: var(--surface); border: 1px solid var(--line); border-radius: 999px;
+        padding: 5px 12px; color: var(--ink); font-size: .92rem; font-weight: 600;
+        box-shadow: var(--shadow); white-space: nowrap;
+      }
+      .tl-eixo .tl-eixo-centro { background: var(--wine); border-color: var(--wine); color: #fff; font-family: "EB Garamond", Georgia, serif; font-size: 1.02rem; }
+      @media (prefers-color-scheme: dark) { .tl-eixo .tl-eixo-centro { color: #1c1216; } }
+      .tl-eixo .tl-eixo-voce { background: var(--gold-soft); border-color: var(--gold); color: var(--ink); }
+      .tl-eixo .seta { background: none; border: none; box-shadow: none; padding: 0; color: var(--gold); font-weight: 700; }
+      .tl-eixo-nota { font-size: .88rem; color: var(--ink-soft); font-style: italic; margin: 0 0 6px; max-width: 860px; }
+      .tl-era { margin-top: 30px; }
+      .tl-era > h3 { font-size: 1.5rem; font-weight: 600; margin: 0; }
+      .tl-era > h3 span { color: var(--gold); font-size: 1rem; font-family: "Source Sans 3", sans-serif; font-weight: 600; margin-left: 8px; }
+      .tl-era-intro { color: var(--ink-soft); margin: 4px 0 6px; max-width: 860px; }
+      .tl-era-intro strong { color: var(--ink); }
+      .tl { list-style: none; margin: 6px 0 4px; padding: 0 0 0 34px; position: relative; }
+      .tl::before { content: ""; position: absolute; left: 10px; top: 8px; bottom: 8px; width: 2px; background: var(--line); }
+      .tl-evento { position: relative; padding: 9px 0 13px; }
+      .tl-evento::before {
+        content: ""; position: absolute; left: -29px; top: 15px;
+        width: 10px; height: 10px; border-radius: 50%;
+        background: var(--surface); border: 2px solid var(--gold);
+      }
+      .tl-data { display: inline-block; font-weight: 700; color: var(--gold); font-size: .9rem; letter-spacing: .02em; }
+      .tl-corpo h4 { margin: 2px 0 4px; font-size: 1.3rem; font-weight: 600; line-height: 1.2; }
+      .tl-corpo h4 a { text-decoration: none; }
+      .tl-corpo h4 a:hover { text-decoration: underline; }
+      .tl-corpo p { margin: 0; color: var(--ink-soft); max-width: 800px; }
+      .tl-corpo p strong { color: var(--ink); }
+      .tl-evento.centro {
+        background: var(--wine-soft); border: 1px solid var(--wine); border-radius: 8px;
+        padding: 14px 16px 16px; margin: 10px 0 6px -12px;
+      }
+      .tl-evento.centro::before { left: -18px; top: 22px; width: 12px; height: 12px; background: var(--wine); border-color: var(--wine); }
+      .tl-evento.centro .tl-data { color: var(--wine); }
+      .tl-evento.centro h4 { font-size: 1.5rem; }
+      .tl-evento.centro p { color: var(--ink); }
+      .tl-evento.voce {
+        background: var(--gold-soft); border: 1px solid var(--gold); border-radius: 8px;
+        padding: 14px 16px 16px; margin: 12px 0 6px -12px;
+      }
+      .tl-evento.voce::before { left: -18px; top: 22px; width: 12px; height: 12px; background: var(--gold); border-color: var(--gold); }
+      @media (prefers-reduced-motion: no-preference) {
+        .tl-evento.voce::before { animation: tl-pulso 2.4s ease-out infinite; }
+        @keyframes tl-pulso {
+          0% { box-shadow: 0 0 0 0 rgba(160, 125, 28, .45); }
+          70% { box-shadow: 0 0 0 10px rgba(160, 125, 28, 0); }
+          100% { box-shadow: 0 0 0 0 rgba(160, 125, 28, 0); }
+        }
+      }
+      .tl-voce-chip {
+        display: inline-block; background: var(--gold); color: #fff; font-weight: 700;
+        font-size: .74rem; letter-spacing: .09em; text-transform: uppercase;
+        border-radius: 999px; padding: 3px 11px; margin-bottom: 6px;
+      }
+      @media (prefers-color-scheme: dark) { .tl-voce-chip { color: #241a05; } }
+      .tl-evento.voce .tl-data { color: var(--ink); }
+      .tl-evento.voce p { color: var(--ink); }
+      .tl-fecho { text-align: center; padding: 30px 0 6px; }
+      .tl-fecho p { max-width: 680px; margin: 0 auto 10px; color: var(--ink-soft); }
+      .tl-fecho .lema { margin-bottom: 6px; }
+
+      /* ---------- continue na linha: convites ao fim de cada pagina ---------- */
+      .continue-linha { margin-top: 36px; border-top: 2px solid var(--gold); padding-top: 16px; }
+      .continue-titulo { font-family: "EB Garamond", Georgia, serif; font-size: 1.45rem; font-weight: 600; color: var(--wine); margin: 0 0 12px; }
+      .continue-grade { display: flex; flex-wrap: wrap; gap: 12px; }
+      .continue-cartao { flex: 1 1 200px; display: block; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 13px 15px; text-decoration: none; box-shadow: var(--shadow); }
+      .continue-cartao:hover { border-color: var(--gold); }
+      .continue-cartao:hover strong { color: var(--wine); }
+      .continue-rotulo { display: block; font-family: "Source Sans 3", sans-serif; font-size: .72rem; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; color: var(--gold); margin-bottom: 5px; }
+      .continue-cartao strong { display: block; font-family: "EB Garamond", Georgia, serif; font-size: 1.18rem; font-weight: 600; line-height: 1.22; color: var(--ink); margin-bottom: 4px; }
+      .continue-gancho { display: block; font-size: .92rem; line-height: 1.42; color: var(--ink-soft); }
+      @media (max-width: 700px) { .continue-cartao { flex-basis: 100%; } }
+
+      /* ---------- verbetes ---------- */
+      article.verbete {
+        display: grid; grid-template-columns: 290px 1fr; gap: 26px;
+        background: var(--surface); border: 1px solid var(--line); border-radius: 8px;
+        padding: 22px; margin-bottom: 20px; box-shadow: var(--shadow);
+        scroll-margin-top: 72px;
+      }
+      article.verbete figure { margin: 0; }
+      article.verbete figure img { border-radius: 5px; width: 100%; height: 100%; object-fit: cover; max-height: 380px; }
+      article.verbete h3 { margin: 0; font-size: 1.75rem; font-weight: 600; line-height: 1.15; }
+      article.verbete .tag { color: var(--wine); font-weight: 600; font-size: .95rem; margin: 3px 0 10px; }
+      article.verbete p { margin: 0 0 10px; color: var(--ink); }
+      article.verbete .img-nota { font-size: .83rem; color: var(--ink-soft); font-style: italic; margin-top: 8px; }
+      article.verbete .link-papas {
+        display: inline-block; margin-top: 6px; background: var(--gold-soft); color: var(--ink);
+        border: 1px solid var(--gold); border-radius: 999px; padding: 6px 14px;
+        text-decoration: none; font-weight: 600; font-size: .92rem;
+      }
+      article.verbete .link-papas:hover { color: var(--wine); }
+
+      /* ---------- o livro: O Barqueiro ---------- */
+      .livro { display: grid; grid-template-columns: 230px 1fr; gap: 26px; background: var(--surface); border: 1px solid var(--gold); border-radius: 8px; padding: 22px; box-shadow: var(--shadow); }
+      .livro figure { margin: 0; }
+      .livro figure img { border-radius: 5px; width: 100%; box-shadow: var(--shadow); }
+      .livro h3 { margin: 0; font-size: 1.9rem; font-weight: 600; line-height: 1.15; }
+      .livro .tag { color: var(--wine); font-weight: 600; font-family: "EB Garamond", Georgia, serif; font-style: italic; font-size: 1.18rem; margin: 3px 0 10px; }
+      .livro p { margin: 0 0 10px; }
+      .livro .livro-frase { font-family: "EB Garamond", Georgia, serif; font-style: italic; font-size: 1.28rem; color: var(--wine); margin: 12px 0 4px; }
+      .livro-botoes { display: flex; flex-wrap: wrap; gap: 10px; margin: 14px 0 8px; }
+      .livro-btn { display: inline-block; background: var(--wine); color: #fff; text-decoration: none; font-weight: 700; padding: 11px 18px; border-radius: 999px; border: 1px solid var(--wine); }
+      .livro-btn:hover { filter: brightness(1.08); }
+      .livro-btn.secundario { background: var(--surface); color: var(--wine); }
+      .livro-btn.secundario:hover { background: var(--wine-soft); filter: none; }
+      @media (prefers-color-scheme: dark) { .livro-btn { color: #1c1216; } .livro-btn.secundario { color: var(--wine); } }
+      .livro .livro-nota { font-size: .9rem; color: var(--ink-soft); margin: 0; }
+      @media (max-width: 700px) { .livro { grid-template-columns: 1fr; } .livro figure { max-width: 220px; margin: 0 auto; } .livro-botoes { flex-direction: column; } .livro-btn { text-align: center; } }
+
+      /* ---------- destaques do mundo católico: carrossel ---------- */
+      .carrossel { background: var(--surface); border: 1px solid var(--gold); border-radius: 8px; box-shadow: var(--shadow); overflow: hidden; }
+      .carrossel .slide { display: none; grid-template-columns: 300px 1fr; min-height: 290px; }
+      .carrossel .slide.ativo { display: grid; animation: carrossel-entra .45s ease; }
+      @keyframes carrossel-entra { from { opacity: 0; } to { opacity: 1; } }
+      @media (prefers-reduced-motion: reduce) { .carrossel .slide.ativo { animation: none; } }
+      .carrossel figure { margin: 0; }
+      .carrossel figure img { width: 100%; height: 100%; object-fit: cover; display: block; }
+      .carrossel figure.slide-santo-fig {
+        background: var(--wine-soft);
+        display: flex; flex-direction: column; align-items: center; justify-content: center;
+        gap: 12px; padding: 24px; text-align: center; min-height: 200px;
+      }
+      .slide-santo-cruz { font-size: 4.4rem; line-height: 1; color: var(--wine); }
+      .slide-santo-data { font-family: "EB Garamond", Georgia, serif; font-size: 1.3rem; font-weight: 600; color: var(--ink); line-height: 1.3; }
+      .carrossel .slide-texto { padding: 22px 24px; }
+      .carrossel .slide-kicker { font-family: "Source Sans 3", sans-serif; font-size: .78rem; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; color: var(--gold); margin: 0 0 6px; }
+      .carrossel h3 { margin: 0 0 10px; font-size: 1.65rem; font-weight: 600; line-height: 1.2; }
+      .carrossel .slide-texto p { margin: 0 0 10px; color: var(--ink-soft); }
+      .carrossel .slide-texto p strong { color: var(--ink); }
+      .slide-link { display: inline-block; margin-top: 4px; background: var(--gold-soft); color: var(--ink); border: 1px solid var(--gold); border-radius: 999px; padding: 7px 15px; text-decoration: none; font-weight: 600; font-size: .95rem; }
+      .slide-link:hover { color: var(--wine); }
+      .carrossel-barra { display: flex; align-items: center; justify-content: space-between; gap: 12px; border-top: 1px solid var(--line); padding: 10px 14px; }
+      .carrossel-btn { background: var(--surface); border: 1px solid var(--line); color: var(--ink); width: 38px; height: 38px; border-radius: 999px; font-size: 1.05rem; cursor: pointer; line-height: 1; flex: none; }
+      .carrossel-btn:hover { border-color: var(--gold); color: var(--wine); }
+      .carrossel-pontos { display: flex; gap: 8px; align-items: center; }
+      .carrossel-ponto { width: 11px; height: 11px; border-radius: 999px; border: 1px solid var(--gold); background: transparent; padding: 0; cursor: pointer; }
+      .carrossel-ponto.ativo { background: var(--wine); border-color: var(--wine); }
+      .carrossel-contador { font-size: .85rem; color: var(--ink-soft); }
+      @media (max-width: 700px) { .carrossel .slide { grid-template-columns: 1fr; min-height: 0; } .carrossel figure img { height: 200px; } .carrossel .slide-texto { padding: 18px; } }
+
+      /* ---------- igreja original ---------- */
+      .citacao {
+        background: var(--gold-soft); border: 1px solid var(--gold); border-radius: 8px;
+        padding: 20px 22px; margin: 0 0 22px; text-align: center;
+      }
+      .citacao blockquote { margin: 0; font-family: "EB Garamond", Georgia, serif; font-size: clamp(1.25rem, 3vw, 1.55rem); line-height: 1.35; font-style: italic; }
+      .citacao cite { display: block; margin-top: 10px; font-style: normal; font-weight: 700; color: var(--wine); font-size: .92rem; letter-spacing: .04em; }
+      .provas { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 22px; }
+      .prova { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 18px 20px; box-shadow: var(--shadow); }
+      .prova .num-prova { color: var(--gold); font-family: "EB Garamond", Georgia, serif; font-weight: 700; font-size: 1.1rem; }
+      .prova h3 { margin: 4px 0 8px; font-size: 1.32rem; line-height: 1.2; font-weight: 600; }
+      .prova p { margin: 0 0 8px; color: var(--ink-soft); font-size: .98rem; }
+      .prova p:last-child { margin-bottom: 0; }
+      .prova strong { color: var(--ink); }
+      .prova .ref { color: var(--wine); font-weight: 600; font-size: .9rem; }
+      .marcas { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin: 0 0 22px; }
+      .marca { background: var(--wine-soft); border: 1px solid var(--line); border-radius: 8px; padding: 14px 14px 10px; text-align: center; }
+      .marca strong { display: block; font-family: "EB Garamond", Georgia, serif; font-size: 1.25rem; color: var(--wine); line-height: 1.1; }
+      @media (prefers-color-scheme: dark) { .marca strong { color: var(--ink); } }
+      .marca span { font-size: .88rem; color: var(--ink-soft); line-height: 1.35; display: block; margin-top: 5px; }
+      .conclusao { background: var(--surface); border: 1px solid var(--gold); border-radius: 8px; padding: 20px 22px; box-shadow: var(--shadow); }
+      .conclusao h3 { margin: 0 0 8px; font-size: 1.45rem; }
+      .conclusao p { margin: 0 0 10px; color: var(--ink-soft); }
+      .conclusao p:last-child { margin-bottom: 0; }
+      @media (max-width: 700px) { .provas { grid-template-columns: 1fr; } .marcas { grid-template-columns: 1fr 1fr; } }
+      .fontes { margin-top: 18px; border-top: 1px dashed var(--line); padding-top: 12px; }
+      .fontes h4 { margin: 0 0 6px; font-size: .78rem; letter-spacing: .09em; text-transform: uppercase; color: var(--gold); font-family: "Source Sans 3", sans-serif; }
+      .fontes ul { margin: 0; padding-left: 18px; color: var(--ink-soft); font-size: .88rem; line-height: 1.5; }
+      .fontes li { margin-bottom: 3px; }
+      .fontes-gerais { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 20px 22px; box-shadow: var(--shadow); }
+      .fontes-gerais ul { margin: 0; padding-left: 20px; color: var(--ink-soft); }
+      .fontes-gerais li { margin-bottom: 10px; }
+      .fontes-gerais li strong { color: var(--ink); }
+
+      /* ---------- documentos: trechos de cartas e textos antigos ---------- */
+      .trecho-doc { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 16px 18px; box-shadow: var(--shadow); margin-bottom: 12px; }
+      .trecho-doc .doc-rotulo { display: block; font-size: .74rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--gold); margin-bottom: 8px; }
+      .trecho-doc blockquote { margin: 0; font-family: "EB Garamond", Georgia, serif; font-size: 1.15rem; line-height: 1.55; color: var(--ink); }
+      .trecho-doc .doc-nota { margin: 9px 0 0; color: var(--ink-soft); font-size: .92rem; }
+      .trecho-doc .doc-nota strong { color: var(--ink); }
+
+      /* ---------- não ser enganado / anjos ---------- */
+      .teste-central { background: var(--surface); border: 2px solid var(--gold); border-radius: 8px; padding: 20px 22px; box-shadow: var(--shadow); margin-bottom: 22px; }
+      .teste-central h3 { margin: 0 0 8px; font-size: 1.5rem; line-height: 1.2; }
+      .teste-central p { margin: 0 0 10px; color: var(--ink-soft); }
+      .teste-central p:last-child { margin-bottom: 0; }
+      .teste-central ol { margin: 0 0 10px; padding-left: 22px; color: var(--ink-soft); }
+      .teste-central li { margin-bottom: 5px; }
+      .teste-central strong { color: var(--ink); }
+      .dif { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 20px 22px; box-shadow: var(--shadow); margin-bottom: 18px; }
+      .dif h3 { margin: 0; font-size: 1.5rem; line-height: 1.2; font-weight: 600; }
+      .dif .fundacao { color: var(--wine); font-weight: 600; margin: 5px 0 14px; font-size: .97rem; }
+      .dif-cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+      .dif-cols h4 { margin: 0 0 5px; font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; color: var(--gold); font-family: "Source Sans 3", sans-serif; }
+      .dif-cols p { margin: 0; color: var(--ink-soft); font-size: .96rem; }
+      .pergunta-teste { margin-top: 16px; background: var(--wine-soft); border-radius: 6px; padding: 13px 15px; font-size: .98rem; }
+      .pergunta-teste strong { color: var(--wine); }
+      @media (prefers-color-scheme: dark) { .pergunta-teste strong { color: var(--ink); } }
+      .coringa { background: var(--gold-soft); border: 1px solid var(--gold); border-radius: 8px; padding: 18px 20px; margin-bottom: 6px; }
+      .coringa h3 { margin: 0 0 8px; font-size: 1.35rem; }
+      .coringa p { margin: 0 0 8px; color: var(--ink-soft); }
+      .coringa p:last-child { margin-bottom: 0; }
+      .coros { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 22px; }
+      .coro-grupo { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 16px 18px; box-shadow: var(--shadow); }
+      .coro-grupo h4 { margin: 0 0 4px; font-family: "EB Garamond", Georgia, serif; font-size: 1.22rem; color: var(--wine); }
+      .coro-grupo .nota-grupo { margin: 0 0 10px; color: var(--ink-soft); font-size: .88rem; font-style: italic; }
+      .coro-grupo ul { margin: 0; padding-left: 18px; color: var(--ink-soft); font-size: .96rem; }
+      .coro-grupo li { margin-bottom: 7px; }
+      .coro-grupo li strong { color: var(--ink); font-family: "EB Garamond", Georgia, serif; font-size: 1.08rem; }
+      .passos { list-style: none; margin: 0 0 22px; padding: 0; counter-reset: passo; }
+      .passos li { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 14px 18px 14px 58px; margin-bottom: 10px; box-shadow: var(--shadow); position: relative; color: var(--ink-soft); }
+      .passos li::before { counter-increment: passo; content: counter(passo); position: absolute; left: 16px; top: 12px; font-family: "EB Garamond", Georgia, serif; font-weight: 700; font-size: 1.35rem; color: var(--gold); }
+      .passos li strong { color: var(--ink); display: block; font-family: "EB Garamond", Georgia, serif; font-size: 1.18rem; }
+      .perfis-ordens { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 22px; }
+      .perfil-ordem { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 18px 20px; box-shadow: var(--shadow); }
+      .perfil-ordem h4 { margin: 0 0 3px; font-family: "EB Garamond", Georgia, serif; font-size: 1.5rem; line-height: 1.15; color: var(--wine); }
+      .perfil-ordem .tag { margin: 0 0 10px; color: var(--ink-soft); font-size: .9rem; font-style: italic; }
+      .perfil-ordem .ficha { list-style: none; margin: 0 0 12px; padding: 10px 0 8px; border-top: 1px dashed var(--line); border-bottom: 1px dashed var(--line); }
+      .perfil-ordem .ficha li { color: var(--ink-soft); font-size: .93rem; margin-bottom: 4px; }
+      .perfil-ordem .ficha li:last-child { margin-bottom: 0; }
+      .perfil-ordem .ficha .rotulo { font-family: "Source Sans 3", sans-serif; color: var(--gold); font-weight: 700; font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; margin-right: 7px; }
+      .perfil-ordem .ficha strong { color: var(--ink); }
+      .perfil-ordem p { margin: 0 0 9px; color: var(--ink-soft); font-size: .97rem; }
+      .perfil-ordem p:last-child { margin-bottom: 0; }
+      .perfil-ordem p strong { color: var(--ink); }
+      .cruz-desenho { text-align: center; margin: 0 0 12px; color: var(--wine); line-height: 0; }
+      .cruz-desenho svg { width: 62px; height: 62px; }
+      .cruz-desenho.dourada { color: var(--gold); }
+      .subtitulo-bloco { font-size: 1.45rem; margin: 26px 0 10px; font-weight: 600; }
+      #exame-consciencia { scroll-margin-top: 72px; }
+      .texto-simples { color: var(--ink-soft); margin: 0 0 14px; max-width: 860px; }
+      .texto-simples strong { color: var(--ink); }
+      @media (max-width: 700px) { .dif-cols, .coros, .perfis-ordens { grid-template-columns: 1fr; } }
+
+      /* ---------- camada de entrada: trilha, glossário, níveis ---------- */
+      .nivel { display: inline-block; font-family: "Source Sans 3", sans-serif; font-size: .72rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; border-radius: 999px; padding: 3px 10px; vertical-align: middle; margin-left: 8px; white-space: nowrap; }
+      .nivel-fund { background: var(--gold-soft); color: var(--gold); border: 1px solid var(--gold); }
+      .nivel-aprof { background: var(--wine-soft); color: var(--wine); border: 1px solid var(--wine); }
+      @media (prefers-color-scheme: dark) { .nivel-aprof { color: var(--ink); } }
+      .nivel-hist { background: var(--surface-2); color: var(--ink); border: 1px solid var(--gold); }
+      .nivel-pratica { background: var(--gold-soft); color: var(--gold); border: 1px solid var(--gold); }
+      .nivel-escat { background: var(--wine-soft); color: var(--wine); border: 1px solid var(--wine); }
+      .nivel-duvidas { background: var(--surface-2); color: var(--wine); border: 1px solid var(--wine); }
+      @media (prefers-color-scheme: dark) { .nivel-escat, .nivel-duvidas { color: var(--ink); } }
+      .trilha-passo figure.passo-fig, figure.arte-sacra { margin: 0 0 12px; }
+      .trilha-passo figure.passo-fig img { width: 100%; height: 170px; object-fit: cover; border-radius: 5px; }
+      figure.arte-sacra { max-width: 430px; margin: 0 auto 20px; text-align: center; }
+      figure.arte-sacra img { width: 100%; border-radius: 6px; box-shadow: var(--shadow); }
+      figure.arte-sacra.emblema { max-width: 240px; }
+      figure.arte-sacra.emblema img { box-shadow: none; }
+      .trilha-passo figure.passo-fig figcaption, figure.arte-sacra figcaption { font-size: .83rem; color: var(--ink-soft); font-style: italic; margin-top: 7px; text-align: center; line-height: 1.4; }
+      .trilha-lista { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 8px; }
+      @media (max-width: 700px) { .trilha-lista { grid-template-columns: 1fr; } }
+      .trilha-passo { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 18px 20px; box-shadow: var(--shadow); display: flex; flex-direction: column; }
+      .trilha-passo .passo-topo { display: flex; align-items: baseline; gap: 10px; margin-bottom: 6px; }
+      .trilha-passo .passo-num { font-family: "EB Garamond", Georgia, serif; font-weight: 700; font-size: 1.6rem; color: var(--gold); line-height: 1; }
+      .trilha-passo h3 { margin: 0; font-size: 1.32rem; line-height: 1.2; font-weight: 600; flex: 1; }
+      .trilha-passo p { margin: 0 0 10px; color: var(--ink-soft); font-size: .98rem; }
+      .trilha-passo .ler { font-weight: 700; text-decoration: none; }
+      .trilha-passo .ler:hover { text-decoration: underline; }
+      .trilha-passo .continuar { margin-top: auto; padding-top: 10px; border-top: 1px dashed var(--line); font-size: .9rem; color: var(--ink-soft); }
+      .trilha-passo .continuar a { font-weight: 700; text-decoration: none; }
+      .trilha-passo .continuar a:hover { text-decoration: underline; }
+      .trilha-nota { background: var(--gold-soft); border: 1px solid var(--gold); border-radius: 8px; padding: 16px 18px; color: var(--ink-soft); }
+      .trilha-nota strong { color: var(--ink); }
+      .continuar-trilha { margin-top: 18px; background: var(--surface-2); border: 1px solid var(--line); border-radius: 8px; padding: 13px 16px; font-size: .96rem; }
+      .continuar-trilha a { font-weight: 700; text-decoration: none; }
+      .continuar-trilha a:hover { text-decoration: underline; }
+
+      /* ---------- o Caminho: estudo sequencial (licoes, progresso, revisao) ---------- */
+      .caminho-progresso { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 13px 16px; box-shadow: var(--shadow); margin-bottom: 16px; }
+      .caminho-contador { margin: 0; font-weight: 700; color: var(--ink); font-size: 1rem; }
+      .caminho-barra { flex: 1 1 160px; height: 8px; background: var(--surface-2); border: 1px solid var(--line); border-radius: 999px; overflow: hidden; }
+      .caminho-barra span { display: block; height: 100%; width: 0; background: var(--gold); transition: width .3s ease; }
+      .caminho-recomecar { background: none; border: 1px solid var(--line); color: var(--ink-soft); font-family: inherit; font-size: .88rem; font-weight: 600; padding: 6px 12px; border-radius: 999px; cursor: pointer; }
+      .caminho-recomecar:hover { border-color: var(--wine); color: var(--wine); }
+      .caminho-confirmar { font-size: .92rem; color: var(--ink-soft); }
+      .caminho-confirmar button { font-family: inherit; font-size: .88rem; font-weight: 700; padding: 5px 11px; border-radius: 999px; cursor: pointer; margin-left: 6px; }
+      .caminho-confirmar .sim { background: var(--wine); color: #fff; border: 1px solid var(--wine); }
+      .caminho-confirmar .nao { background: none; color: var(--ink-soft); border: 1px solid var(--line); }
+      .caminho-lista { list-style: none; margin: 0 0 20px; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+      @media (max-width: 700px) { .caminho-lista { grid-template-columns: 1fr; } }
+      .caminho-licao { display: flex; gap: 12px; align-items: flex-start; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 13px 15px; box-shadow: var(--shadow); }
+      .caminho-licao .licao-num { font-family: "EB Garamond", Georgia, serif; font-weight: 700; font-size: 1.5rem; color: var(--gold); line-height: 1; min-width: 1.6rem; text-align: right; }
+      .caminho-licao .licao-corpo { flex: 1; min-width: 0; }
+      .caminho-licao .licao-link { text-decoration: none; color: var(--ink); display: block; }
+      .caminho-licao .licao-link strong { display: block; font-family: "EB Garamond", Georgia, serif; font-size: 1.16rem; line-height: 1.2; font-weight: 600; }
+      .caminho-licao .licao-link:hover strong { color: var(--wine); text-decoration: underline; }
+      .caminho-licao .licao-sub { display: block; font-size: .9rem; color: var(--ink-soft); margin-top: 2px; line-height: 1.35; }
+      .caminho-licao.concluida { border-color: var(--gold); }
+      .caminho-licao.concluida .licao-num { color: var(--wine); }
+      .caminho-licao.revisar { border-color: var(--wine); }
+      .selo-atualizado { display: inline-block; margin-top: 7px; background: var(--wine-soft); color: var(--wine); border: 1px solid var(--wine); border-radius: 999px; padding: 2px 10px; font-size: .8rem; font-weight: 700; }
+      .licao-check { display: inline-flex; align-items: center; gap: 7px; margin-top: 8px; font-size: .92rem; font-weight: 600; color: var(--ink-soft); cursor: pointer; }
+      .licao-check input { width: 17px; height: 17px; accent-color: var(--gold); cursor: pointer; margin: 0; }
+      .licao-nav { margin-top: 20px; background: var(--surface-2); border: 1px solid var(--line); border-radius: 8px; padding: 12px 16px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; font-size: .95rem; }
+      article.verbete .licao-nav { grid-column: 1 / -1; margin-top: 4px; }
+      .licao-nav .licao-nav-rotulo { color: var(--ink-soft); }
+      .licao-nav .licao-nav-rotulo strong { color: var(--ink); }
+      .licao-nav .licao-nav-botoes { margin-left: auto; display: flex; flex-wrap: wrap; gap: 8px; }
+      .licao-nav-btn { text-decoration: none; font-weight: 700; color: var(--wine); border: 1px solid var(--line); background: var(--surface); border-radius: 999px; padding: 6px 14px; }
+      .licao-nav-btn:hover { border-color: var(--gold); text-decoration: underline; }
+      .curso-boasvindas { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 20px 22px; box-shadow: var(--shadow); margin-bottom: 16px; }
+      .curso-boasvindas.destaque { border: 2px solid var(--gold); }
+      .curso-boasvindas h3 { margin: 0 0 8px; font-size: 1.5rem; line-height: 1.2; font-weight: 600; }
+      .curso-boasvindas h4 { margin: 16px 0 6px; font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; color: var(--gold); font-family: "Source Sans 3", sans-serif; }
+      .curso-boasvindas h4:first-of-type { margin-top: 10px; }
+      .curso-boasvindas p { margin: 0 0 10px; color: var(--ink-soft); }
+      .curso-boasvindas p:last-child { margin-bottom: 0; }
+      .curso-boasvindas p strong, .curso-boasvindas li strong { color: var(--ink); }
+      .curso-boasvindas ul { margin: 0 0 10px; padding-left: 20px; color: var(--ink-soft); }
+      .curso-boasvindas li { margin-bottom: 5px; }
+      .curso-boasvindas .fecho { background: var(--gold-soft); border-radius: 6px; padding: 11px 14px; color: var(--ink); }
+      #curso-introducao { display: flow-root; }
+      .curso-boasvindas .guardiao { float: right; width: 252px; margin: 4px 0 12px 20px; background: var(--surface-2); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px 12px; }
+      .curso-boasvindas .guardiao figure { margin: 0; text-align: center; }
+      .curso-boasvindas .guardiao img { width: 100%; max-width: 212px; border-radius: 6px; box-shadow: var(--shadow); }
+      .curso-boasvindas .guardiao figcaption { font-size: .85rem; margin-top: 8px; }
+      .curso-boasvindas .guardiao figcaption .guardiao-nome { display: block; font-style: normal; font-weight: 700; color: var(--ink); font-size: .92rem; margin-bottom: 2px; }
+      .curso-boasvindas .guardiao h4 { margin: 14px 0 6px; }
+      .curso-boasvindas .guardiao ul { font-size: .9rem; margin-bottom: 0; padding-left: 18px; }
+      .curso-boasvindas .guardiao li { margin-bottom: 6px; }
+      .curso-boasvindas .guardiao li:last-child { margin-bottom: 0; }
+      @media (max-width: 700px) { .curso-boasvindas .guardiao { float: none; width: auto; margin: 0 0 14px; } .curso-boasvindas .guardiao img { max-width: 220px; } }
+      .ref-abrev { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px 14px; margin: 0 0 10px; }
+      @media (max-width: 700px) { .ref-abrev { grid-template-columns: 1fr 1fr; } }
+      .ref-abrev div { display: flex; gap: 8px; align-items: baseline; border-bottom: 1px dashed var(--line); padding: 4px 0; font-size: .94rem; color: var(--ink-soft); }
+      .ref-abrev dt { font-weight: 700; color: var(--wine); min-width: 3.6rem; }
+      .ref-abrev dd { margin: 0; }
+      .caminho-modulo { grid-column: 1 / -1; background: var(--surface-2); border: 1px solid var(--gold); border-radius: 8px; padding: 13px 16px; list-style: none; }
+      .caminho-modulo h3 { margin: 0; font-size: 1.32rem; line-height: 1.2; font-weight: 600; }
+      .caminho-modulo h3 span { color: var(--gold); font-family: "Source Sans 3", sans-serif; font-size: .88rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; display: block; margin-bottom: 2px; }
+      .caminho-modulo p { margin: 4px 0 0; color: var(--ink-soft); font-size: .94rem; }
+      .caminho-subgrupo { grid-column: 1 / -1; list-style: none; padding: 6px 2px 0; font-family: "Source Sans 3", sans-serif; font-size: .85rem; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--gold); }
+      .caminho-ligacao { grid-column: 1 / -1; list-style: none; background: var(--gold-soft); border: 1px dashed var(--gold); border-radius: 8px; padding: 11px 15px; font-size: .94rem; color: var(--ink-soft); }
+      .caminho-ligacao a { font-weight: 700; }
+
+      /* ---------- leitura do Novo Testamento: de um negrito ao outro ---------- */
+      .nt-proximo { background: var(--surface); border: 2px solid var(--gold); border-radius: 8px; padding: 18px 20px; box-shadow: var(--shadow); margin-bottom: 22px; }
+      .nt-proximo-rotulo { display: block; font-size: .74rem; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; color: var(--gold); margin-bottom: 5px; }
+      .nt-proximo-texto { margin: 0; font-size: 1.05rem; color: var(--ink-soft); }
+      .nt-proximo-texto strong { color: var(--ink); }
+      .nt-proximo-btn { margin-top: 10px; background: var(--wine); color: #fff; border: 1px solid var(--wine); font-family: inherit; font-size: .92rem; font-weight: 700; padding: 8px 16px; border-radius: 999px; cursor: pointer; }
+      .nt-proximo-btn:hover { filter: brightness(1.08); }
+      .nt-credito { font-size: .9rem; font-style: italic; color: var(--ink-soft); margin: 0 0 6px; }
+      .nt-livros { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 22px; }
+      @media (max-width: 700px) { .nt-livros { grid-template-columns: 1fr; } }
+      .nt-grupo { grid-column: 1 / -1; font-family: "Source Sans 3", sans-serif; font-size: .85rem; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--gold); padding: 8px 2px 0; margin: 0; }
+      .nt-livro { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; box-shadow: var(--shadow); scroll-margin-top: 84px; }
+      .nt-livro.completo { border-color: var(--gold); }
+      .nt-livro-topo { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
+      .nt-livro-topo h4 { margin: 0; font-family: "EB Garamond", Georgia, serif; font-size: 1.28rem; font-weight: 600; line-height: 1.15; }
+      .nt-livro-contagem { font-size: .85rem; font-weight: 600; color: var(--ink-soft); white-space: nowrap; }
+      .nt-livro.completo .nt-livro-contagem { color: var(--gold); }
+      .nt-barra { height: 6px; background: var(--surface-2); border: 1px solid var(--line); border-radius: 999px; overflow: hidden; margin: 9px 0 12px; }
+      .nt-barra span { display: block; height: 100%; width: 0; background: var(--gold); transition: width .3s ease; }
+      .nt-caps { display: flex; flex-wrap: wrap; gap: 6px; }
+      .nt-cap { position: relative; cursor: pointer; scroll-margin-top: 84px; }
+      .nt-cap input { position: absolute; inset: 0; opacity: 0; width: 100%; height: 100%; margin: 0; cursor: pointer; }
+      .nt-cap span { display: inline-flex; align-items: center; justify-content: center; min-width: 34px; height: 34px; padding: 0 6px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface-2); color: var(--ink-soft); font-size: .9rem; font-weight: 600; }
+      .nt-cap:hover span { border-color: var(--gold); color: var(--ink); }
+      .nt-cap input:checked + span { background: var(--gold-soft); border-color: var(--gold); color: var(--wine); font-weight: 700; }
+      .nt-cap input:focus-visible + span { outline: 2px solid var(--wine); outline-offset: 2px; }
+      .nt-cap.seguinte span { border: 2px dashed var(--gold); background: var(--surface); color: var(--ink); }
+      .nt-cap.alvo span { animation: nt-pulso 1s ease 2; }
+      @keyframes nt-pulso { 0%, 100% { box-shadow: 0 0 0 0 transparent; } 50% { box-shadow: 0 0 0 5px var(--gold-soft); } }
+      @media (prefers-reduced-motion: reduce) { .nt-cap.alvo span { animation: none; outline: 2px solid var(--gold); outline-offset: 2px; } }
+      .glossario-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+      @media (max-width: 700px) { .glossario-grid { grid-template-columns: 1fr; } }
+      .termo { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 16px 18px; box-shadow: var(--shadow); }
+      .termo h3 { margin: 0 0 6px; font-size: 1.22rem; line-height: 1.2; }
+      .termo h3 span { color: var(--gold); font-family: "Source Sans 3", sans-serif; font-size: .85rem; font-weight: 600; }
+      .termo p { margin: 0 0 8px; color: var(--ink-soft); font-size: .96rem; }
+      .termo p:last-child { margin-bottom: 0; }
+      .termo strong { color: var(--ink); }
+      .termo .exemplo { background: var(--surface-2); border-radius: 6px; padding: 9px 12px; font-size: .93rem; }
+      .escatologia-mapa { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin: 0 0 22px; }
+      @media (max-width: 700px) { .escatologia-mapa { grid-template-columns: 1fr; } }
+      .escatologia-mapa a { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 12px 12px 10px; text-decoration: none; color: var(--ink); box-shadow: var(--shadow); text-align: center; }
+      .escatologia-mapa a:hover { border-color: var(--gold); }
+      .escatologia-mapa a strong { display: block; font-family: "EB Garamond", Georgia, serif; font-size: 1.08rem; line-height: 1.15; color: var(--wine); }
+      .escatologia-mapa a span { font-size: .84rem; color: var(--ink-soft); display: block; margin-top: 4px; line-height: 1.3; }
+
+      /* ---------- vida prática: fazer e evitar, orações, missa ---------- */
+      .pratica-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 22px; }
+      @media (max-width: 700px) { .pratica-grid { grid-template-columns: 1fr; } }
+      .pratica-col { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 18px 20px; box-shadow: var(--shadow); }
+      .pratica-col.fazer { border-top: 4px solid var(--gold); }
+      .pratica-col.evitar { border-top: 4px solid var(--wine); }
+      .pratica-col h3 { margin: 0 0 4px; font-size: 1.5rem; }
+      .pratica-col .sub-col { color: var(--ink-soft); font-size: .94rem; margin: 0 0 12px; }
+      .pratica-col h4 { margin: 16px 0 6px; font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; color: var(--gold); font-family: "Source Sans 3", sans-serif; }
+      .pratica-col.evitar h4 { color: var(--wine); }
+      .pratica-lista { list-style: none; margin: 0; padding: 0; }
+      .pratica-lista li { padding: 7px 0 7px 22px; border-top: 1px dashed var(--line); position: relative; color: var(--ink-soft); font-size: .97rem; }
+      .pratica-lista li:first-child { border-top: none; }
+      .pratica-lista li::before { position: absolute; left: 0; top: 7px; font-weight: 700; }
+      .pratica-col.fazer .pratica-lista li::before { content: "✓"; color: var(--gold); }
+      .pratica-col.evitar .pratica-lista li::before { content: "✕"; color: var(--wine); }
+      .pratica-lista li strong { color: var(--ink); }
+      .mandamentos { columns: 2; column-gap: 26px; margin: 0; padding-left: 20px; color: var(--ink-soft); }
+      @media (max-width: 700px) { .mandamentos { columns: 1; } }
+      .mandamentos li { margin-bottom: 5px; break-inside: avoid; }
+      .mandamentos li strong { color: var(--ink); }
+      .momentos { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 20px; }
+      .momentos a { background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; text-decoration: none; color: var(--ink); font-weight: 600; font-size: .92rem; box-shadow: var(--shadow); }
+      .momentos a:hover { border-color: var(--gold); color: var(--wine); }
+      .oracao { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 18px 20px; box-shadow: var(--shadow); display: flex; flex-direction: column; scroll-margin-top: 72px; }
+      .oracao h3 { margin: 0; font-size: 1.32rem; line-height: 1.2; }
+      .oracao .quando { color: var(--wine); font-weight: 600; font-size: .92rem; margin: 4px 0 10px; }
+      .oracao .texto-oracao { font-family: "EB Garamond", Georgia, serif; font-size: 1.08rem; line-height: 1.5; color: var(--ink); background: var(--surface-2); border-radius: 6px; padding: 12px 14px; margin: 0 0 10px; white-space: pre-line; }
+      .oracao p.nota-oracao { margin: 0; color: var(--ink-soft); font-size: .94rem; }
+      .oracao .entender { background: var(--gold-soft); border: 1px solid var(--gold); border-radius: 6px; padding: 13px 15px; margin: 0 0 10px; }
+      .oracao .entender:last-child { margin-bottom: 0; }
+      .oracao .entender h4 { margin: 0 0 7px; font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; color: var(--gold); font-family: "Source Sans 3", sans-serif; }
+      .oracao .entender p { margin: 0 0 8px; color: var(--ink-soft); font-size: .94rem; line-height: 1.5; }
+      .oracao .entender p:last-child { margin-bottom: 0; }
+      .oracao .entender p strong, .oracao .entender li strong { color: var(--ink); }
+      .oracao .entender ul { margin: 0 0 8px; padding-left: 18px; color: var(--ink-soft); font-size: .94rem; line-height: 1.5; }
+      .oracao .entender ul:last-child { margin-bottom: 0; }
+      .oracao .entender li { margin-bottom: 4px; }
+      .oracao .entender li:last-child { margin-bottom: 0; }
+      .oracao .entender .fonte-entender { font-size: .86rem; font-style: italic; }
+      .amarrar-oracoes { background: var(--gold-soft); border: 1px solid var(--gold); border-radius: 8px; padding: 16px 18px; margin: 18px 0 6px; color: var(--ink-soft); }
+      .amarrar-oracoes strong { color: var(--ink); }
+      .amarrar-oracoes p { margin: 0; }
+      .oracoes-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 8px; }
+      @media (max-width: 700px) { .oracoes-grid { grid-template-columns: 1fr; } }
+
+      /* ---------- novenas ---------- */
+      .novena-dia { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 18px 20px; box-shadow: var(--shadow); margin-bottom: 14px; scroll-margin-top: 72px; }
+      .novena-dia.final { border: 2px solid var(--gold); }
+      .novena-dia h3 { margin: 0 0 10px; font-size: 1.42rem; line-height: 1.2; font-weight: 600; }
+      .novena-dia > p { margin: 0 0 10px; color: var(--ink-soft); }
+      .novena-dia > p:last-child { margin-bottom: 0; }
+      .novena-dia > p strong { color: var(--ink); }
+      .novena-rotulo { display: inline-block; font-size: .74rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--gold); border: 1px solid var(--gold); background: var(--gold-soft); border-radius: 999px; padding: 2px 10px; font-family: "Source Sans 3", sans-serif; }
+      .novena-parte { margin: 16px 0 7px !important; }
+      .novena-parte:first-child { margin-top: 0 !important; }
+      .novena-dia .texto-oracao { font-family: "EB Garamond", Georgia, serif; font-size: 1.1rem; line-height: 1.55; color: var(--ink); background: var(--surface-2); border-radius: 6px; padding: 12px 14px; margin: 0; white-space: pre-line; }
+      .novena-dia .refrao { font-family: "EB Garamond", Georgia, serif; font-size: 1.06rem; line-height: 1.55; color: var(--ink); margin: 0; padding: 2px 2px 0; white-space: pre-line; }
+      .novena-dia .refrao .vr { color: var(--wine); font-weight: 700; font-family: "Source Sans 3", sans-serif; font-size: .9rem; }
+      .novena-dia .refrao .ref-biblica { color: var(--ink-soft); font-size: .92rem; font-family: "Source Sans 3", sans-serif; }
+
+      /* ---------- vídeos guardados (embeds do Instagram) ---------- */
+      .embed-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 8px; }
+      @media (max-width: 700px) { .embed-grid { grid-template-columns: 1fr; } }
+      .embed-card { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 18px 20px; box-shadow: var(--shadow); scroll-margin-top: 72px; }
+      .embed-card h3 { margin: 0 0 8px; font-size: 1.42rem; line-height: 1.2; font-weight: 600; }
+      .embed-card h3 span { color: var(--gold); font-family: "Source Sans 3", sans-serif; font-size: .85rem; font-weight: 600; }
+      .embed-card p { margin: 0 0 10px; color: var(--ink-soft); }
+      .embed-card p strong { color: var(--ink); }
+      .embed-card .estrutura-rotulo { display: inline-block; font-size: .74rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--gold); border: 1px solid var(--gold); background: var(--gold-soft); border-radius: 999px; padding: 2px 10px; font-family: "Source Sans 3", sans-serif; margin: 4px 0 8px; }
+      .embed-card ol.estrutura { margin: 0 0 14px; padding-left: 1.35em; color: var(--ink-soft); }
+      .embed-card ol.estrutura li { margin-bottom: 3px; }
+      .embed-card ol.estrutura li strong { color: var(--ink); }
+      .embed-frame { position: relative; width: 100%; max-width: 360px; margin: 0 auto 12px; aspect-ratio: 9 / 16; background: var(--surface-2); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+      .embed-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+      .embed-link { display: inline-block; font-weight: 700; text-decoration: none; }
+      .embed-link:hover { text-decoration: underline; }
+      .embed-unico { max-width: 460px; margin: 0 auto 8px; }
+      .missa-etapa { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 18px 20px; box-shadow: var(--shadow); margin-bottom: 14px; scroll-margin-top: 72px; }
+      .missa-etapa h3 { margin: 0 0 4px; font-size: 1.4rem; line-height: 1.2; }
+      .missa-etapa .postura { display: inline-block; background: var(--gold-soft); border: 1px solid var(--gold); border-radius: 999px; padding: 2px 11px; font-size: .82rem; font-weight: 700; color: var(--ink); margin: 2px 0 10px; }
+      .missa-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+      @media (max-width: 700px) { .missa-cols { grid-template-columns: 1fr; } }
+      .missa-cols h4, .apocalipse-eco h4 { margin: 0 0 5px; font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; color: var(--gold); font-family: "Source Sans 3", sans-serif; }
+      .missa-cols p { margin: 0; color: var(--ink-soft); font-size: .97rem; }
+      .missa-cols p strong { color: var(--ink); }
+      .apocalipse-eco { margin-top: 12px; background: var(--wine-soft); border-radius: 6px; padding: 11px 14px; font-size: .96rem; color: var(--ink-soft); }
+      .apocalipse-eco strong { color: var(--wine); }
+      @media (prefers-color-scheme: dark) { .apocalipse-eco strong { color: var(--ink); } }
+
+      /* ---------- datas comemorativas ---------- */
+      .proxima-data {
+        background: var(--wine-soft); border: 1px solid var(--wine); border-radius: 8px;
+        padding: 16px 18px; margin-bottom: 22px; box-shadow: var(--shadow);
+      }
+      .proxima-data .quando { color: var(--wine); font-weight: 700; }
+      @media (prefers-color-scheme: dark) { .proxima-data .quando { color: var(--ink); } }
+      .proxima-data p { margin: 0 0 6px; }
+      .proxima-data p:last-child { margin-bottom: 0; color: var(--ink-soft); }
+      .datas-mes { margin-bottom: 8px; }
+      .prova.data-card .tipo {
+        display: inline-block; margin-top: 2px; font-size: .78rem; font-weight: 700;
+        letter-spacing: .05em; text-transform: uppercase; color: var(--gold);
+      }
+      .prova.data-card.proxima { border: 2px solid var(--gold); background: var(--gold-soft); }
+      .prova.data-card .selo-proxima {
+        display: inline-block; background: var(--wine); color: #fff; border-radius: 999px;
+        padding: 2px 10px; font-size: .78rem; font-weight: 700; margin-left: 8px; vertical-align: middle;
+      }
+      @media (prefers-color-scheme: dark) { .prova.data-card .selo-proxima { color: #1c1216; } }
+      .nota-mes { color: var(--ink-soft); margin: 0 0 14px; max-width: 860px; }
+      .nota-mes strong { color: var(--ink); }
+
+      /* ---------- reze agora (Liturgia das Horas) ---------- */
+      .reze-agora { background: var(--surface); border: 2px solid var(--gold); border-radius: 8px; padding: 20px 22px; box-shadow: var(--shadow); margin: 0 0 22px; }
+      .reze-agora h3 { margin: 0 0 8px; font-size: 1.5rem; line-height: 1.2; font-weight: 600; }
+      .reze-agora p { margin: 0 0 14px; color: var(--ink-soft); }
+      .reze-agora p strong { color: var(--ink); }
+      .reze-botoes { display: flex; flex-wrap: wrap; gap: 10px; }
+      .reze-btn { display: inline-block; background: var(--wine); color: #fff; text-decoration: none; font-weight: 700; font-size: .98rem; padding: 10px 18px; border-radius: 999px; border: 1px solid var(--wine); }
+      .reze-btn:hover { filter: brightness(1.08); }
+      @media (prefers-color-scheme: dark) { .reze-btn { color: #1c1216; } }
+      @media (max-width: 620px) { .reze-botoes { flex-direction: column; } .reze-btn { text-align: center; } }
+
+      /* ---------- papas ---------- */
+      .papas-tools { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 6px; }
+      .papas-tools input[type="search"] {
+        flex: 1 1 260px; padding: 11px 14px; font-size: 1rem; border-radius: 8px;
+        border: 1px solid var(--line); background: var(--surface); color: var(--ink);
+        font-family: inherit;
+      }
+      .papas-tools .contagem { color: var(--ink-soft); font-size: .92rem; }
+      .seculos { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 18px; }
+      .seculos button {
+        border: 1px solid var(--line); background: var(--surface); color: var(--ink-soft);
+        border-radius: 999px; padding: 5px 13px; font-size: .88rem; font-weight: 600;
+        cursor: pointer; font-family: inherit;
+      }
+      .seculos button.ativo { background: var(--wine); border-color: var(--wine); color: #fff; }
+      @media (prefers-color-scheme: dark) { .seculos button.ativo { color: #1c1216; } }
+      .seculo-grupo h3 {
+        font-size: 1.45rem; font-weight: 600; margin: 26px 0 10px;
+        border-bottom: 1px solid var(--line); padding-bottom: 4px;
+      }
+      .seculo-grupo h3 span { color: var(--gold); font-size: 1rem; font-family: "Source Sans 3", sans-serif; margin-left: 8px; }
+      .papa {
+        display: grid; grid-template-columns: 46px 1fr; gap: 4px 14px;
+        padding: 10px 12px; border-bottom: 1px solid var(--line);
+      }
+      .papa .num {
+        font-family: "EB Garamond", Georgia, serif; font-size: 1.3rem; font-weight: 700;
+        color: var(--gold); text-align: right; line-height: 1.25;
+      }
+      .papa .nome { font-family: "EB Garamond", Georgia, serif; font-size: 1.22rem; font-weight: 600; }
+      .papa .anos { color: var(--wine); font-weight: 600; font-size: .9rem; margin-left: 10px; font-family: "Source Sans 3", sans-serif; white-space: nowrap; }
+      .papa .resumo { color: var(--ink-soft); grid-column: 2; }
+      .papas-vazio { color: var(--ink-soft); font-style: italic; padding: 16px 0; display: none; }
+      .nota-fontes { font-size: .88rem; color: var(--ink-soft); margin-top: 18px; }
+
+      /* ---------- árvore de Abraão ---------- */
+      .arvore { margin-bottom: 22px; }
+      .arvore-raiz {
+        max-width: 560px; margin: 0 auto; text-align: center;
+        background: var(--gold-soft); border: 2px solid var(--gold); border-radius: 8px;
+        padding: 18px 20px 14px; box-shadow: var(--shadow);
+      }
+      .arvore-raiz .arvore-quando { color: var(--gold); font-weight: 700; font-size: .82rem; letter-spacing: .08em; text-transform: uppercase; font-family: "Source Sans 3", sans-serif; }
+      .arvore-raiz h3 { margin: 4px 0 6px; font-size: 1.7rem; line-height: 1.15; }
+      .arvore-raiz p { margin: 0; color: var(--ink-soft); font-size: .97rem; }
+      .arvore-raiz p strong { color: var(--ink); }
+      .arvore-ligacao { text-align: center; color: var(--gold); font-weight: 700; font-size: 1.25rem; line-height: 1; padding: 8px 0; }
+      .arvore-ligacao span { display: block; font-family: "Source Sans 3", sans-serif; font-size: .82rem; font-weight: 600; color: var(--ink-soft); letter-spacing: .02em; margin-top: 3px; }
+      .arvore-dupla { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+      @media (max-width: 700px) { .arvore-dupla { grid-template-columns: 1fr; } }
+      .arvore-ramo {
+        background: var(--surface); border: 1px solid var(--line); border-radius: 8px;
+        padding: 16px 18px; box-shadow: var(--shadow); display: flex; flex-direction: column;
+      }
+      .arvore-ramo.tronco { border: 2px solid var(--gold); }
+      .arvore-ramo.fora { border-style: dashed; border-width: 2px; }
+      .arvore-ramo .arvore-quando { color: var(--gold); font-weight: 700; font-size: .8rem; letter-spacing: .07em; text-transform: uppercase; }
+      .arvore-ramo.fora .arvore-quando { color: var(--wine); }
+      .arvore-ramo h3 { margin: 4px 0 6px; font-size: 1.38rem; line-height: 1.2; }
+      .arvore-ramo h3 a { text-decoration: none; }
+      .arvore-ramo h3 a:hover { text-decoration: underline; }
+      .arvore-ramo .arvore-linha { margin: 0 0 8px; color: var(--ink-soft); font-size: .97rem; }
+      .arvore-ramo .arvore-linha strong { color: var(--ink); }
+      .arvore-ramo .arvore-tamanho { margin-top: auto; padding-top: 10px; border-top: 1px dashed var(--line); font-size: .92rem; color: var(--ink-soft); }
+      .arvore-ramo .arvore-tamanho strong { color: var(--wine); font-family: "EB Garamond", Georgia, serif; font-size: 1.15rem; }
+      .arvore-ramo .arvore-selo {
+        display: inline-block; align-self: flex-start; border-radius: 999px; padding: 2px 11px;
+        font-size: .8rem; font-weight: 700; margin-bottom: 8px;
+      }
+      .arvore-ramo .arvore-selo.dentro { background: var(--gold-soft); border: 1px solid var(--gold); color: var(--ink); }
+      .arvore-ramo .arvore-selo.fora-selo { background: var(--wine-soft); border: 1px solid var(--wine); color: var(--wine); }
+      @media (prefers-color-scheme: dark) { .arvore-ramo .arvore-selo.fora-selo { color: var(--ink); } }
+      .arvore-etapas { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+      @media (max-width: 700px) { .arvore-etapas { grid-template-columns: 1fr; } }
+      .arvore-nota { background: var(--surface-2); border: 1px solid var(--line); border-radius: 8px; padding: 13px 16px; font-size: .95rem; color: var(--ink-soft); margin-top: 14px; }
+      .arvore-nota strong { color: var(--ink); }
+
+      /* ---------- cânon: livros das Bíblias ---------- */
+      table.canon { width: 100%; border-collapse: collapse; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; box-shadow: var(--shadow); margin-bottom: 10px; }
+      table.canon th { text-align: left; font-size: .76rem; letter-spacing: .07em; text-transform: uppercase; color: var(--ink-soft); background: var(--surface-2); padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+      table.canon td { padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; font-size: .96rem; }
+      table.canon tr:last-child td { border-bottom: none; }
+      table.canon td.livro { font-family: "EB Garamond", Georgia, serif; font-size: 1.12rem; font-weight: 600; line-height: 1.25; }
+      table.canon td.livro span { display: block; font-family: "Source Sans 3", sans-serif; font-size: .84rem; font-weight: 400; color: var(--ink-soft); margin-top: 3px; line-height: 1.4; }
+      .selo { display: inline-block; font-size: .78rem; font-weight: 700; border-radius: 999px; padding: 2px 10px; white-space: nowrap; }
+      .selo-sim { background: var(--gold-soft); border: 1px solid var(--gold); color: var(--ink); }
+      .selo-nao { background: var(--wine-soft); border: 1px solid var(--wine); color: var(--wine); }
+      @media (prefers-color-scheme: dark) { .selo-nao { color: var(--ink); } }
+      .selo-nota { display: block; font-size: .84rem; color: var(--ink-soft); margin-top: 5px; line-height: 1.4; }
+      .canon-resumo { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin: 0 0 18px; }
+      @media (max-width: 700px) { .canon-resumo { grid-template-columns: 1fr 1fr; } }
+      .canon-num { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 14px 14px 10px; text-align: center; box-shadow: var(--shadow); }
+      .canon-num strong { display: block; font-family: "EB Garamond", Georgia, serif; font-size: 1.9rem; color: var(--wine); line-height: 1; }
+      .canon-num span { font-size: .88rem; color: var(--ink-soft); line-height: 1.35; display: block; margin-top: 6px; }
+      .canon-num span strong { display: inline; font-family: inherit; font-size: inherit; color: var(--ink); }
+      @media (max-width: 700px) {
+        table.canon thead { display: none; }
+        table.canon, table.canon tbody, table.canon tr, table.canon td { display: block; width: 100%; }
+        table.canon tr { padding: 12px 14px; border-bottom: 1px solid var(--line); }
+        table.canon tr:last-child { border-bottom: none; }
+        table.canon td { border-bottom: none; padding: 3px 0; }
+        table.canon td.livro { font-size: 1.25rem; }
+        table.canon td.celula::before { content: attr(data-rotulo) ": "; font-weight: 700; font-size: .78rem; letter-spacing: .05em; text-transform: uppercase; color: var(--gold); }
+      }
+
+      /* ---------- três dias de trevas ---------- */
+      .trevas-status { display: inline-block; font-family: "Source Sans 3", sans-serif; font-size: .74rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; border-radius: 999px; padding: 3px 10px; margin-bottom: 8px; white-space: nowrap; }
+      .trevas-status.nao-verificado { background: var(--gold-soft); color: var(--gold); border: 1px solid var(--gold); }
+      .trevas-status.nao-aprovado { background: var(--surface-2); color: var(--ink-soft); border: 1px solid var(--line); }
+      .trevas-status.desmentido { background: var(--wine-soft); color: var(--wine); border: 1px solid var(--wine); }
+      @media (prefers-color-scheme: dark) { .trevas-status.desmentido, .trevas-status.nao-verificado { color: var(--ink); } }
+      .trevas-check { list-style: none; margin: 0 0 14px; padding: 0; }
+      .trevas-check li { padding: 8px 0 8px 30px; border-top: 1px dashed var(--line); position: relative; color: var(--ink-soft); font-size: .97rem; }
+      .trevas-check li:first-child { border-top: none; }
+      .trevas-check li::before { content: "☐"; position: absolute; left: 2px; top: 7px; color: var(--gold); font-size: 1.05rem; line-height: 1.3; }
+      .trevas-check li strong { color: var(--ink); }
+      .trevas-linha { list-style: none; margin: 0 0 10px; padding: 0; }
+      .trevas-linha li { display: flex; gap: 14px; padding: 10px 0; border-top: 1px dashed var(--line); flex-wrap: wrap; }
+      .trevas-linha li:first-child { border-top: none; }
+      .trevas-linha .quando { flex: 0 0 150px; font-weight: 700; color: var(--gold); font-size: .94rem; }
+      .trevas-linha .o-que { flex: 1 1 300px; color: var(--ink-soft); font-size: .97rem; }
+      .trevas-linha .o-que strong { color: var(--ink); }
+      .nota-oleo { background: var(--gold-soft); border: 2px solid var(--gold); border-radius: 8px; padding: 22px 24px; box-shadow: var(--shadow); margin-bottom: 6px; }
+      .nota-oleo h3 { margin: 0 0 10px; font-size: 1.6rem; line-height: 1.2; }
+      .nota-oleo p { margin: 0 0 10px; color: var(--ink-soft); }
+      .nota-oleo p:last-child { margin-bottom: 0; }
+      .nota-oleo strong { color: var(--ink); }
+      .nota-oleo .oleo-def { background: var(--surface); border: 1px solid var(--gold); border-radius: 6px; padding: 14px 16px; font-family: "EB Garamond", Georgia, serif; font-size: 1.18rem; line-height: 1.45; color: var(--ink); margin: 0 0 10px; }
+
+      /* ---------- calendário cristão ---------- */
+      .cal-caixa { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; box-shadow: var(--shadow); padding: 16px; margin-bottom: 16px; }
+      .cal-barra { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; }
+      .cal-titulo { margin: 0; flex: 1; text-align: center; font-size: 1.55rem; font-weight: 600; }
+      .cal-btn { background: var(--surface-2); border: 1px solid var(--line); color: var(--ink); border-radius: 8px; padding: 7px 14px; font-family: inherit; font-weight: 700; font-size: 1.05rem; cursor: pointer; line-height: 1.2; }
+      .cal-btn:hover { border-color: var(--gold); color: var(--wine); }
+      .cal-btn-hoje { font-size: .88rem; }
+      .cal-semana, .cal-grade { display: grid; grid-template-columns: repeat(7, 1fr); gap: 5px; }
+      .cal-semana span { text-align: center; font-size: .74rem; letter-spacing: .07em; text-transform: uppercase; color: var(--ink-soft); font-weight: 700; padding: 2px 0 6px; }
+      .cal-dia { background: var(--surface); border: 1px solid var(--line); border-top: 3px solid var(--line); border-radius: 6px; min-height: 86px; padding: 5px 6px; text-align: left; font-family: inherit; cursor: pointer; color: var(--ink); display: flex; flex-direction: column; gap: 2px; width: 100%; }
+      .cal-dia:hover { border-color: var(--gold); }
+      .cal-dia .cal-num { font-weight: 700; font-size: .95rem; line-height: 1.2; }
+      .cal-dia.dom .cal-num { color: var(--wine); }
+      .cal-dia.fora { opacity: .38; }
+      .cal-dia.hoje { background: var(--gold-soft); border-color: var(--gold); }
+      .cal-dia.sel { box-shadow: inset 0 0 0 2px var(--wine); }
+      .cal-dia.t-advento, .cal-dia.t-quaresma { border-top-color: #7d5ba6; }
+      .cal-dia.t-natal, .cal-dia.t-pascal { border-top-color: var(--gold); }
+      .cal-dia.t-comum { border-top-color: #5c8a4d; }
+      .cal-dia.t-triduo { border-top-color: var(--wine); }
+      .cal-festa { display: block; font-size: .68rem; line-height: 1.25; color: var(--ink-soft); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+      .cal-festa.principal { color: var(--wine); font-weight: 700; }
+      .cal-mais { font-size: .66rem; color: var(--gold); font-weight: 700; }
+      .cal-legenda { display: flex; flex-wrap: wrap; gap: 7px 18px; margin-top: 14px; font-size: .85rem; color: var(--ink-soft); }
+      .cal-legenda .item { display: inline-flex; align-items: center; }
+      .amostra { display: inline-block; width: 15px; height: 5px; border-radius: 2px; margin-right: 6px; flex: none; }
+      .amostra.t-advento, .amostra.t-quaresma { background: #7d5ba6; }
+      .amostra.t-natal, .amostra.t-pascal { background: var(--gold); }
+      .amostra.t-comum { background: #5c8a4d; }
+      .amostra.t-triduo { background: var(--wine); }
+      .cal-detalhe { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; box-shadow: var(--shadow); padding: 18px 20px; margin-bottom: 6px; }
+      .cal-detalhe h3 { margin: 0 0 6px; font-size: 1.45rem; font-weight: 600; }
+      .cal-detalhe .cal-tempo { display: inline-flex; align-items: center; font-size: .85rem; font-weight: 700; color: var(--ink-soft); margin: 0 0 10px; }
+      .cal-detalhe ul { list-style: none; margin: 0; padding: 0; }
+      .cal-detalhe li { padding: 9px 0; border-top: 1px dashed var(--line); }
+      .cal-detalhe li:first-child { border-top: none; padding-top: 2px; }
+      .cal-detalhe li strong { font-family: "EB Garamond", Georgia, serif; font-size: 1.18rem; font-weight: 600; }
+      .cal-detalhe li .grau { color: var(--gold); font-weight: 700; font-size: .85rem; margin-left: 6px; white-space: nowrap; }
+      .cal-detalhe li p { margin: 3px 0 0; color: var(--ink-soft); font-size: .96rem; }
+      .cal-detalhe .cal-simples { color: var(--ink-soft); margin: 0 0 6px; }
+      .cal-detalhe .cal-missa { margin: 10px 0 0; font-size: .92rem; color: var(--wine); font-weight: 600; }
+      @media (max-width: 620px) {
+        .cal-caixa { padding: 10px; }
+        .cal-dia { min-height: 62px; padding: 4px; border-radius: 5px; }
+        .cal-dia .cal-num { font-size: .85rem; }
+        .cal-festa { font-size: .58rem; }
+        .cal-titulo { font-size: 1.22rem; }
+        .cal-btn { padding: 6px 10px; }
+      }
+
+
+      /* ---------- portas, busca geral, indice A-Z, lema ---------- */
+      .lema { font-family: "EB Garamond", Georgia, serif; font-style: italic; font-size: 1.08rem; color: var(--gold); margin: 0 auto 14px; max-width: 640px; }
+      .lema .lema-ref { font-style: normal; font-size: .92rem; color: var(--ink-soft); }
+      section.portas { padding-top: 26px; }
+      .busca-geral { max-width: 720px; margin: 0 auto 22px; }
+      .busca-geral label { display: block; font-family: "EB Garamond", Georgia, serif; font-size: 1.3rem; font-weight: 600; margin-bottom: 8px; text-align: center; }
+      .busca-geral input {
+        width: 100%; padding: 13px 18px; font: inherit; font-size: 1.02rem;
+        color: var(--ink); background: var(--surface);
+        border: 1px solid var(--line); border-radius: 999px; box-shadow: var(--shadow);
+      }
+      .busca-geral input:focus { outline: 2px solid var(--gold); outline-offset: 1px; }
+      .busca-resultados {
+        margin-top: 8px; background: var(--surface); border: 1px solid var(--line);
+        border-radius: 8px; box-shadow: var(--shadow); overflow: hidden; text-align: left;
+      }
+      .busca-item { display: flex; align-items: baseline; gap: 10px; padding: 10px 16px; text-decoration: none; color: var(--ink); border-bottom: 1px solid var(--line); }
+      .busca-item:last-child { border-bottom: none; }
+      .busca-item:hover, .busca-item:focus { background: var(--surface-2); }
+      .busca-item-titulo { font-weight: 600; }
+      .busca-item-tipo { margin-left: auto; flex: none; font-size: .74rem; letter-spacing: .06em; text-transform: uppercase; color: var(--gold); font-weight: 700; }
+      .busca-mais { padding: 8px 16px; font-size: .88rem; color: var(--ink-soft); }
+      .busca-vazio { margin: 10px 0 0; text-align: center; color: var(--ink-soft); font-size: .95rem; }
+      .portas-intro { text-align: center; max-width: 680px; margin: 0 auto 16px; color: var(--ink-soft); }
+      .portas-intro strong { color: var(--ink); }
+      .portas-grade { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+      @media (max-width: 700px) { .portas-grade { grid-template-columns: 1fr; } }
+      .porta {
+        background: var(--surface); border: 1px solid var(--line); border-radius: 8px;
+        box-shadow: var(--shadow); padding: 22px 24px; display: flex; flex-direction: column; gap: 10px;
+      }
+      .porta h3 { margin: 0; font-size: 1.45rem; font-weight: 600; }
+      .porta .porta-modo { font-size: .74rem; letter-spacing: .09em; text-transform: uppercase; color: var(--gold); font-weight: 700; }
+      .porta p { margin: 0; color: var(--ink-soft); }
+      .porta-acoes { margin-top: auto; display: flex; flex-direction: column; gap: 8px; padding-top: 6px; }
+      .porta-btn {
+        display: block; text-align: center; text-decoration: none; cursor: pointer;
+        font: inherit; font-weight: 700; font-size: .98rem;
+        padding: 11px 16px; border-radius: 999px; border: 1px solid var(--wine);
+        background: var(--wine); color: #fff;
+      }
+      .porta-btn:hover { filter: brightness(1.08); }
+      @media (prefers-color-scheme: dark) { .porta-btn { color: #1c1216; } }
+      .porta-btn.secundario { background: transparent; color: var(--wine); }
+      .porta-btn.secundario:hover { background: var(--wine-soft); filter: none; }
+      .continuar-info { font-size: .9rem; color: var(--ink-soft); text-align: center; min-height: 1.2em; }
+      .prova { scroll-margin-top: 72px; }
+      .az-letras { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 20px; }
+      .az-letras a {
+        text-decoration: none; font-weight: 700; font-size: .92rem; color: var(--wine);
+        border: 1px solid var(--line); border-radius: 6px; padding: 4px 10px; background: var(--surface);
+      }
+      .az-letras a:hover { background: var(--wine-soft); }
+      .az-grupo { scroll-margin-top: 72px; margin-bottom: 18px; }
+      .az-letra { font-size: 1.6rem; color: var(--gold); margin: 0 0 6px; border-bottom: 1px solid var(--line); padding-bottom: 2px; }
+      .az-lista { list-style: none; margin: 0; padding: 0; columns: 2; column-gap: 36px; }
+      @media (max-width: 700px) { .az-lista { columns: 1; } }
+      .az-lista li { padding: 5px 0; break-inside: avoid; border-bottom: 1px dashed var(--line); }
+      .az-lista a { text-decoration: none; font-weight: 600; }
+      .az-lista a:hover { text-decoration: underline; }
+      .az-tipo { font-size: .72rem; letter-spacing: .05em; text-transform: uppercase; color: var(--ink-soft); white-space: nowrap; }
+      .lema-rodape { font-family: "EB Garamond", Georgia, serif; font-style: italic; font-size: 1.05rem; color: var(--gold); margin: 0 0 8px; }
+
+      /* ---------- fecho ---------- */
+      .fecho { text-align: center; padding: 34px 0 10px; }
+      .fecho h2 { font-size: 2rem; margin: 0 0 8px; }
+      .fecho p { max-width: 640px; margin: 0 auto 10px; color: var(--ink-soft); }
+      footer { border-top: 1px solid var(--line); margin-top: 36px; padding: 20px 0 34px; color: var(--ink-soft); font-size: .88rem; text-align: center; }
+
+      /* ---------- fale conosco: formulario de contato ---------- */
+      .contato-caixa { background: var(--surface); border: 1px solid var(--gold); border-radius: 8px; padding: 22px 24px; box-shadow: var(--shadow); margin-bottom: 22px; }
+      .contato-caixa h3 { margin: 0 0 6px; font-size: 1.5rem; line-height: 1.2; font-weight: 600; }
+      .contato-caixa > p { margin: 0 0 16px; color: var(--ink-soft); }
+      .contato-linha { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+      @media (max-width: 700px) { .contato-linha { grid-template-columns: 1fr; } .contato-caixa { padding: 18px; } }
+      .contato-campo { margin-bottom: 14px; }
+      .contato-campo label { display: block; font-weight: 700; font-size: .95rem; margin-bottom: 5px; }
+      .contato-campo label .opcional { font-weight: 400; color: var(--ink-soft); font-size: .88rem; }
+      .contato-campo input, .contato-campo select, .contato-campo textarea {
+        width: 100%; padding: 11px 13px; font: inherit; font-size: 1rem;
+        color: var(--ink); background: var(--surface);
+        border: 1px solid var(--line); border-radius: 8px;
+      }
+      .contato-campo textarea { resize: vertical; min-height: 150px; line-height: 1.5; }
+      .contato-campo input:focus, .contato-campo select:focus, .contato-campo textarea:focus { outline: 2px solid var(--gold); outline-offset: 1px; }
+      .contato-enviar {
+        display: inline-block; background: var(--wine); color: #fff; border: 1px solid var(--wine);
+        font: inherit; font-weight: 700; font-size: 1rem;
+        padding: 12px 30px; border-radius: 999px; cursor: pointer;
+      }
+      .contato-enviar:hover { filter: brightness(1.08); }
+      @media (prefers-color-scheme: dark) { .contato-enviar { color: #1c1216; } }
+      .contato-nota { font-size: .9rem; color: var(--ink-soft); margin: 12px 0 0; }
+
+      @media (max-width: 700px) {
+        article.verbete { grid-template-columns: 1fr; padding: 16px; gap: 14px; }
+        article.verbete figure img { max-height: 300px; }
+        table.consulta thead { display: none; }
+        table.consulta, table.consulta tbody, table.consulta tr, table.consulta td { display: block; width: 100%; }
+        table.consulta tr { padding: 10px 14px; border-bottom: 1px solid var(--line); }
+        table.consulta td { border-bottom: none; padding: 1px 0; white-space: normal; }
+        .papa { grid-template-columns: 36px 1fr; padding: 10px 4px; }
+        .papa .anos { display: block; margin-left: 0; }
+      }
+      /* ---------- paginas: cada parte em sua pagina ---------- */
+      /* Sem JavaScript, o site segue como sempre foi: tudo numa pagina so.
+         Com JavaScript (classe .paginas-js no <html>), so a pagina ativa
+         aparece; as demais saem da vista, mas nao do documento — busca,
+         progresso do curso e links antigos continuam valendo. */
+      html.paginas-js main > section:not(.pagina-ativa),
+      html.paginas-js main > .fecho:not(.pagina-ativa),
+      html.paginas-js header.hero:not(.pagina-ativa),
+      html.paginas-js #o-barqueiro:not(.pagina-ativa),
+      html.paginas-js #destaques:not(.pagina-ativa),
+      html.paginas-js #portas:not(.pagina-ativa),
+      html.paginas-js #paginas:not(.pagina-ativa) { display: none; }
+      [id] { scroll-margin-top: 72px; }
+      .barra-atalhos a.ativo { background: var(--surface-2); color: var(--wine); }
+
+      /* barras de navegacao dentro de cada pagina de conteudo */
+      .pagina-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 14px; font-size: .92rem; font-weight: 600; }
+      .pagina-nav a { text-decoration: none; }
+      .pagina-nav a:hover { text-decoration: underline; }
+      .pagina-nav .pagina-nav-casa { color: var(--wine); }
+      .pagina-nav .pagina-nav-sep { color: var(--line); }
+      .pagina-nav-topo { border-bottom: 1px dashed var(--line); padding-bottom: 10px; margin-bottom: 20px; }
+      .pagina-nav-rodape { border-top: 1px dashed var(--line); padding-top: 12px; margin-top: 30px; }
+
+      /* diretorio de paginas, na pagina inicial */
+      .paginas-grade { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+      @media (max-width: 900px) { .paginas-grade { grid-template-columns: repeat(2, 1fr); } }
+      @media (max-width: 600px) { .paginas-grade { grid-template-columns: 1fr; } }
+      .paginas-grupo { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 16px 18px; box-shadow: var(--shadow); }
+      .paginas-grupo h3 {
+        margin: 0 0 8px; font-family: "Source Sans 3", sans-serif;
+        font-size: .78rem; letter-spacing: .09em; text-transform: uppercase;
+        color: var(--gold); font-weight: 700;
+      }
+      .paginas-grupo ul { list-style: none; margin: 0; padding: 0; }
+      .paginas-grupo li { padding: 3px 0; border-bottom: 1px dashed var(--line); }
+      .paginas-grupo li:last-child { border-bottom: none; }
+      .paginas-grupo a { text-decoration: none; font-weight: 600; font-size: .95rem; color: var(--ink-soft); }
+      .paginas-grupo a:hover { color: var(--wine); text-decoration: underline; }
+
+      @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    </style>
+    <style>.carrossel .slide { display: grid; margin-bottom: 10px; } .carrossel-barra { display: none; }</style>
+  </head>
+  <body>
+    <main class="wrap">
+      <nav class="pagina-nav pagina-nav-topo"><a class="pagina-nav-casa" href="https://linhadafe.com/">← A Linha da Fé</a><span class="pagina-nav-sep">·</span><a href="/jesuitas-brasil">Os Primeiros Jesuítas do Brasil</a><span class="pagina-nav-sep">·</span><a href="/d-sebastiao">D. Sebastião e o Sebastianismo</a><span class="pagina-nav-sep">·</span><a href="/escravidao">Contra a Escravidão</a></nav>
+<section id="linha-do-tempo" data-atualizado="2026-11-28">
+        <div class="sec-head">
+          <h2>Linha do Tempo — de Adão e Eva até hoje <span class="nivel nivel-hist">História</span></h2>
+          <p>Toda a Linha da Fé pousada num eixo só: começa em Adão e Eva, desce pelos patriarcas, reis e profetas, passa pelo centro — a Encarnação, que divide o próprio calendário em antes e depois de Cristo —, cruza o Atlântico com Portugal, enraíza-se no Brasil e chega ao dia de hoje. Cada evento diz <strong>quando</strong> foi e abre a página onde ele é contado por inteiro. E no fim da linha há um marcador com o seu lugar: <strong>onde você está</strong>.</p>
+        </div>
+
+        <div class="tl-nota">
+          <h3>Como ler as datas — com honestidade</h3>
+          <ul>
+            <li><strong>“c.” quer dizer <em>cerca de</em></strong>: a data é aproximada, não exata.</li>
+            <li><strong>Os primeiros tempos não têm calendário.</strong> A Bíblia conta <em>o que</em> aconteceu — a Criação, a Queda, o Dilúvio —, não em que ano. Cronologias antigas que marcam, por exemplo, a Criação por volta de 4000 a.C. são estimativas de estudiosos de outros séculos: tradição respeitável, mas <strong>não é dado da fé</strong>. Por isso, nesta linha, os tempos das origens aparecem sem ano.</li>
+            <li><strong>De Abraão aos reis</strong>, as datas seguem a cronologia tradicional e continuam aproximadas; tornam-se firmes a partir do Exílio (séc. VI a.C.) e seguras na era dos impérios.</li>
+            <li><strong>Até o centro guarda uma curiosidade honesta:</strong> Jesus nasceu por volta de 6–4 <em>antes</em> de Cristo — o monge Dionísio, que no séc. VI criou a contagem dos anos “depois de Cristo”, errou a conta por alguns anos, e o erro ficou no calendário do mundo inteiro.</li>
+          </ul>
+        </div>
+
+        <div class="tl-eixo-legenda" aria-hidden="true"><span>◀ a.C. — antes de Cristo</span><span>depois de Cristo — d.C. ▶</span></div>
+        <div class="tl-eixo" role="img" aria-label="Esquema do eixo da linha: à esquerda, os tempos antes de Cristo — as origens, os patriarcas, o Êxodo, os reis e os profetas; ao centro, a Encarnação de Cristo; à direita, depois de Cristo — os apóstolos, a Cristandade, a fé que chega ao Brasil; e no extremo direito, hoje, onde você está.">
+          <span>As origens</span><span class="seta" aria-hidden="true">→</span>
+          <span>Patriarcas</span><span class="seta" aria-hidden="true">→</span>
+          <span>Êxodo, Reis e Profetas</span><span class="seta" aria-hidden="true">→</span>
+          <span class="tl-eixo-centro">✝ A Encarnação</span><span class="seta" aria-hidden="true">→</span>
+          <span>Apóstolos e mártires</span><span class="seta" aria-hidden="true">→</span>
+          <span>A Cristandade</span><span class="seta" aria-hidden="true">→</span>
+          <span>A fé chega ao Brasil</span><span class="seta" aria-hidden="true">→</span>
+          <span class="tl-eixo-voce">Você está aqui · hoje</span>
+        </div>
+        <p class="tl-eixo-nota">O esquema não está em escala — se estivesse, os dois mil anos depois de Cristo ocupariam um terço da linha inteira, e os cinco séculos do Brasil, um palmo no fim dela. É esse palmo que você habita.</p>
+
+        <div class="tl-era">
+          <h3>As origens <span>tempos primordiais — sem data: a fé professa os fatos, não o calendário</span></h3>
+          <ul class="tl">
+            <li class="tl-evento">
+              <span class="tl-data">No princípio</span>
+              <div class="tl-corpo">
+                <h4><a href="https://linhadafe.com/#adao">A Criação</a></h4>
+                <p>Deus cria o céu e a terra e, no sexto dia, o homem e a mulher à sua imagem e semelhança (Gn 1). É o primeiro elo da linha: tudo o que vem depois nasce daqui.</p>
+              </div>
+            </li>
+            <li class="tl-evento">
+              <span class="tl-data">Tempos das origens</span>
+              <div class="tl-corpo">
+                <h4><a href="https://linhadafe.com/#adao">Adão e Eva — a Queda e a primeira promessa</a></h4>
+                <p>No jardim do Éden, os primeiros pais desobedecem e o pecado entra no mundo; mas Deus promete, já ali, um descendente da mulher que esmagará a cabeça da serpente (Gn 3,15) — a promessa que a linha inteira vai perseguir, de geração em geração.</p>
+              </div>
+            </li>
+            <li class="tl-evento">
+              <span class="tl-data">Tempos das origens</span>
+              <div class="tl-corpo">
+                <h4><a href="https://linhadafe.com/#noe">Noé e o Dilúvio</a></h4>
+                <p>A humanidade corrompe-se; Noé constrói a arca e Deus faz aliança com ele e com toda a carne, sob o sinal do arco-íris (Gn 6–9). A linha recomeça a partir de uma só família.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="tl-era">
+          <h3>Os Patriarcas <span>c. 2000–1700 a.C. · datas tradicionais, aproximadas</span></h3>
+          <ul class="tl">
+            <li class="tl-evento">
+              <span class="tl-data">c. 2000 a.C.</span>
+              <div class="tl-corpo">
+                <h4><a href="https://linhadafe.com/#abraao">Abraão, o pai da fé</a></h4>
+                <p>Deus chama Abrão da cidade de Ur e promete-lhe terra, descendência numerosa e, na sua descendência, bênção para todas as nações da terra (Gn 12). É a promessa que atravessa os milênios — e dela nascem as três grandes religiões da <a href="https://linhadafe.com/#arvore-abraao">árvore de Abraão</a>.</p>
+              </div>
+            </li>
+            <li class="tl-evento">
+              <span class="tl-data">c. séc. XIX–XVIII a.C.</span>
+              <div class="tl-corpo">
+                <h4><a href="https://linhadafe.com/#jaco">Isaac e Jacó — nasce Israel</a></h4>
+                <p>A promessa passa de pai para filho: Isaac, e Jacó — que, depois de lutar com Deus, recebe o nome de <strong>Israel</strong>. Os seus doze filhos serão as doze tribos do povo escolhido.</p>
+              </div>
+            </li>
+            <li class="tl-evento">
+              <span class="tl-data">c. séc. XVIII–XVII a.C.</span>
+              <div class="tl-corpo">
+                <h4><a href="https://linhadafe.com/#jose">José no Egito</a></h4>
+                <p>Vendido pelos irmãos, José torna-se o segundo homem do Egito e salva a própria família da fome: “Vós planejastes o mal contra mim; Deus o transformou em bem” (Gn 50,20). A família de Jacó desce ao Egito — onde crescerá até se tornar um povo.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="tl-era">
+          <h3>O Êxodo e a Terra Prometida <span>c. séc. XIII–XI a.C.</span></h3>
+          <ul class="tl">
+            <li class="tl-evento">
+              <span class="tl-data">c. 1250 a.C. · data tradicional</span>
+              <div class="tl-corpo">
+                <h4><a href="https://linhadafe.com/#moises-exodo">Moisés — o Êxodo, a Páscoa e a Lei</a></h4>
+                <p>Deus liberta Israel da escravidão do Egito pela mão de Moisés: a Páscoa, a travessia do mar Vermelho e, no monte Sinai, a Lei e a Aliança. É o acontecimento fundador do povo — e a figura de tudo o que Cristo fará.</p>
+              </div>
+            </li>
+            <li class="tl-evento">
+              <span class="tl-data">c. 1200–1020 a.C.</span>
+              <div class="tl-corpo">
+                <h4><a href="https://linhadafe.com/#josue">Josué e os Juízes</a></h4>
+                <p>Sob Josué, o povo entra na Terra Prometida; nos séculos seguintes, os juízes — Débora, Gideão, Sansão — levantam-se nos dias de perigo, num ciclo de queda, clamor e libertação.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="tl-era">
+          <h3>Reis, Templo e Profetas <span>c. 1020–538 a.C.</span></h3>
+          <ul class="tl">
+            <li class="tl-evento">
+              <span class="tl-data">c. 1020 a.C.</span>
+              <div class="tl-corpo">
+                <h4><a href="https://linhadafe.com/#samuel">Samuel unge os primeiros reis</a></h4>
+                <p>O profeta Samuel unge Saul e, depois dele, o jovem pastor Davi: Israel torna-se um reino — e a promessa de Deus ganha um trono.</p>
+              </div>
+            </li>
+            <li class="tl-evento">
+              <span class="tl-data">c. 1010–970 a.C.</span>
+              <div class="tl-corpo">
+                <h4><a href="https://linhadafe.com/#davi">Davi — o rei pastor</a></h4>
+                <p>Davi faz de Jerusalém a capital e recebe de Deus a promessa de um trono eterno para a sua descendência (2Sm 7). É dessa casa que nascerá o Messias — e é por isso que os Evangelhos chamam Jesus de “filho de Davi”.</p>
+              </div>
+            </li>
+            <li class="tl-evento">
+              <span class="tl-data">c. 970–931 a.C.</span>
+              <div class="tl-corpo">
+                <h4><a href="https://linhadafe.com/#salomao">Salomão constrói o Templo</a></h4>
+                <p>O filho de Davi levanta em Jerusalém o Templo, a casa de Deus no meio do seu povo — o centro do culto de Israel por quase mil anos.</p>
+              </div>
+            </li>
+            <li class="tl-evento">
+              <span class="tl-data">séc. IX a.C.</span>
+              <div class="tl-corpo">
+                <h4><a href="https://linhadafe.com/#elias">Elias no monte Carmelo</a></h4>
+                <p>Num Israel dividido entre Deus e Baal, Elias desafia sozinho os 450 profetas do ídolo — e o fogo desce do céu. É o profeta que não morreu: arrebatado num carro de fogo, e Israel ficou à espera da sua volta.</p>
+              </div>
+            </li>
+            <li class="tl-evento">
+              <span class="tl-data">séc. VIII a.C.</span>
+              <div class="tl-corpo">
+                <h4><a href="https://linhadafe.com/#isaias">Isaías — o profeta do Messias</a></h4>
+                <p>Isaías anuncia a virgem que conceberá o Emanuel (Is 7,14) e o Servo Sofredor que carregará os pecados de muitos (Is 53): o retrato mais nítido de Cristo, desenhado séculos antes dele — o mesmo que Israel ainda lê à espera do <a href="https://linhadafe.com/#messias-servo">Messias que há de vir</a>.</p>
+              </div>
+            </li>
+            <li class="tl-evento">
+              <span class="tl-data">586 a.C.</span>
+              <div class="tl-corpo">
+                <h4><a href="https://linhadafe.com/#daniel">A queda de Jerusalém e o Exílio</a></h4>
+                <p>Nabucodonosor destrói a cidade e o Templo e leva o povo cativo para a Babilônia. Na corte do exílio, o jovem Daniel permanece fiel ao seu Deus — e anuncia um reino que não terá fim.</p>
+              </div>
+            </li>
+            <li class="tl-evento">
+              <span class="tl-data">538 a.C.</span>
+              <div class="tl-corpo">
+                <h4><a href="https://linhadafe.com/#judaismo">O regresso do Exílio</a></h4>
+                <p>Ciro, rei da Pérsia, permite a volta: o povo regressa, reconstrói o Templo (515 a.C.) e reorganiza-se em torno da Lei. Desse cadinho nasce o judaísmo que, cinco séculos depois, encontrará Jesus.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="tl-era">
+          <h3>O centro da linha — Cristo <span>séc. I · o eixo do calendário e da história</span></h3>
+          <ul class="tl">
+            <li class="tl-evento centro">
+              <span class="tl-data">c. 6–4 a.C. · o centro</span>
+              <div class="tl-corpo">
+                <h4><a href="https://linhadafe.com/#cristo">A Encarnação — nasce Jesus</a></h4>
+                <p>O centro da linha e da história: <strong>o Verbo fez-se carne</strong> (Jo 1,14). <a href="https://linhadafe.com/#maria-jose">Maria</a> diz o seu “sim” em Nazaré, e Jesus nasce em Belém, da casa de Davi — a promessa feita a Abraão e a Davi cumpre-se. O mundo inteiro passa a contar os anos a partir daqui: antes e depois dele. (E sim, ele nasce “antes de Cristo”: o monge Dionísio errou a conta no séc. VI, e o erro ficou.)</p>
+              </div>
+            </li>
+            <li class="tl-evento">
+              <span class="tl-data">c. 27–30 d.C.</span>
+              <div class="tl-corpo">
+                <h4><a href="https://linhadafe.com/#joao-batista">João Batista — a voz que prepara o caminho</a></h4>
+                <p>O último dos profetas aponta o primeiro dos tempos novos: “Eis o Cordeiro de Deus” (Jo 1,29). Jesus é batizado no rio Jordão e começa a sua vida pública.</p>
+              </div>
+            </li>
+            <li class="tl-evento">
+              <span class="tl-data">c. 30–33 d.C.</span>
+              <div class="tl-corpo">
+                <h4><a href="https://linhadafe.com/#cristo">Paixão, Morte e Ressurreição</a></h4>
+                <p>Na Última Ceia, Jesus entrega o seu corpo e o seu sangue na <a href="https://linhadafe.com/#eucaristia">Eucaristia</a>; no dia seguinte, morre na cruz — e, ao terceiro dia, ressuscita. É o eixo sobre o qual gira tudo: sem a Ressurreição, a linha teria parado aqui.</p>
+              </div>
+            </li>
+            <li class="tl-evento">
+              <span class="tl-data">c. 30–33 d.C.</span>
+              <div class="tl-corpo">
+                <h4><a href="https://linhadafe.com/#apostolos">Pentecostes — nasce a Igreja</a></h4>
+                <p>Cinquenta dias depois da Páscoa, o Espírito Santo desce sobre os apóstolos reunidos com Maria: a Igreja nasce e começa a anunciar. A linha, que era a de um só povo, abre-se a todas as nações da terra.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="tl-era">
+          <h3>A Igreja espalha-se pelo mundo <span>séc. I–V</span></h3>
+          <ul class="tl">
+            <li class="tl-evento">
+              <span class="tl-data">c. 45–67 d.C.</span>
+              <div class="tl-corpo">
+                <h4><a href="https://linhadafe.com/#apostolos">Paulo, o apóstolo das nações</a></h4>
+                <p>Paulo atravessa o Império Romano anunciando Cristo aos gentios; em Roma, Pedro e Paulo selam o testemunho com o martírio, sob Nero. Começa então a <a href="https://linhadafe.com/#sucessao">sucessão apostólica</a> — que nunca mais se rompeu.</p>
+              </div>
+            </li>
+            <li class="tl-evento">
+              <span class="tl-data">70 d.C.</span>
+              <div class="tl-corpo">
+                <h4><a href="https://linhadafe.com/#judaismo">A destruição do Templo de Jerusalém</a></h4>
+                <p>As legiões de Tito destroem a cidade e o Templo, como o próprio Jesus havia anunciado. O judaísmo reorganiza-se sem o Templo, em torno da Torá e da sinagoga — e os caminhos da Igreja e da sinagoga separam-se de vez.</p>
+              </div>
+            </li>
+            <li class="tl-evento">
+              <span class="tl-data">313 d.C.</span>
+              <div class="tl-corpo">
+                <h4><a href="https://linhadafe.com/#constantino">O Édito de Milão — a Igreja respira</a></h4>
+                <p>Depois da visão da cruz na ponte Mílvia (312), Constantino concede liberdade de culto aos cristãos: termina a era das perseguições e das catacumbas, e a Igreja sai à luz do dia.</p>
+              </div>
+            </li>
+            <li class="tl-evento">
+              <span class="tl-data">325 d.C.</span>
+              <div class="tl-corpo">
+                <h4><a href="https://linhadafe.com/#concilios">Niceia — “consubstancial ao Pai”</a></h4>
+                <p>O primeiro concílio ecumênico defende, contra Ário, que Jesus é Deus verdadeiro, da mesma substância do Pai — a fé que ainda hoje rezamos no Credo.</p>
+              </div>
+            </li>
+            <li class="tl-evento">
+              <span class="tl-data">431 d.C.</span>
+              <div class="tl-corpo">
+                <h4><a href="https://linhadafe.com/#maria-mae-igreja">Éfeso — Maria, Mãe de Deus</a></h4>
+                <p>O concílio de Éfeso proclama Maria <em>Theotókos</em>, Mãe de Deus: quem defende o título dela está, na verdade, a defender quem é o Filho.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="tl-era">
+          <h3>A Cristandade <span>séc. VIII–XIV</span></h3>
+          <ul class="tl">
+            <li class="tl-evento">
+              <span class="tl-data">732</span>
+              <div class="tl-corpo">
+                <h4><a href="https://linhadafe.com/#martel">Poitiers — o avanço detido</a></h4>
+                <p>Carlos Martel vence os exércitos muçulmanos em Poitiers e detém o avanço sobre a Europa: a Cristandade ganha séculos para florescer.</p>
+              </div>
+            </li>
+            <li class="tl-evento">
+              <span class="tl-data">1054</span>
+              <div class="tl-corpo">
+                <h4><a href="https://linhadafe.com/#cismas">O Grande Cisma</a></h4>
+                <p>Constantinopla e Roma rompem a comunhão: nasce a ferida entre Oriente e Ocidente que dura até hoje — e que a linha carrega como dor, não como destino.</p>
+              </div>
+            </li>
+            <li class="tl-evento">
+              <span class="tl-data">1099–1119</span>
+              <div class="tl-corpo">
+                <h4><a href="https://linhadafe.com/#payens">Cruzadas e Templários</a></h4>
+                <p>Jerusalém é retomada (1099), sob o comando de <a href="https://linhadafe.com/#godofredo">Godofredo de Bulhão</a>, e, para proteger os peregrinos, nasce a Ordem dos Templários (c. 1119): monges e soldados sob o lema tirado do Salmo 115,1 — o mesmo lema desta página. A história deles está nas <a href="https://linhadafe.com/#ordens-templarias">Ordens Templárias</a>.</p>
+              </div>
+            </li>
+            <li class="tl-evento">
+              <span class="tl-data">1139</span>
+              <div class="tl-corpo">
+                <h4><a href="https://linhadafe.com/#afonso">Ourique — nasce Portugal</a></h4>
+                <p>Na batalha de Ourique, D. Afonso Henriques vence e é aclamado rei: nasce Portugal — o país que, séculos depois, levará a cruz pintada nas velas até ao outro lado do oceano.</p>
+              </div>
+            </li>
+            <li class="tl-evento">
+              <span class="tl-data">1307–1314</span>
+              <div class="tl-corpo">
+                <h4><a href="https://linhadafe.com/#molay">O fim dos Templários</a></h4>
+                <p>Presos de surpresa numa sexta-feira, 13 de outubro de 1307, os templários veem a sua Ordem suprimida (1312); o último grão-mestre, Jacques de Molay, morre na fogueira em Paris (1314), fiel até ao fim.</p>
+              </div>
+            </li>
+            <li class="tl-evento">
+              <span class="tl-data">1319</span>
+              <div class="tl-corpo">
+                <h4><a href="https://linhadafe.com/#ordens-templarias">A Ordem de Cristo — a cruz continua</a></h4>
+                <p>Em Portugal, o rei D. Dinis acolhe os cavaleiros e os bens do Templo na nova Ordem de Cristo: é a cruz templária que, um século depois, virá pintada nas velas das caravelas do Infante D. Henrique.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="tl-era">
+          <h3>Um mundo novo — a fé cruza o Atlântico <span>séc. XVI–XVIII</span></h3>
+          <p class="tl-era-intro">Em 1500, a linha atravessa o oceano. <strong>Por 322 anos (1500–1822), Portugal e Brasil foram uma história só</strong> — a mesma língua, a mesma fé, a mesma Coroa — e os acontecimentos dos dois lados do Atlântico costuram-se uns nos outros: a carta que parte para o rei, os jesuítas que desembarcam, o rei que Portugal espera, o pregador que defende os índios.</p>
+          <ul class="tl">
+            <li class="tl-evento">
+              <span class="tl-data">1500</span>
+              <div class="tl-corpo">
+                <h4><a href="/jesuitas-brasil#carta-caminha">A Carta de Caminha e a Primeira Missa</a></h4>
+                <p>A 22 de abril, a frota de Pedro Álvares Cabral avista a nova terra; a 26, celebra-se a <a href="https://linhadafe.com/#missa">primeira Missa</a>; e a <strong>1º de maio de 1500</strong>, o escrivão Pero Vaz de Caminha escreve ao rei D. Manuel <strong>a primeira carta do Brasil</strong> — a “certidão de nascimento” do país, que já nasce sob a cruz levantada em Porto Seguro. A carta, com os seus trechos, está na página dos <a href="/jesuitas-brasil">Primeiros Jesuítas do Brasil</a>.</p>
+              </div>
+            </li>
+            <li class="tl-evento">
+              <span class="tl-data">1517</span>
+              <div class="tl-corpo">
+                <h4><a href="https://linhadafe.com/#cismas">A Reforma — a Cristandade divide-se</a></h4>
+                <p>As 95 teses de Lutero abrem a fratura que dividirá o Ocidente entre católicos e protestantes. A Igreja responde reformando-se a si mesma no <a href="https://linhadafe.com/#concilios">concílio de Trento</a> (1545–1563).</p>
+              </div>
+            </li>
+            <li class="tl-evento">
+              <span class="tl-data">1537</span>
+              <div class="tl-corpo">
+                <h4><a href="/escravidao">Sublimis Deus — os índios são homens verdadeiros</a></h4>
+                <p>O papa Paulo III declara, na bula <em>Sublimis Deus</em>, que os povos da América são “verdadeiramente homens”, capazes da fé, e <strong>não podem ser privados da sua liberdade nem dos seus bens</strong> — a palavra da Igreja contra a escravidão indígena, doze anos antes de os jesuítas chegarem. É o ponto de partida da página <a href="/escravidao">Contra a Escravidão</a> — e uma das raízes da sua <a href="https://linhadafe.com/#doutrina-social">Doutrina Social</a>.</p>
+              </div>
+            </li>
+            <li class="tl-evento">
+              <span class="tl-data">1549</span>
+              <div class="tl-corpo">
+                <h4><a href="/jesuitas-brasil">Chegam os primeiros jesuítas do Brasil</a></h4>
+                <p>Com o governador-geral Tomé de Sousa, desembarcam na Bahia os primeiros jesuítas: o <strong>Pe. Manuel da Nóbrega</strong>, chefe da missão; o <strong>Pe. Juan de Azpilcueta Navarro</strong>, o primeiro a aprender a língua da terra e a evangelizar no meio dos índios; e os companheiros Leonardo Nunes, Antônio Pires, Vicente Rodrigues e Diogo Jácome. Em 1553, chegará um jovem de 19 anos chamado <strong>José de Anchieta</strong>.</p>
+              </div>
+            </li>
+            <li class="tl-evento">
+              <span class="tl-data">1551</span>
+              <div class="tl-corpo">
+                <h4><a href="https://linhadafe.com/#sucessao">A primeira diocese do Brasil</a></h4>
+                <p>Cria-se a diocese de São Salvador da Bahia: a Igreja, que chegara com as caravelas, ganha raiz, bispo e estrutura na nova terra — mais um elo da sucessão que vem dos apóstolos.</p>
+              </div>
+            </li>
+            <li class="tl-evento">
+              <span class="tl-data">1554–1557</span>
+              <div class="tl-corpo">
+                <h4><a href="/jesuitas-brasil#staden">Hans Staden — a testemunha de fora</a></h4>
+                <p>Um artilheiro alemão ao serviço dos portugueses é capturado pelos tupinambás no litoral de São Vicente (1554), vive cerca de nove meses cativo sob a ameaça do ritual antropofágico e, resgatado, publica em Marburgo (1557) a <em>História verídica…</em> — no Brasil, <em>Duas viagens ao Brasil</em>. Sem ser padre nem missionário, descreve de fora o mesmo mundo que as cartas de Nóbrega e Anchieta descrevem por dentro: o bloco dele está na página dos <a href="/jesuitas-brasil">Primeiros Jesuítas do Brasil</a>.</p>
+              </div>
+            </li>
+            <li class="tl-evento">
+              <span class="tl-data">1578</span>
+              <div class="tl-corpo">
+                <h4><a href="/d-sebastiao">Alcácer Quibir — o rei que não voltou</a></h4>
+                <p>D. Sebastião, rei de Portugal aos 24 anos, desaparece na batalha de Alcácer Quibir, no Marrocos — e o corpo nunca foi identificado com certeza. Portugal passa a esperá-lo: <strong>o Encoberto</strong>, que voltaria “numa manhã de nevoeiro”. A espera atravessará o Atlântico e reaparecerá, séculos depois, no sertão do Brasil — é o assunto da página <a href="/d-sebastiao">O Rei que Portugal Espera</a>.</p>
+              </div>
+            </li>
+            <li class="tl-evento">
+              <span class="tl-data">1608–1697</span>
+              <div class="tl-corpo">
+                <h4>Pe. Antônio Vieira — a voz dos índios</h4>
+                <p>Nascido em Lisboa e morto na Bahia, o maior pregador da língua portuguesa gasta a vida a defender — nos sermões e diante dos reis — a liberdade dos índios contra a escravidão dos colonos, e paga por isso com a perseguição e um processo na Inquisição. É o herdeiro direto da palavra de Nóbrega e da <em>Sublimis Deus</em>. É também ele quem dá forma erudita à espera do rei escondido: o <strong>Quinto Império</strong>, que anuncia a partir do profeta Daniel e das trovas de Bandarra — a ponte entre os jesuítas e <a href="/d-sebastiao">o rei que Portugal espera</a>.</p>
+              </div>
+            </li>
+            <li class="tl-evento">
+              <span class="tl-data">1683</span>
+              <div class="tl-corpo">
+                <h4><a href="https://linhadafe.com/#sobieski">Viena — a Europa resiste outra vez</a></h4>
+                <p>Sob o cerco otomano, Viena é libertada pela cavalaria do rei polonês Jan III Sobieski: a Cristandade, que já evangeliza um mundo novo, defende ainda a sua casa antiga.</p>
+              </div>
+            </li>
+            <li class="tl-evento">
+              <span class="tl-data">1755–1761</span>
+              <div class="tl-corpo">
+                <h4>Pombal — a grande viragem</h4>
+                <p>O marquês de Pombal abole a escravidão indígena na Amazônia (1755) e proíbe a entrada de escravos no próprio Portugal (1761) — mas expulsa os jesuítas de Portugal e do Brasil (1759), desmontando aldeias, colégios e missões de dois séculos. A linha atravessa a tempestade.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="tl-era">
+          <h3>Nação nova, mundo novo <span>1808 — hoje</span></h3>
+          <ul class="tl">
+            <li class="tl-evento">
+              <span class="tl-data">1808</span>
+              <div class="tl-corpo">
+                <h4>A corte atravessa o Atlântico</h4>
+                <p>Fugindo dos exércitos de Napoleão, a família real portuguesa desembarca no Brasil — primeiro em Salvador, depois no Rio de Janeiro, que se torna a capital do império: o único caso, na história, de uma colônia que vira a sede da metrópole.</p>
+              </div>
+            </li>
+            <li class="tl-evento">
+              <span class="tl-data">1823</span>
+              <div class="tl-corpo">
+                <h4>Bonifácio propõe o fim da escravidão</h4>
+                <p>Um ano depois da Independência (1822), José Bonifácio de Andrada e Silva — o Patriarca da Independência — apresenta à Assembleia Constituinte a proposta de abolir gradualmente o tráfico e a escravidão. A proposta não passa; mas fica plantada, como uma semente.</p>
+              </div>
+            </li>
+            <li class="tl-evento">
+              <span class="tl-data">1888</span>
+              <div class="tl-corpo">
+                <h4><a href="/escravidao">A Abolição — a Lei Áurea</a></h4>
+                <p>Depois da Lei do Ventre Livre (1871) e da Lei dos Sexagenários (1885), a princesa Isabel assina, a <strong>13 de maio de 1888</strong>, a Lei Áurea: termina a escravidão no Brasil — o último país do Ocidente a aboli-la. Uma luta de séculos, em que a palavra da Igreja esteve presente desde 1537 — contada, com os documentos e com as sombras, na página <a href="/escravidao">Contra a Escravidão</a>; a reparação da dignidade, porém, continua — e é parte da sua <a href="https://linhadafe.com/#doutrina-social">Doutrina Social</a>.</p>
+              </div>
+            </li>
+            <li class="tl-evento">
+              <span class="tl-data">1917</span>
+              <div class="tl-corpo">
+                <h4><a href="https://linhadafe.com/#fatima-profecias">Fátima — Portugal recebe uma visita do céu</a></h4>
+                <p>Na Cova da Iria, Nossa Senhora aparece a três pastorinhos em plena Primeira Guerra Mundial: o país que levara a fé ao Brasil recebe, ele mesmo, um sinal — e um pedido de oração e conversão para o mundo inteiro.</p>
+              </div>
+            </li>
+            <li class="tl-evento">
+              <span class="tl-data">1939–1945</span>
+              <div class="tl-corpo">
+                <h4><a href="https://linhadafe.com/#guerras-mundiais">A Igreja nas Guerras Mundiais</a></h4>
+                <p>Sob Pio XII, a Igreja atravessa a Segunda Guerra entre a diplomacia, o silêncio calculado e o resgate escondido de milhares de perseguidos — uma das páginas mais debatidas de toda a linha.</p>
+              </div>
+            </li>
+            <li class="tl-evento">
+              <span class="tl-data">1962–1965</span>
+              <div class="tl-corpo">
+                <h4><a href="https://linhadafe.com/#concilios">O Concílio Vaticano II</a></h4>
+                <p>João XXIII abre as janelas da Igreja ao mundo moderno, e Paulo VI conclui o concílio que renovou a liturgia e o diálogo com o mundo — sem tocar no depósito da fé recebido dos apóstolos.</p>
+              </div>
+            </li>
+            <li class="tl-evento">
+              <span class="tl-data">2025</span>
+              <div class="tl-corpo">
+                <h4><a href="https://linhadafe.com/#papas">Leão XIV — o 267º papa</a></h4>
+                <p>A linha dos sucessores de Pedro chega ao papa de hoje: de Pedro a Leão XIV, são 267 nomes numa cadeia sem interrupção — a mesma sucessão que desembarcou no Brasil em 1549 e 1551.</p>
+              </div>
+            </li>
+            <li class="tl-evento">
+              <span class="tl-data">2025</span>
+              <div class="tl-corpo">
+                <h4><a href="https://linhadafe.com/#carlo-acutis">São Carlo Acutis — o santo da internet</a></h4>
+                <p>Um adolescente italiano, morto aos 15 anos em 2006, é canonizado por Leão XIV: o primeiro santo <em>millennial</em>, que usou a internet para catalogar os milagres eucarísticos do mundo. A santidade chegou à era digital — à sua era.</p>
+              </div>
+            </li>
+            <li class="tl-evento voce" id="voce-esta-aqui">
+              <span class="tl-data">Hoje</span>
+              <div class="tl-corpo">
+                <span class="tl-voce-chip">Você está aqui</span>
+                <h4>A linha chega a você</h4>
+                <p>Você está no extremo vivo desta linha: a cerca de <strong>dois mil anos da Encarnação</strong> e a <strong>cinco séculos da primeira Missa no Brasil</strong>. Mas a linha não é um museu: ela continua em quem a recebe e a passa adiante — na sua casa, na sua família, na sua fé. Quer descobrir qual é o seu lugar nela? Comece por <a href="https://linhadafe.com/#minha-missao">qual é a minha missão?</a> — ou percorra <a href="https://linhadafe.com/#trilha-aprendizado">o Caminho</a>, lição por lição, desde o princípio.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="tl-fecho">
+          <p>A mesma linha, vista de outros ângulos: os <a href="https://linhadafe.com/#eras">Marcos no tempo e no espaço</a>, o <a href="https://linhadafe.com/#mapa">Mapa da Linha</a> elo por elo, e o <a href="https://linhadafe.com/#calendario">Calendário cristão</a> — o ano da Igreja, que faz a linha girar outra vez a cada Advento.</p>
+          <p class="lema">“Não a nós, Senhor, não a nós, mas ao teu nome dá a glória.” <span class="lema-ref">(Sl 115,1)</span></p>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

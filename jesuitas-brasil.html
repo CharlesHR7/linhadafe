@@ -1,0 +1,1295 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="assets/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png" />
+    <meta name="theme-color" content="#fbf9f4" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#16120d" media="(prefers-color-scheme: dark)" />
+    <title>Os Primeiros Jesuítas do Brasil — Nóbrega, Anchieta e a Carta de Caminha — A Linha da Fé</title>
+    <meta name="description" content="Os primeiros jesuítas do Brasil: o Pe. Manuel da Nóbrega, João de Azpilcueta Navarro e São José de Anchieta, a Carta de Caminha de 1500 e o relato de Hans Staden — a chegada da fé à terra, contada pelos documentos da época." />
+    <link rel="canonical" href="https://linhadafe.com/jesuitas-brasil" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --bg: #fbf9f4;
+        --surface: #ffffff;
+        --surface-2: #f3eee2;
+        --ink: #282219;
+        --ink-soft: #5d5342;
+        --line: #ddd2ba;
+        --wine: #7c1d2e;
+        --wine-soft: #f7e8ea;
+        --gold: #a07d1c;
+        --gold-soft: #f5edd3;
+        --shadow: 0 1px 3px rgba(60, 45, 10, .10), 0 8px 24px rgba(60, 45, 10, .06);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #16120d;
+          --surface: #211b14;
+          --surface-2: #2a2318;
+          --ink: #ece3d0;
+          --ink-soft: #b3a78d;
+          --line: #453a28;
+          --wine: #d98a97;
+          --wine-soft: #38222a;
+          --gold: #d3ab4a;
+          --gold-soft: #38300f;
+          --shadow: 0 1px 3px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3);
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Source Sans 3", system-ui, sans-serif;
+        line-height: 1.55;
+      }
+      h1, h2, h3, .serif { font-family: "EB Garamond", Georgia, serif; }
+      a { color: var(--wine); }
+      img { max-width: 100%; display: block; }
+      .wrap { max-width: 1060px; margin: 0 auto; padding: 0 20px; }
+
+      /* ---------- nav: barra fina + indice lateral recolhivel ---------- */
+      nav.topo {
+        position: sticky; top: 0; z-index: 60;
+        background: var(--bg);
+        border-bottom: 1px solid var(--line);
+      }
+      .barra {
+        max-width: 1060px; margin: 0 auto; padding: 7px 20px;
+        display: flex; align-items: center; gap: 10px;
+      }
+      summary.nav-toggle {
+        display: inline-flex; align-items: center; gap: 9px;
+        background: var(--wine); color: #fff; border: none; cursor: pointer;
+        font-family: inherit; font-weight: 700; font-size: .95rem;
+        padding: 8px 16px; border-radius: 999px; white-space: nowrap;
+        list-style: none; user-select: none;
+      }
+      summary.nav-toggle::-webkit-details-marker { display: none; }
+      details.indice[open ] summary.nav-toggle { filter: brightness(1.1); }
+      @media (prefers-color-scheme: dark) { .nav-toggle { color: #1c1216; } }
+      .nav-toggle .icone { font-size: 1.05rem; line-height: 1; }
+      .nav-toggle:hover { filter: brightness(1.08); }
+      .barra-atalhos { display: flex; align-items: center; gap: 2px; flex-wrap: wrap; flex: 1 1 auto; min-width: 0; }
+      .barra-atalhos a {
+        text-decoration: none; color: var(--ink-soft);
+        font-size: .88rem; font-weight: 600;
+        padding: 6px 11px; border-radius: 999px; white-space: nowrap;
+      }
+      .barra-atalhos a:hover { background: var(--surface-2); color: var(--wine); }
+      .barra .espaco { flex: 1; }
+      .barra-nota { font-size: .82rem; color: var(--ink-soft); font-style: italic; white-space: nowrap; }
+      @media (max-width: 860px) { .barra-nota { display: none; } }
+      /* Em telas estreitas, a barra vira uma faixa de rolagem horizontal:
+         todos os atalhos ficam alcancaveis por deslize, e o desvanecer
+         na borda direita indica que a faixa continua. */
+      @media (max-width: 620px) {
+        .barra-atalhos {
+          flex-wrap: nowrap; overflow-x: auto; overflow-y: hidden;
+          scrollbar-width: none; -webkit-overflow-scrolling: touch;
+          -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 30px), transparent);
+          mask-image: linear-gradient(to right, #000 calc(100% - 30px), transparent);
+        }
+        .barra-atalhos::-webkit-scrollbar { display: none; }
+        .barra-atalhos a { flex: 0 0 auto; }
+      }
+      @media (max-width: 430px) { .barra-atalhos a { padding: 6px 9px; font-size: .84rem; } }
+
+      /* painel lateral do indice (details: fechado, sai da arvore) */
+      details.indice { position: relative; }
+      details.indice:not([open]) .painel { display: none; }
+      details.grupo:not([open]) .grupo-links { display: none; }
+      .painel {
+        position: fixed; top: 0; left: 0; bottom: 0; z-index: 70;
+        width: min(330px, 88vw);
+        background: var(--surface);
+        border-right: 1px solid var(--line);
+        box-shadow: 12px 0 32px rgba(40, 30, 5, .22);
+        display: flex; flex-direction: column;
+      }
+      .nav-grupos { overflow-y: auto; padding: 8px 14px 28px; flex: 1; overscroll-behavior: contain; }
+      .grupo { border-bottom: 1px dashed var(--line); padding: 6px 0 10px; }
+      .grupo:last-child { border-bottom: none; }
+      summary.grupo-rotulo {
+        display: flex; align-items: center; justify-content: space-between; gap: 8px;
+        width: 100%; cursor: pointer; text-align: left;
+        font-family: inherit; font-size: .74rem; letter-spacing: .09em; text-transform: uppercase;
+        color: var(--gold); font-weight: 700; padding: 8px 6px 6px;
+        list-style: none; user-select: none;
+      }
+      summary.grupo-rotulo::-webkit-details-marker { display: none; }
+      summary.grupo-rotulo .grupo-seta { font-size: .72rem; transition: transform .15s ease; }
+      details.grupo:not([open ]) summary.grupo-rotulo .grupo-seta { transform: rotate(-90deg); }
+      .grupo-links { display: flex; flex-direction: column; gap: 1px; align-items: stretch; }
+      nav.topo .grupo-links a {
+        text-decoration: none; color: var(--ink-soft);
+        font-size: .94rem; font-weight: 600;
+        padding: 7px 10px; border-radius: 6px; white-space: normal; line-height: 1.35;
+        display: block;
+      }
+      nav.topo .grupo-links a:hover { background: var(--surface-2); color: var(--wine); }
+      nav.topo .grupo-links a.destaque { color: var(--wine); background: var(--wine-soft); }
+      nav.topo .grupo-links a.original { color: var(--wine); background: var(--wine-soft); font-weight: 700; }
+      .grupo-futuro { opacity: .66; }
+      .grupo-futuro summary.grupo-rotulo { color: var(--ink-soft); }
+      nav.topo .em-breve {
+        color: var(--ink-soft); font-size: .9rem; font-weight: 600;
+        padding: 6px 10px; white-space: normal; font-style: italic; display: block; line-height: 1.35;
+      }
+      @media (prefers-reduced-motion: reduce) { summary.grupo-rotulo .grupo-seta { transition: none; } }
+
+      /* ---------- hero ---------- */
+      header.hero { padding: 44px 0 8px; text-align: center; }
+      header.hero .cruz { color: var(--gold); font-size: 1.6rem; line-height: 1; }
+      header.hero h1 { font-size: clamp(2.6rem, 7vw, 4.2rem); margin: 6px 0 2px; font-weight: 600; letter-spacing: .01em; }
+      header.hero .sub { font-family: "EB Garamond", Georgia, serif; font-style: italic; font-size: clamp(1.15rem, 3vw, 1.45rem); color: var(--wine); margin: 0 0 18px; }
+      header.hero p.intro { max-width: 720px; margin: 0 auto; color: var(--ink-soft); font-size: 1.05rem; }
+      figure.hero-img { margin: 30px auto 0; max-width: 900px; }
+      figure.hero-img img { border-radius: 6px; box-shadow: var(--shadow); width: 100%; }
+      figcaption { font-size: .85rem; color: var(--ink-soft); font-style: italic; margin-top: 8px; text-align: center; }
+
+      /* ---------- sections ---------- */
+      section { padding: 40px 0 8px; scroll-margin-top: 72px; }
+      .sec-head { border-bottom: 2px solid var(--gold); padding-bottom: 8px; margin-bottom: 22px; }
+      .sec-head h2 { font-size: clamp(1.7rem, 4.5vw, 2.3rem); margin: 0; font-weight: 600; }
+      .sec-head p { margin: 4px 0 0; color: var(--ink-soft); }
+
+      /* ---------- consulta rápida ---------- */
+      table.consulta { width: 100%; border-collapse: collapse; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; box-shadow: var(--shadow); }
+      table.consulta th {
+        text-align: left; font-size: .78rem; letter-spacing: .08em; text-transform: uppercase;
+        color: var(--ink-soft); background: var(--surface-2); padding: 10px 14px; border-bottom: 1px solid var(--line);
+      }
+      table.consulta td { padding: 9px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
+      table.consulta tr:last-child td { border-bottom: none; }
+      table.consulta td.quem { font-family: "EB Garamond", Georgia, serif; font-size: 1.12rem; font-weight: 600; white-space: nowrap; }
+      table.consulta td.quem a { text-decoration: none; }
+      table.consulta td.quem a:hover { text-decoration: underline; }
+      table.consulta td.epoca { color: var(--gold); font-weight: 600; white-space: nowrap; font-size: .92rem; }
+      table.consulta td.porque { color: var(--ink-soft); }
+
+      /* ---------- eras ---------- */
+      .era { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 18px 20px 10px; margin-bottom: 16px; box-shadow: var(--shadow); }
+      .era h3 { margin: 0; font-size: 1.35rem; font-weight: 600; }
+      .era h3 span { color: var(--gold); font-size: 1.02rem; font-family: "Source Sans 3", sans-serif; font-weight: 600; margin-left: 8px; }
+      .era ul { list-style: none; margin: 10px 0 8px; padding: 0; }
+      .era li { display: flex; gap: 12px; padding: 7px 0; border-top: 1px dashed var(--line); flex-wrap: wrap; }
+      .era li:first-child { border-top: none; }
+      .era .marco { flex: 1 1 260px; }
+      .era .quem { flex: 0 1 240px; font-weight: 600; }
+      .era .quem a { text-decoration: none; }
+      .era .quem a:hover { text-decoration: underline; }
+      .era .onde { flex: 0 1 180px; color: var(--ink-soft); font-style: italic; }
+
+      /* ---------- mapa da linha ---------- */
+      .mapa { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+      .mapa a, .mapa span.elo {
+        background: var(--surface); border: 1px solid var(--line); border-radius: 999px;
+        padding: 6px 14px; text-decoration: none; color: var(--ink);
+        font-family: "EB Garamond", Georgia, serif; font-size: 1.05rem; font-weight: 600;
+        box-shadow: var(--shadow);
+      }
+      .mapa a:hover { border-color: var(--gold); color: var(--wine); }
+      .mapa .seta { color: var(--gold); font-weight: 700; }
+
+      /* ---------- linha do tempo ---------- */
+      .tl-nota {
+        background: var(--surface-2); border: 1px solid var(--line); border-radius: 8px;
+        padding: 14px 18px 6px; margin: 0 0 20px; max-width: 860px;
+      }
+      .tl-nota h3 { margin: 0 0 6px; font-size: 1.18rem; font-weight: 600; }
+      .tl-nota p, .tl-nota li { color: var(--ink-soft); }
+      .tl-nota strong { color: var(--ink); }
+      .tl-nota ul { margin: 0 0 8px; padding-left: 20px; }
+      .tl-nota li { margin-bottom: 5px; }
+      .tl-eixo-legenda {
+        display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+        font-size: .8rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase;
+        color: var(--ink-soft); margin: 4px 2px 8px;
+      }
+      .tl-eixo { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 6px; }
+      .tl-eixo span {
+        background: var(--surface); border: 1px solid var(--line); border-radius: 999px;
+        padding: 5px 12px; color: var(--ink); font-size: .92rem; font-weight: 600;
+        box-shadow: var(--shadow); white-space: nowrap;
+      }
+      .tl-eixo .tl-eixo-centro { background: var(--wine); border-color: var(--wine); color: #fff; font-family: "EB Garamond", Georgia, serif; font-size: 1.02rem; }
+      @media (prefers-color-scheme: dark) { .tl-eixo .tl-eixo-centro { color: #1c1216; } }
+      .tl-eixo .tl-eixo-voce { background: var(--gold-soft); border-color: var(--gold); color: var(--ink); }
+      .tl-eixo .seta { background: none; border: none; box-shadow: none; padding: 0; color: var(--gold); font-weight: 700; }
+      .tl-eixo-nota { font-size: .88rem; color: var(--ink-soft); font-style: italic; margin: 0 0 6px; max-width: 860px; }
+      .tl-era { margin-top: 30px; }
+      .tl-era > h3 { font-size: 1.5rem; font-weight: 600; margin: 0; }
+      .tl-era > h3 span { color: var(--gold); font-size: 1rem; font-family: "Source Sans 3", sans-serif; font-weight: 600; margin-left: 8px; }
+      .tl-era-intro { color: var(--ink-soft); margin: 4px 0 6px; max-width: 860px; }
+      .tl-era-intro strong { color: var(--ink); }
+      .tl { list-style: none; margin: 6px 0 4px; padding: 0 0 0 34px; position: relative; }
+      .tl::before { content: ""; position: absolute; left: 10px; top: 8px; bottom: 8px; width: 2px; background: var(--line); }
+      .tl-evento { position: relative; padding: 9px 0 13px; }
+      .tl-evento::before {
+        content: ""; position: absolute; left: -29px; top: 15px;
+        width: 10px; height: 10px; border-radius: 50%;
+        background: var(--surface); border: 2px solid var(--gold);
+      }
+      .tl-data { display: inline-block; font-weight: 700; color: var(--gold); font-size: .9rem; letter-spacing: .02em; }
+      .tl-corpo h4 { margin: 2px 0 4px; font-size: 1.3rem; font-weight: 600; line-height: 1.2; }
+      .tl-corpo h4 a { text-decoration: none; }
+      .tl-corpo h4 a:hover { text-decoration: underline; }
+      .tl-corpo p { margin: 0; color: var(--ink-soft); max-width: 800px; }
+      .tl-corpo p strong { color: var(--ink); }
+      .tl-evento.centro {
+        background: var(--wine-soft); border: 1px solid var(--wine); border-radius: 8px;
+        padding: 14px 16px 16px; margin: 10px 0 6px -12px;
+      }
+      .tl-evento.centro::before { left: -18px; top: 22px; width: 12px; height: 12px; background: var(--wine); border-color: var(--wine); }
+      .tl-evento.centro .tl-data { color: var(--wine); }
+      .tl-evento.centro h4 { font-size: 1.5rem; }
+      .tl-evento.centro p { color: var(--ink); }
+      .tl-evento.voce {
+        background: var(--gold-soft); border: 1px solid var(--gold); border-radius: 8px;
+        padding: 14px 16px 16px; margin: 12px 0 6px -12px;
+      }
+      .tl-evento.voce::before { left: -18px; top: 22px; width: 12px; height: 12px; background: var(--gold); border-color: var(--gold); }
+      @media (prefers-reduced-motion: no-preference) {
+        .tl-evento.voce::before { animation: tl-pulso 2.4s ease-out infinite; }
+        @keyframes tl-pulso {
+          0% { box-shadow: 0 0 0 0 rgba(160, 125, 28, .45); }
+          70% { box-shadow: 0 0 0 10px rgba(160, 125, 28, 0); }
+          100% { box-shadow: 0 0 0 0 rgba(160, 125, 28, 0); }
+        }
+      }
+      .tl-voce-chip {
+        display: inline-block; background: var(--gold); color: #fff; font-weight: 700;
+        font-size: .74rem; letter-spacing: .09em; text-transform: uppercase;
+        border-radius: 999px; padding: 3px 11px; margin-bottom: 6px;
+      }
+      @media (prefers-color-scheme: dark) { .tl-voce-chip { color: #241a05; } }
+      .tl-evento.voce .tl-data { color: var(--ink); }
+      .tl-evento.voce p { color: var(--ink); }
+      .tl-fecho { text-align: center; padding: 30px 0 6px; }
+      .tl-fecho p { max-width: 680px; margin: 0 auto 10px; color: var(--ink-soft); }
+      .tl-fecho .lema { margin-bottom: 6px; }
+
+      /* ---------- continue na linha: convites ao fim de cada pagina ---------- */
+      .continue-linha { margin-top: 36px; border-top: 2px solid var(--gold); padding-top: 16px; }
+      .continue-titulo { font-family: "EB Garamond", Georgia, serif; font-size: 1.45rem; font-weight: 600; color: var(--wine); margin: 0 0 12px; }
+      .continue-grade { display: flex; flex-wrap: wrap; gap: 12px; }
+      .continue-cartao { flex: 1 1 200px; display: block; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 13px 15px; text-decoration: none; box-shadow: var(--shadow); }
+      .continue-cartao:hover { border-color: var(--gold); }
+      .continue-cartao:hover strong { color: var(--wine); }
+      .continue-rotulo { display: block; font-family: "Source Sans 3", sans-serif; font-size: .72rem; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; color: var(--gold); margin-bottom: 5px; }
+      .continue-cartao strong { display: block; font-family: "EB Garamond", Georgia, serif; font-size: 1.18rem; font-weight: 600; line-height: 1.22; color: var(--ink); margin-bottom: 4px; }
+      .continue-gancho { display: block; font-size: .92rem; line-height: 1.42; color: var(--ink-soft); }
+      @media (max-width: 700px) { .continue-cartao { flex-basis: 100%; } }
+
+      /* ---------- verbetes ---------- */
+      article.verbete {
+        display: grid; grid-template-columns: 290px 1fr; gap: 26px;
+        background: var(--surface); border: 1px solid var(--line); border-radius: 8px;
+        padding: 22px; margin-bottom: 20px; box-shadow: var(--shadow);
+        scroll-margin-top: 72px;
+      }
+      article.verbete figure { margin: 0; }
+      article.verbete figure img { border-radius: 5px; width: 100%; height: 100%; object-fit: cover; max-height: 380px; }
+      article.verbete h3 { margin: 0; font-size: 1.75rem; font-weight: 600; line-height: 1.15; }
+      article.verbete .tag { color: var(--wine); font-weight: 600; font-size: .95rem; margin: 3px 0 10px; }
+      article.verbete p { margin: 0 0 10px; color: var(--ink); }
+      article.verbete .img-nota { font-size: .83rem; color: var(--ink-soft); font-style: italic; margin-top: 8px; }
+      article.verbete .link-papas {
+        display: inline-block; margin-top: 6px; background: var(--gold-soft); color: var(--ink);
+        border: 1px solid var(--gold); border-radius: 999px; padding: 6px 14px;
+        text-decoration: none; font-weight: 600; font-size: .92rem;
+      }
+      article.verbete .link-papas:hover { color: var(--wine); }
+
+      /* ---------- o livro: O Barqueiro ---------- */
+      .livro { display: grid; grid-template-columns: 230px 1fr; gap: 26px; background: var(--surface); border: 1px solid var(--gold); border-radius: 8px; padding: 22px; box-shadow: var(--shadow); }
+      .livro figure { margin: 0; }
+      .livro figure img { border-radius: 5px; width: 100%; box-shadow: var(--shadow); }
+      .livro h3 { margin: 0; font-size: 1.9rem; font-weight: 600; line-height: 1.15; }
+      .livro .tag { color: var(--wine); font-weight: 600; font-family: "EB Garamond", Georgia, serif; font-style: italic; font-size: 1.18rem; margin: 3px 0 10px; }
+      .livro p { margin: 0 0 10px; }
+      .livro .livro-frase { font-family: "EB Garamond", Georgia, serif; font-style: italic; font-size: 1.28rem; color: var(--wine); margin: 12px 0 4px; }
+      .livro-botoes { display: flex; flex-wrap: wrap; gap: 10px; margin: 14px 0 8px; }
+      .livro-btn { display: inline-block; background: var(--wine); color: #fff; text-decoration: none; font-weight: 700; padding: 11px 18px; border-radius: 999px; border: 1px solid var(--wine); }
+      .livro-btn:hover { filter: brightness(1.08); }
+      .livro-btn.secundario { background: var(--surface); color: var(--wine); }
+      .livro-btn.secundario:hover { background: var(--wine-soft); filter: none; }
+      @media (prefers-color-scheme: dark) { .livro-btn { color: #1c1216; } .livro-btn.secundario { color: var(--wine); } }
+      .livro .livro-nota { font-size: .9rem; color: var(--ink-soft); margin: 0; }
+      @media (max-width: 700px) { .livro { grid-template-columns: 1fr; } .livro figure { max-width: 220px; margin: 0 auto; } .livro-botoes { flex-direction: column; } .livro-btn { text-align: center; } }
+
+      /* ---------- destaques do mundo católico: carrossel ---------- */
+      .carrossel { background: var(--surface); border: 1px solid var(--gold); border-radius: 8px; box-shadow: var(--shadow); overflow: hidden; }
+      .carrossel .slide { display: none; grid-template-columns: 300px 1fr; min-height: 290px; }
+      .carrossel .slide.ativo { display: grid; animation: carrossel-entra .45s ease; }
+      @keyframes carrossel-entra { from { opacity: 0; } to { opacity: 1; } }
+      @media (prefers-reduced-motion: reduce) { .carrossel .slide.ativo { animation: none; } }
+      .carrossel figure { margin: 0; }
+      .carrossel figure img { width: 100%; height: 100%; object-fit: cover; display: block; }
+      .carrossel figure.slide-santo-fig {
+        background: var(--wine-soft);
+        display: flex; flex-direction: column; align-items: center; justify-content: center;
+        gap: 12px; padding: 24px; text-align: center; min-height: 200px;
+      }
+      .slide-santo-cruz { font-size: 4.4rem; line-height: 1; color: var(--wine); }
+      .slide-santo-data { font-family: "EB Garamond", Georgia, serif; font-size: 1.3rem; font-weight: 600; color: var(--ink); line-height: 1.3; }
+      .carrossel .slide-texto { padding: 22px 24px; }
+      .carrossel .slide-kicker { font-family: "Source Sans 3", sans-serif; font-size: .78rem; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; color: var(--gold); margin: 0 0 6px; }
+      .carrossel h3 { margin: 0 0 10px; font-size: 1.65rem; font-weight: 600; line-height: 1.2; }
+      .carrossel .slide-texto p { margin: 0 0 10px; color: var(--ink-soft); }
+      .carrossel .slide-texto p strong { color: var(--ink); }
+      .slide-link { display: inline-block; margin-top: 4px; background: var(--gold-soft); color: var(--ink); border: 1px solid var(--gold); border-radius: 999px; padding: 7px 15px; text-decoration: none; font-weight: 600; font-size: .95rem; }
+      .slide-link:hover { color: var(--wine); }
+      .carrossel-barra { display: flex; align-items: center; justify-content: space-between; gap: 12px; border-top: 1px solid var(--line); padding: 10px 14px; }
+      .carrossel-btn { background: var(--surface); border: 1px solid var(--line); color: var(--ink); width: 38px; height: 38px; border-radius: 999px; font-size: 1.05rem; cursor: pointer; line-height: 1; flex: none; }
+      .carrossel-btn:hover { border-color: var(--gold); color: var(--wine); }
+      .carrossel-pontos { display: flex; gap: 8px; align-items: center; }
+      .carrossel-ponto { width: 11px; height: 11px; border-radius: 999px; border: 1px solid var(--gold); background: transparent; padding: 0; cursor: pointer; }
+      .carrossel-ponto.ativo { background: var(--wine); border-color: var(--wine); }
+      .carrossel-contador { font-size: .85rem; color: var(--ink-soft); }
+      @media (max-width: 700px) { .carrossel .slide { grid-template-columns: 1fr; min-height: 0; } .carrossel figure img { height: 200px; } .carrossel .slide-texto { padding: 18px; } }
+
+      /* ---------- igreja original ---------- */
+      .citacao {
+        background: var(--gold-soft); border: 1px solid var(--gold); border-radius: 8px;
+        padding: 20px 22px; margin: 0 0 22px; text-align: center;
+      }
+      .citacao blockquote { margin: 0; font-family: "EB Garamond", Georgia, serif; font-size: clamp(1.25rem, 3vw, 1.55rem); line-height: 1.35; font-style: italic; }
+      .citacao cite { display: block; margin-top: 10px; font-style: normal; font-weight: 700; color: var(--wine); font-size: .92rem; letter-spacing: .04em; }
+      .provas { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 22px; }
+      .prova { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 18px 20px; box-shadow: var(--shadow); }
+      .prova .num-prova { color: var(--gold); font-family: "EB Garamond", Georgia, serif; font-weight: 700; font-size: 1.1rem; }
+      .prova h3 { margin: 4px 0 8px; font-size: 1.32rem; line-height: 1.2; font-weight: 600; }
+      .prova p { margin: 0 0 8px; color: var(--ink-soft); font-size: .98rem; }
+      .prova p:last-child { margin-bottom: 0; }
+      .prova strong { color: var(--ink); }
+      .prova .ref { color: var(--wine); font-weight: 600; font-size: .9rem; }
+      .marcas { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin: 0 0 22px; }
+      .marca { background: var(--wine-soft); border: 1px solid var(--line); border-radius: 8px; padding: 14px 14px 10px; text-align: center; }
+      .marca strong { display: block; font-family: "EB Garamond", Georgia, serif; font-size: 1.25rem; color: var(--wine); line-height: 1.1; }
+      @media (prefers-color-scheme: dark) { .marca strong { color: var(--ink); } }
+      .marca span { font-size: .88rem; color: var(--ink-soft); line-height: 1.35; display: block; margin-top: 5px; }
+      .conclusao { background: var(--surface); border: 1px solid var(--gold); border-radius: 8px; padding: 20px 22px; box-shadow: var(--shadow); }
+      .conclusao h3 { margin: 0 0 8px; font-size: 1.45rem; }
+      .conclusao p { margin: 0 0 10px; color: var(--ink-soft); }
+      .conclusao p:last-child { margin-bottom: 0; }
+      @media (max-width: 700px) { .provas { grid-template-columns: 1fr; } .marcas { grid-template-columns: 1fr 1fr; } }
+      .fontes { margin-top: 18px; border-top: 1px dashed var(--line); padding-top: 12px; }
+      .fontes h4 { margin: 0 0 6px; font-size: .78rem; letter-spacing: .09em; text-transform: uppercase; color: var(--gold); font-family: "Source Sans 3", sans-serif; }
+      .fontes ul { margin: 0; padding-left: 18px; color: var(--ink-soft); font-size: .88rem; line-height: 1.5; }
+      .fontes li { margin-bottom: 3px; }
+      .fontes-gerais { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 20px 22px; box-shadow: var(--shadow); }
+      .fontes-gerais ul { margin: 0; padding-left: 20px; color: var(--ink-soft); }
+      .fontes-gerais li { margin-bottom: 10px; }
+      .fontes-gerais li strong { color: var(--ink); }
+
+      /* ---------- documentos: trechos de cartas e textos antigos ---------- */
+      .trecho-doc { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 16px 18px; box-shadow: var(--shadow); margin-bottom: 12px; }
+      .trecho-doc .doc-rotulo { display: block; font-size: .74rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--gold); margin-bottom: 8px; }
+      .trecho-doc blockquote { margin: 0; font-family: "EB Garamond", Georgia, serif; font-size: 1.15rem; line-height: 1.55; color: var(--ink); }
+      .trecho-doc .doc-nota { margin: 9px 0 0; color: var(--ink-soft); font-size: .92rem; }
+      .trecho-doc .doc-nota strong { color: var(--ink); }
+
+      /* ---------- não ser enganado / anjos ---------- */
+      .teste-central { background: var(--surface); border: 2px solid var(--gold); border-radius: 8px; padding: 20px 22px; box-shadow: var(--shadow); margin-bottom: 22px; }
+      .teste-central h3 { margin: 0 0 8px; font-size: 1.5rem; line-height: 1.2; }
+      .teste-central p { margin: 0 0 10px; color: var(--ink-soft); }
+      .teste-central p:last-child { margin-bottom: 0; }
+      .teste-central ol { margin: 0 0 10px; padding-left: 22px; color: var(--ink-soft); }
+      .teste-central li { margin-bottom: 5px; }
+      .teste-central strong { color: var(--ink); }
+      .dif { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 20px 22px; box-shadow: var(--shadow); margin-bottom: 18px; }
+      .dif h3 { margin: 0; font-size: 1.5rem; line-height: 1.2; font-weight: 600; }
+      .dif .fundacao { color: var(--wine); font-weight: 600; margin: 5px 0 14px; font-size: .97rem; }
+      .dif-cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+      .dif-cols h4 { margin: 0 0 5px; font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; color: var(--gold); font-family: "Source Sans 3", sans-serif; }
+      .dif-cols p { margin: 0; color: var(--ink-soft); font-size: .96rem; }
+      .pergunta-teste { margin-top: 16px; background: var(--wine-soft); border-radius: 6px; padding: 13px 15px; font-size: .98rem; }
+      .pergunta-teste strong { color: var(--wine); }
+      @media (prefers-color-scheme: dark) { .pergunta-teste strong { color: var(--ink); } }
+      .coringa { background: var(--gold-soft); border: 1px solid var(--gold); border-radius: 8px; padding: 18px 20px; margin-bottom: 6px; }
+      .coringa h3 { margin: 0 0 8px; font-size: 1.35rem; }
+      .coringa p { margin: 0 0 8px; color: var(--ink-soft); }
+      .coringa p:last-child { margin-bottom: 0; }
+      .coros { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 22px; }
+      .coro-grupo { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 16px 18px; box-shadow: var(--shadow); }
+      .coro-grupo h4 { margin: 0 0 4px; font-family: "EB Garamond", Georgia, serif; font-size: 1.22rem; color: var(--wine); }
+      .coro-grupo .nota-grupo { margin: 0 0 10px; color: var(--ink-soft); font-size: .88rem; font-style: italic; }
+      .coro-grupo ul { margin: 0; padding-left: 18px; color: var(--ink-soft); font-size: .96rem; }
+      .coro-grupo li { margin-bottom: 7px; }
+      .coro-grupo li strong { color: var(--ink); font-family: "EB Garamond", Georgia, serif; font-size: 1.08rem; }
+      .passos { list-style: none; margin: 0 0 22px; padding: 0; counter-reset: passo; }
+      .passos li { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 14px 18px 14px 58px; margin-bottom: 10px; box-shadow: var(--shadow); position: relative; color: var(--ink-soft); }
+      .passos li::before { counter-increment: passo; content: counter(passo); position: absolute; left: 16px; top: 12px; font-family: "EB Garamond", Georgia, serif; font-weight: 700; font-size: 1.35rem; color: var(--gold); }
+      .passos li strong { color: var(--ink); display: block; font-family: "EB Garamond", Georgia, serif; font-size: 1.18rem; }
+      .perfis-ordens { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 22px; }
+      .perfil-ordem { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 18px 20px; box-shadow: var(--shadow); }
+      .perfil-ordem h4 { margin: 0 0 3px; font-family: "EB Garamond", Georgia, serif; font-size: 1.5rem; line-height: 1.15; color: var(--wine); }
+      .perfil-ordem .tag { margin: 0 0 10px; color: var(--ink-soft); font-size: .9rem; font-style: italic; }
+      .perfil-ordem .ficha { list-style: none; margin: 0 0 12px; padding: 10px 0 8px; border-top: 1px dashed var(--line); border-bottom: 1px dashed var(--line); }
+      .perfil-ordem .ficha li { color: var(--ink-soft); font-size: .93rem; margin-bottom: 4px; }
+      .perfil-ordem .ficha li:last-child { margin-bottom: 0; }
+      .perfil-ordem .ficha .rotulo { font-family: "Source Sans 3", sans-serif; color: var(--gold); font-weight: 700; font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; margin-right: 7px; }
+      .perfil-ordem .ficha strong { color: var(--ink); }
+      .perfil-ordem p { margin: 0 0 9px; color: var(--ink-soft); font-size: .97rem; }
+      .perfil-ordem p:last-child { margin-bottom: 0; }
+      .perfil-ordem p strong { color: var(--ink); }
+      .cruz-desenho { text-align: center; margin: 0 0 12px; color: var(--wine); line-height: 0; }
+      .cruz-desenho svg { width: 62px; height: 62px; }
+      .cruz-desenho.dourada { color: var(--gold); }
+      .subtitulo-bloco { font-size: 1.45rem; margin: 26px 0 10px; font-weight: 600; }
+      #exame-consciencia { scroll-margin-top: 72px; }
+      .texto-simples { color: var(--ink-soft); margin: 0 0 14px; max-width: 860px; }
+      .texto-simples strong { color: var(--ink); }
+      @media (max-width: 700px) { .dif-cols, .coros, .perfis-ordens { grid-template-columns: 1fr; } }
+
+      /* ---------- camada de entrada: trilha, glossário, níveis ---------- */
+      .nivel { display: inline-block; font-family: "Source Sans 3", sans-serif; font-size: .72rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; border-radius: 999px; padding: 3px 10px; vertical-align: middle; margin-left: 8px; white-space: nowrap; }
+      .nivel-fund { background: var(--gold-soft); color: var(--gold); border: 1px solid var(--gold); }
+      .nivel-aprof { background: var(--wine-soft); color: var(--wine); border: 1px solid var(--wine); }
+      @media (prefers-color-scheme: dark) { .nivel-aprof { color: var(--ink); } }
+      .nivel-hist { background: var(--surface-2); color: var(--ink); border: 1px solid var(--gold); }
+      .nivel-pratica { background: var(--gold-soft); color: var(--gold); border: 1px solid var(--gold); }
+      .nivel-escat { background: var(--wine-soft); color: var(--wine); border: 1px solid var(--wine); }
+      .nivel-duvidas { background: var(--surface-2); color: var(--wine); border: 1px solid var(--wine); }
+      @media (prefers-color-scheme: dark) { .nivel-escat, .nivel-duvidas { color: var(--ink); } }
+      .trilha-passo figure.passo-fig, figure.arte-sacra { margin: 0 0 12px; }
+      .trilha-passo figure.passo-fig img { width: 100%; height: 170px; object-fit: cover; border-radius: 5px; }
+      figure.arte-sacra { max-width: 430px; margin: 0 auto 20px; text-align: center; }
+      figure.arte-sacra img { width: 100%; border-radius: 6px; box-shadow: var(--shadow); }
+      figure.arte-sacra.emblema { max-width: 240px; }
+      figure.arte-sacra.emblema img { box-shadow: none; }
+      .trilha-passo figure.passo-fig figcaption, figure.arte-sacra figcaption { font-size: .83rem; color: var(--ink-soft); font-style: italic; margin-top: 7px; text-align: center; line-height: 1.4; }
+      .trilha-lista { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 8px; }
+      @media (max-width: 700px) { .trilha-lista { grid-template-columns: 1fr; } }
+      .trilha-passo { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 18px 20px; box-shadow: var(--shadow); display: flex; flex-direction: column; }
+      .trilha-passo .passo-topo { display: flex; align-items: baseline; gap: 10px; margin-bottom: 6px; }
+      .trilha-passo .passo-num { font-family: "EB Garamond", Georgia, serif; font-weight: 700; font-size: 1.6rem; color: var(--gold); line-height: 1; }
+      .trilha-passo h3 { margin: 0; font-size: 1.32rem; line-height: 1.2; font-weight: 600; flex: 1; }
+      .trilha-passo p { margin: 0 0 10px; color: var(--ink-soft); font-size: .98rem; }
+      .trilha-passo .ler { font-weight: 700; text-decoration: none; }
+      .trilha-passo .ler:hover { text-decoration: underline; }
+      .trilha-passo .continuar { margin-top: auto; padding-top: 10px; border-top: 1px dashed var(--line); font-size: .9rem; color: var(--ink-soft); }
+      .trilha-passo .continuar a { font-weight: 700; text-decoration: none; }
+      .trilha-passo .continuar a:hover { text-decoration: underline; }
+      .trilha-nota { background: var(--gold-soft); border: 1px solid var(--gold); border-radius: 8px; padding: 16px 18px; color: var(--ink-soft); }
+      .trilha-nota strong { color: var(--ink); }
+      .continuar-trilha { margin-top: 18px; background: var(--surface-2); border: 1px solid var(--line); border-radius: 8px; padding: 13px 16px; font-size: .96rem; }
+      .continuar-trilha a { font-weight: 700; text-decoration: none; }
+      .continuar-trilha a:hover { text-decoration: underline; }
+
+      /* ---------- o Caminho: estudo sequencial (licoes, progresso, revisao) ---------- */
+      .caminho-progresso { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 13px 16px; box-shadow: var(--shadow); margin-bottom: 16px; }
+      .caminho-contador { margin: 0; font-weight: 700; color: var(--ink); font-size: 1rem; }
+      .caminho-barra { flex: 1 1 160px; height: 8px; background: var(--surface-2); border: 1px solid var(--line); border-radius: 999px; overflow: hidden; }
+      .caminho-barra span { display: block; height: 100%; width: 0; background: var(--gold); transition: width .3s ease; }
+      .caminho-recomecar { background: none; border: 1px solid var(--line); color: var(--ink-soft); font-family: inherit; font-size: .88rem; font-weight: 600; padding: 6px 12px; border-radius: 999px; cursor: pointer; }
+      .caminho-recomecar:hover { border-color: var(--wine); color: var(--wine); }
+      .caminho-confirmar { font-size: .92rem; color: var(--ink-soft); }
+      .caminho-confirmar button { font-family: inherit; font-size: .88rem; font-weight: 700; padding: 5px 11px; border-radius: 999px; cursor: pointer; margin-left: 6px; }
+      .caminho-confirmar .sim { background: var(--wine); color: #fff; border: 1px solid var(--wine); }
+      .caminho-confirmar .nao { background: none; color: var(--ink-soft); border: 1px solid var(--line); }
+      .caminho-lista { list-style: none; margin: 0 0 20px; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+      @media (max-width: 700px) { .caminho-lista { grid-template-columns: 1fr; } }
+      .caminho-licao { display: flex; gap: 12px; align-items: flex-start; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 13px 15px; box-shadow: var(--shadow); }
+      .caminho-licao .licao-num { font-family: "EB Garamond", Georgia, serif; font-weight: 700; font-size: 1.5rem; color: var(--gold); line-height: 1; min-width: 1.6rem; text-align: right; }
+      .caminho-licao .licao-corpo { flex: 1; min-width: 0; }
+      .caminho-licao .licao-link { text-decoration: none; color: var(--ink); display: block; }
+      .caminho-licao .licao-link strong { display: block; font-family: "EB Garamond", Georgia, serif; font-size: 1.16rem; line-height: 1.2; font-weight: 600; }
+      .caminho-licao .licao-link:hover strong { color: var(--wine); text-decoration: underline; }
+      .caminho-licao .licao-sub { display: block; font-size: .9rem; color: var(--ink-soft); margin-top: 2px; line-height: 1.35; }
+      .caminho-licao.concluida { border-color: var(--gold); }
+      .caminho-licao.concluida .licao-num { color: var(--wine); }
+      .caminho-licao.revisar { border-color: var(--wine); }
+      .selo-atualizado { display: inline-block; margin-top: 7px; background: var(--wine-soft); color: var(--wine); border: 1px solid var(--wine); border-radius: 999px; padding: 2px 10px; font-size: .8rem; font-weight: 700; }
+      .licao-check { display: inline-flex; align-items: center; gap: 7px; margin-top: 8px; font-size: .92rem; font-weight: 600; color: var(--ink-soft); cursor: pointer; }
+      .licao-check input { width: 17px; height: 17px; accent-color: var(--gold); cursor: pointer; margin: 0; }
+      .licao-nav { margin-top: 20px; background: var(--surface-2); border: 1px solid var(--line); border-radius: 8px; padding: 12px 16px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; font-size: .95rem; }
+      article.verbete .licao-nav { grid-column: 1 / -1; margin-top: 4px; }
+      .licao-nav .licao-nav-rotulo { color: var(--ink-soft); }
+      .licao-nav .licao-nav-rotulo strong { color: var(--ink); }
+      .licao-nav .licao-nav-botoes { margin-left: auto; display: flex; flex-wrap: wrap; gap: 8px; }
+      .licao-nav-btn { text-decoration: none; font-weight: 700; color: var(--wine); border: 1px solid var(--line); background: var(--surface); border-radius: 999px; padding: 6px 14px; }
+      .licao-nav-btn:hover { border-color: var(--gold); text-decoration: underline; }
+      .curso-boasvindas { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 20px 22px; box-shadow: var(--shadow); margin-bottom: 16px; }
+      .curso-boasvindas.destaque { border: 2px solid var(--gold); }
+      .curso-boasvindas h3 { margin: 0 0 8px; font-size: 1.5rem; line-height: 1.2; font-weight: 600; }
+      .curso-boasvindas h4 { margin: 16px 0 6px; font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; color: var(--gold); font-family: "Source Sans 3", sans-serif; }
+      .curso-boasvindas h4:first-of-type { margin-top: 10px; }
+      .curso-boasvindas p { margin: 0 0 10px; color: var(--ink-soft); }
+      .curso-boasvindas p:last-child { margin-bottom: 0; }
+      .curso-boasvindas p strong, .curso-boasvindas li strong { color: var(--ink); }
+      .curso-boasvindas ul { margin: 0 0 10px; padding-left: 20px; color: var(--ink-soft); }
+      .curso-boasvindas li { margin-bottom: 5px; }
+      .curso-boasvindas .fecho { background: var(--gold-soft); border-radius: 6px; padding: 11px 14px; color: var(--ink); }
+      #curso-introducao { display: flow-root; }
+      .curso-boasvindas .guardiao { float: right; width: 252px; margin: 4px 0 12px 20px; background: var(--surface-2); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px 12px; }
+      .curso-boasvindas .guardiao figure { margin: 0; text-align: center; }
+      .curso-boasvindas .guardiao img { width: 100%; max-width: 212px; border-radius: 6px; box-shadow: var(--shadow); }
+      .curso-boasvindas .guardiao figcaption { font-size: .85rem; margin-top: 8px; }
+      .curso-boasvindas .guardiao figcaption .guardiao-nome { display: block; font-style: normal; font-weight: 700; color: var(--ink); font-size: .92rem; margin-bottom: 2px; }
+      .curso-boasvindas .guardiao h4 { margin: 14px 0 6px; }
+      .curso-boasvindas .guardiao ul { font-size: .9rem; margin-bottom: 0; padding-left: 18px; }
+      .curso-boasvindas .guardiao li { margin-bottom: 6px; }
+      .curso-boasvindas .guardiao li:last-child { margin-bottom: 0; }
+      @media (max-width: 700px) { .curso-boasvindas .guardiao { float: none; width: auto; margin: 0 0 14px; } .curso-boasvindas .guardiao img { max-width: 220px; } }
+      .ref-abrev { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px 14px; margin: 0 0 10px; }
+      @media (max-width: 700px) { .ref-abrev { grid-template-columns: 1fr 1fr; } }
+      .ref-abrev div { display: flex; gap: 8px; align-items: baseline; border-bottom: 1px dashed var(--line); padding: 4px 0; font-size: .94rem; color: var(--ink-soft); }
+      .ref-abrev dt { font-weight: 700; color: var(--wine); min-width: 3.6rem; }
+      .ref-abrev dd { margin: 0; }
+      .caminho-modulo { grid-column: 1 / -1; background: var(--surface-2); border: 1px solid var(--gold); border-radius: 8px; padding: 13px 16px; list-style: none; }
+      .caminho-modulo h3 { margin: 0; font-size: 1.32rem; line-height: 1.2; font-weight: 600; }
+      .caminho-modulo h3 span { color: var(--gold); font-family: "Source Sans 3", sans-serif; font-size: .88rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; display: block; margin-bottom: 2px; }
+      .caminho-modulo p { margin: 4px 0 0; color: var(--ink-soft); font-size: .94rem; }
+      .caminho-subgrupo { grid-column: 1 / -1; list-style: none; padding: 6px 2px 0; font-family: "Source Sans 3", sans-serif; font-size: .85rem; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--gold); }
+      .caminho-ligacao { grid-column: 1 / -1; list-style: none; background: var(--gold-soft); border: 1px dashed var(--gold); border-radius: 8px; padding: 11px 15px; font-size: .94rem; color: var(--ink-soft); }
+      .caminho-ligacao a { font-weight: 700; }
+
+      /* ---------- leitura do Novo Testamento: de um negrito ao outro ---------- */
+      .nt-proximo { background: var(--surface); border: 2px solid var(--gold); border-radius: 8px; padding: 18px 20px; box-shadow: var(--shadow); margin-bottom: 22px; }
+      .nt-proximo-rotulo { display: block; font-size: .74rem; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; color: var(--gold); margin-bottom: 5px; }
+      .nt-proximo-texto { margin: 0; font-size: 1.05rem; color: var(--ink-soft); }
+      .nt-proximo-texto strong { color: var(--ink); }
+      .nt-proximo-btn { margin-top: 10px; background: var(--wine); color: #fff; border: 1px solid var(--wine); font-family: inherit; font-size: .92rem; font-weight: 700; padding: 8px 16px; border-radius: 999px; cursor: pointer; }
+      .nt-proximo-btn:hover { filter: brightness(1.08); }
+      .nt-credito { font-size: .9rem; font-style: italic; color: var(--ink-soft); margin: 0 0 6px; }
+      .nt-livros { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 22px; }
+      @media (max-width: 700px) { .nt-livros { grid-template-columns: 1fr; } }
+      .nt-grupo { grid-column: 1 / -1; font-family: "Source Sans 3", sans-serif; font-size: .85rem; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--gold); padding: 8px 2px 0; margin: 0; }
+      .nt-livro { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; box-shadow: var(--shadow); scroll-margin-top: 84px; }
+      .nt-livro.completo { border-color: var(--gold); }
+      .nt-livro-topo { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
+      .nt-livro-topo h4 { margin: 0; font-family: "EB Garamond", Georgia, serif; font-size: 1.28rem; font-weight: 600; line-height: 1.15; }
+      .nt-livro-contagem { font-size: .85rem; font-weight: 600; color: var(--ink-soft); white-space: nowrap; }
+      .nt-livro.completo .nt-livro-contagem { color: var(--gold); }
+      .nt-barra { height: 6px; background: var(--surface-2); border: 1px solid var(--line); border-radius: 999px; overflow: hidden; margin: 9px 0 12px; }
+      .nt-barra span { display: block; height: 100%; width: 0; background: var(--gold); transition: width .3s ease; }
+      .nt-caps { display: flex; flex-wrap: wrap; gap: 6px; }
+      .nt-cap { position: relative; cursor: pointer; scroll-margin-top: 84px; }
+      .nt-cap input { position: absolute; inset: 0; opacity: 0; width: 100%; height: 100%; margin: 0; cursor: pointer; }
+      .nt-cap span { display: inline-flex; align-items: center; justify-content: center; min-width: 34px; height: 34px; padding: 0 6px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface-2); color: var(--ink-soft); font-size: .9rem; font-weight: 600; }
+      .nt-cap:hover span { border-color: var(--gold); color: var(--ink); }
+      .nt-cap input:checked + span { background: var(--gold-soft); border-color: var(--gold); color: var(--wine); font-weight: 700; }
+      .nt-cap input:focus-visible + span { outline: 2px solid var(--wine); outline-offset: 2px; }
+      .nt-cap.seguinte span { border: 2px dashed var(--gold); background: var(--surface); color: var(--ink); }
+      .nt-cap.alvo span { animation: nt-pulso 1s ease 2; }
+      @keyframes nt-pulso { 0%, 100% { box-shadow: 0 0 0 0 transparent; } 50% { box-shadow: 0 0 0 5px var(--gold-soft); } }
+      @media (prefers-reduced-motion: reduce) { .nt-cap.alvo span { animation: none; outline: 2px solid var(--gold); outline-offset: 2px; } }
+      .glossario-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+      @media (max-width: 700px) { .glossario-grid { grid-template-columns: 1fr; } }
+      .termo { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 16px 18px; box-shadow: var(--shadow); }
+      .termo h3 { margin: 0 0 6px; font-size: 1.22rem; line-height: 1.2; }
+      .termo h3 span { color: var(--gold); font-family: "Source Sans 3", sans-serif; font-size: .85rem; font-weight: 600; }
+      .termo p { margin: 0 0 8px; color: var(--ink-soft); font-size: .96rem; }
+      .termo p:last-child { margin-bottom: 0; }
+      .termo strong { color: var(--ink); }
+      .termo .exemplo { background: var(--surface-2); border-radius: 6px; padding: 9px 12px; font-size: .93rem; }
+      .escatologia-mapa { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin: 0 0 22px; }
+      @media (max-width: 700px) { .escatologia-mapa { grid-template-columns: 1fr; } }
+      .escatologia-mapa a { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 12px 12px 10px; text-decoration: none; color: var(--ink); box-shadow: var(--shadow); text-align: center; }
+      .escatologia-mapa a:hover { border-color: var(--gold); }
+      .escatologia-mapa a strong { display: block; font-family: "EB Garamond", Georgia, serif; font-size: 1.08rem; line-height: 1.15; color: var(--wine); }
+      .escatologia-mapa a span { font-size: .84rem; color: var(--ink-soft); display: block; margin-top: 4px; line-height: 1.3; }
+
+      /* ---------- vida prática: fazer e evitar, orações, missa ---------- */
+      .pratica-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 22px; }
+      @media (max-width: 700px) { .pratica-grid { grid-template-columns: 1fr; } }
+      .pratica-col { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 18px 20px; box-shadow: var(--shadow); }
+      .pratica-col.fazer { border-top: 4px solid var(--gold); }
+      .pratica-col.evitar { border-top: 4px solid var(--wine); }
+      .pratica-col h3 { margin: 0 0 4px; font-size: 1.5rem; }
+      .pratica-col .sub-col { color: var(--ink-soft); font-size: .94rem; margin: 0 0 12px; }
+      .pratica-col h4 { margin: 16px 0 6px; font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; color: var(--gold); font-family: "Source Sans 3", sans-serif; }
+      .pratica-col.evitar h4 { color: var(--wine); }
+      .pratica-lista { list-style: none; margin: 0; padding: 0; }
+      .pratica-lista li { padding: 7px 0 7px 22px; border-top: 1px dashed var(--line); position: relative; color: var(--ink-soft); font-size: .97rem; }
+      .pratica-lista li:first-child { border-top: none; }
+      .pratica-lista li::before { position: absolute; left: 0; top: 7px; font-weight: 700; }
+      .pratica-col.fazer .pratica-lista li::before { content: "✓"; color: var(--gold); }
+      .pratica-col.evitar .pratica-lista li::before { content: "✕"; color: var(--wine); }
+      .pratica-lista li strong { color: var(--ink); }
+      .mandamentos { columns: 2; column-gap: 26px; margin: 0; padding-left: 20px; color: var(--ink-soft); }
+      @media (max-width: 700px) { .mandamentos { columns: 1; } }
+      .mandamentos li { margin-bottom: 5px; break-inside: avoid; }
+      .mandamentos li strong { color: var(--ink); }
+      .momentos { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 20px; }
+      .momentos a { background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; text-decoration: none; color: var(--ink); font-weight: 600; font-size: .92rem; box-shadow: var(--shadow); }
+      .momentos a:hover { border-color: var(--gold); color: var(--wine); }
+      .oracao { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 18px 20px; box-shadow: var(--shadow); display: flex; flex-direction: column; scroll-margin-top: 72px; }
+      .oracao h3 { margin: 0; font-size: 1.32rem; line-height: 1.2; }
+      .oracao .quando { color: var(--wine); font-weight: 600; font-size: .92rem; margin: 4px 0 10px; }
+      .oracao .texto-oracao { font-family: "EB Garamond", Georgia, serif; font-size: 1.08rem; line-height: 1.5; color: var(--ink); background: var(--surface-2); border-radius: 6px; padding: 12px 14px; margin: 0 0 10px; white-space: pre-line; }
+      .oracao p.nota-oracao { margin: 0; color: var(--ink-soft); font-size: .94rem; }
+      .oracao .entender { background: var(--gold-soft); border: 1px solid var(--gold); border-radius: 6px; padding: 13px 15px; margin: 0 0 10px; }
+      .oracao .entender:last-child { margin-bottom: 0; }
+      .oracao .entender h4 { margin: 0 0 7px; font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; color: var(--gold); font-family: "Source Sans 3", sans-serif; }
+      .oracao .entender p { margin: 0 0 8px; color: var(--ink-soft); font-size: .94rem; line-height: 1.5; }
+      .oracao .entender p:last-child { margin-bottom: 0; }
+      .oracao .entender p strong, .oracao .entender li strong { color: var(--ink); }
+      .oracao .entender ul { margin: 0 0 8px; padding-left: 18px; color: var(--ink-soft); font-size: .94rem; line-height: 1.5; }
+      .oracao .entender ul:last-child { margin-bottom: 0; }
+      .oracao .entender li { margin-bottom: 4px; }
+      .oracao .entender li:last-child { margin-bottom: 0; }
+      .oracao .entender .fonte-entender { font-size: .86rem; font-style: italic; }
+      .amarrar-oracoes { background: var(--gold-soft); border: 1px solid var(--gold); border-radius: 8px; padding: 16px 18px; margin: 18px 0 6px; color: var(--ink-soft); }
+      .amarrar-oracoes strong { color: var(--ink); }
+      .amarrar-oracoes p { margin: 0; }
+      .oracoes-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 8px; }
+      @media (max-width: 700px) { .oracoes-grid { grid-template-columns: 1fr; } }
+
+      /* ---------- novenas ---------- */
+      .novena-dia { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 18px 20px; box-shadow: var(--shadow); margin-bottom: 14px; scroll-margin-top: 72px; }
+      .novena-dia.final { border: 2px solid var(--gold); }
+      .novena-dia h3 { margin: 0 0 10px; font-size: 1.42rem; line-height: 1.2; font-weight: 600; }
+      .novena-dia > p { margin: 0 0 10px; color: var(--ink-soft); }
+      .novena-dia > p:last-child { margin-bottom: 0; }
+      .novena-dia > p strong { color: var(--ink); }
+      .novena-rotulo { display: inline-block; font-size: .74rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--gold); border: 1px solid var(--gold); background: var(--gold-soft); border-radius: 999px; padding: 2px 10px; font-family: "Source Sans 3", sans-serif; }
+      .novena-parte { margin: 16px 0 7px !important; }
+      .novena-parte:first-child { margin-top: 0 !important; }
+      .novena-dia .texto-oracao { font-family: "EB Garamond", Georgia, serif; font-size: 1.1rem; line-height: 1.55; color: var(--ink); background: var(--surface-2); border-radius: 6px; padding: 12px 14px; margin: 0; white-space: pre-line; }
+      .novena-dia .refrao { font-family: "EB Garamond", Georgia, serif; font-size: 1.06rem; line-height: 1.55; color: var(--ink); margin: 0; padding: 2px 2px 0; white-space: pre-line; }
+      .novena-dia .refrao .vr { color: var(--wine); font-weight: 700; font-family: "Source Sans 3", sans-serif; font-size: .9rem; }
+      .novena-dia .refrao .ref-biblica { color: var(--ink-soft); font-size: .92rem; font-family: "Source Sans 3", sans-serif; }
+
+      /* ---------- vídeos guardados (embeds do Instagram) ---------- */
+      .embed-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 8px; }
+      @media (max-width: 700px) { .embed-grid { grid-template-columns: 1fr; } }
+      .embed-card { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 18px 20px; box-shadow: var(--shadow); scroll-margin-top: 72px; }
+      .embed-card h3 { margin: 0 0 8px; font-size: 1.42rem; line-height: 1.2; font-weight: 600; }
+      .embed-card h3 span { color: var(--gold); font-family: "Source Sans 3", sans-serif; font-size: .85rem; font-weight: 600; }
+      .embed-card p { margin: 0 0 10px; color: var(--ink-soft); }
+      .embed-card p strong { color: var(--ink); }
+      .embed-card .estrutura-rotulo { display: inline-block; font-size: .74rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--gold); border: 1px solid var(--gold); background: var(--gold-soft); border-radius: 999px; padding: 2px 10px; font-family: "Source Sans 3", sans-serif; margin: 4px 0 8px; }
+      .embed-card ol.estrutura { margin: 0 0 14px; padding-left: 1.35em; color: var(--ink-soft); }
+      .embed-card ol.estrutura li { margin-bottom: 3px; }
+      .embed-card ol.estrutura li strong { color: var(--ink); }
+      .embed-frame { position: relative; width: 100%; max-width: 360px; margin: 0 auto 12px; aspect-ratio: 9 / 16; background: var(--surface-2); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+      .embed-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+      .embed-link { display: inline-block; font-weight: 700; text-decoration: none; }
+      .embed-link:hover { text-decoration: underline; }
+      .embed-unico { max-width: 460px; margin: 0 auto 8px; }
+      .missa-etapa { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 18px 20px; box-shadow: var(--shadow); margin-bottom: 14px; scroll-margin-top: 72px; }
+      .missa-etapa h3 { margin: 0 0 4px; font-size: 1.4rem; line-height: 1.2; }
+      .missa-etapa .postura { display: inline-block; background: var(--gold-soft); border: 1px solid var(--gold); border-radius: 999px; padding: 2px 11px; font-size: .82rem; font-weight: 700; color: var(--ink); margin: 2px 0 10px; }
+      .missa-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+      @media (max-width: 700px) { .missa-cols { grid-template-columns: 1fr; } }
+      .missa-cols h4, .apocalipse-eco h4 { margin: 0 0 5px; font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; color: var(--gold); font-family: "Source Sans 3", sans-serif; }
+      .missa-cols p { margin: 0; color: var(--ink-soft); font-size: .97rem; }
+      .missa-cols p strong { color: var(--ink); }
+      .apocalipse-eco { margin-top: 12px; background: var(--wine-soft); border-radius: 6px; padding: 11px 14px; font-size: .96rem; color: var(--ink-soft); }
+      .apocalipse-eco strong { color: var(--wine); }
+      @media (prefers-color-scheme: dark) { .apocalipse-eco strong { color: var(--ink); } }
+
+      /* ---------- datas comemorativas ---------- */
+      .proxima-data {
+        background: var(--wine-soft); border: 1px solid var(--wine); border-radius: 8px;
+        padding: 16px 18px; margin-bottom: 22px; box-shadow: var(--shadow);
+      }
+      .proxima-data .quando { color: var(--wine); font-weight: 700; }
+      @media (prefers-color-scheme: dark) { .proxima-data .quando { color: var(--ink); } }
+      .proxima-data p { margin: 0 0 6px; }
+      .proxima-data p:last-child { margin-bottom: 0; color: var(--ink-soft); }
+      .datas-mes { margin-bottom: 8px; }
+      .prova.data-card .tipo {
+        display: inline-block; margin-top: 2px; font-size: .78rem; font-weight: 700;
+        letter-spacing: .05em; text-transform: uppercase; color: var(--gold);
+      }
+      .prova.data-card.proxima { border: 2px solid var(--gold); background: var(--gold-soft); }
+      .prova.data-card .selo-proxima {
+        display: inline-block; background: var(--wine); color: #fff; border-radius: 999px;
+        padding: 2px 10px; font-size: .78rem; font-weight: 700; margin-left: 8px; vertical-align: middle;
+      }
+      @media (prefers-color-scheme: dark) { .prova.data-card .selo-proxima { color: #1c1216; } }
+      .nota-mes { color: var(--ink-soft); margin: 0 0 14px; max-width: 860px; }
+      .nota-mes strong { color: var(--ink); }
+
+      /* ---------- reze agora (Liturgia das Horas) ---------- */
+      .reze-agora { background: var(--surface); border: 2px solid var(--gold); border-radius: 8px; padding: 20px 22px; box-shadow: var(--shadow); margin: 0 0 22px; }
+      .reze-agora h3 { margin: 0 0 8px; font-size: 1.5rem; line-height: 1.2; font-weight: 600; }
+      .reze-agora p { margin: 0 0 14px; color: var(--ink-soft); }
+      .reze-agora p strong { color: var(--ink); }
+      .reze-botoes { display: flex; flex-wrap: wrap; gap: 10px; }
+      .reze-btn { display: inline-block; background: var(--wine); color: #fff; text-decoration: none; font-weight: 700; font-size: .98rem; padding: 10px 18px; border-radius: 999px; border: 1px solid var(--wine); }
+      .reze-btn:hover { filter: brightness(1.08); }
+      @media (prefers-color-scheme: dark) { .reze-btn { color: #1c1216; } }
+      @media (max-width: 620px) { .reze-botoes { flex-direction: column; } .reze-btn { text-align: center; } }
+
+      /* ---------- papas ---------- */
+      .papas-tools { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 6px; }
+      .papas-tools input[type="search"] {
+        flex: 1 1 260px; padding: 11px 14px; font-size: 1rem; border-radius: 8px;
+        border: 1px solid var(--line); background: var(--surface); color: var(--ink);
+        font-family: inherit;
+      }
+      .papas-tools .contagem { color: var(--ink-soft); font-size: .92rem; }
+      .seculos { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 18px; }
+      .seculos button {
+        border: 1px solid var(--line); background: var(--surface); color: var(--ink-soft);
+        border-radius: 999px; padding: 5px 13px; font-size: .88rem; font-weight: 600;
+        cursor: pointer; font-family: inherit;
+      }
+      .seculos button.ativo { background: var(--wine); border-color: var(--wine); color: #fff; }
+      @media (prefers-color-scheme: dark) { .seculos button.ativo { color: #1c1216; } }
+      .seculo-grupo h3 {
+        font-size: 1.45rem; font-weight: 600; margin: 26px 0 10px;
+        border-bottom: 1px solid var(--line); padding-bottom: 4px;
+      }
+      .seculo-grupo h3 span { color: var(--gold); font-size: 1rem; font-family: "Source Sans 3", sans-serif; margin-left: 8px; }
+      .papa {
+        display: grid; grid-template-columns: 46px 1fr; gap: 4px 14px;
+        padding: 10px 12px; border-bottom: 1px solid var(--line);
+      }
+      .papa .num {
+        font-family: "EB Garamond", Georgia, serif; font-size: 1.3rem; font-weight: 700;
+        color: var(--gold); text-align: right; line-height: 1.25;
+      }
+      .papa .nome { font-family: "EB Garamond", Georgia, serif; font-size: 1.22rem; font-weight: 600; }
+      .papa .anos { color: var(--wine); font-weight: 600; font-size: .9rem; margin-left: 10px; font-family: "Source Sans 3", sans-serif; white-space: nowrap; }
+      .papa .resumo { color: var(--ink-soft); grid-column: 2; }
+      .papas-vazio { color: var(--ink-soft); font-style: italic; padding: 16px 0; display: none; }
+      .nota-fontes { font-size: .88rem; color: var(--ink-soft); margin-top: 18px; }
+
+      /* ---------- árvore de Abraão ---------- */
+      .arvore { margin-bottom: 22px; }
+      .arvore-raiz {
+        max-width: 560px; margin: 0 auto; text-align: center;
+        background: var(--gold-soft); border: 2px solid var(--gold); border-radius: 8px;
+        padding: 18px 20px 14px; box-shadow: var(--shadow);
+      }
+      .arvore-raiz .arvore-quando { color: var(--gold); font-weight: 700; font-size: .82rem; letter-spacing: .08em; text-transform: uppercase; font-family: "Source Sans 3", sans-serif; }
+      .arvore-raiz h3 { margin: 4px 0 6px; font-size: 1.7rem; line-height: 1.15; }
+      .arvore-raiz p { margin: 0; color: var(--ink-soft); font-size: .97rem; }
+      .arvore-raiz p strong { color: var(--ink); }
+      .arvore-ligacao { text-align: center; color: var(--gold); font-weight: 700; font-size: 1.25rem; line-height: 1; padding: 8px 0; }
+      .arvore-ligacao span { display: block; font-family: "Source Sans 3", sans-serif; font-size: .82rem; font-weight: 600; color: var(--ink-soft); letter-spacing: .02em; margin-top: 3px; }
+      .arvore-dupla { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+      @media (max-width: 700px) { .arvore-dupla { grid-template-columns: 1fr; } }
+      .arvore-ramo {
+        background: var(--surface); border: 1px solid var(--line); border-radius: 8px;
+        padding: 16px 18px; box-shadow: var(--shadow); display: flex; flex-direction: column;
+      }
+      .arvore-ramo.tronco { border: 2px solid var(--gold); }
+      .arvore-ramo.fora { border-style: dashed; border-width: 2px; }
+      .arvore-ramo .arvore-quando { color: var(--gold); font-weight: 700; font-size: .8rem; letter-spacing: .07em; text-transform: uppercase; }
+      .arvore-ramo.fora .arvore-quando { color: var(--wine); }
+      .arvore-ramo h3 { margin: 4px 0 6px; font-size: 1.38rem; line-height: 1.2; }
+      .arvore-ramo h3 a { text-decoration: none; }
+      .arvore-ramo h3 a:hover { text-decoration: underline; }
+      .arvore-ramo .arvore-linha { margin: 0 0 8px; color: var(--ink-soft); font-size: .97rem; }
+      .arvore-ramo .arvore-linha strong { color: var(--ink); }
+      .arvore-ramo .arvore-tamanho { margin-top: auto; padding-top: 10px; border-top: 1px dashed var(--line); font-size: .92rem; color: var(--ink-soft); }
+      .arvore-ramo .arvore-tamanho strong { color: var(--wine); font-family: "EB Garamond", Georgia, serif; font-size: 1.15rem; }
+      .arvore-ramo .arvore-selo {
+        display: inline-block; align-self: flex-start; border-radius: 999px; padding: 2px 11px;
+        font-size: .8rem; font-weight: 700; margin-bottom: 8px;
+      }
+      .arvore-ramo .arvore-selo.dentro { background: var(--gold-soft); border: 1px solid var(--gold); color: var(--ink); }
+      .arvore-ramo .arvore-selo.fora-selo { background: var(--wine-soft); border: 1px solid var(--wine); color: var(--wine); }
+      @media (prefers-color-scheme: dark) { .arvore-ramo .arvore-selo.fora-selo { color: var(--ink); } }
+      .arvore-etapas { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+      @media (max-width: 700px) { .arvore-etapas { grid-template-columns: 1fr; } }
+      .arvore-nota { background: var(--surface-2); border: 1px solid var(--line); border-radius: 8px; padding: 13px 16px; font-size: .95rem; color: var(--ink-soft); margin-top: 14px; }
+      .arvore-nota strong { color: var(--ink); }
+
+      /* ---------- cânon: livros das Bíblias ---------- */
+      table.canon { width: 100%; border-collapse: collapse; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; box-shadow: var(--shadow); margin-bottom: 10px; }
+      table.canon th { text-align: left; font-size: .76rem; letter-spacing: .07em; text-transform: uppercase; color: var(--ink-soft); background: var(--surface-2); padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+      table.canon td { padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; font-size: .96rem; }
+      table.canon tr:last-child td { border-bottom: none; }
+      table.canon td.livro { font-family: "EB Garamond", Georgia, serif; font-size: 1.12rem; font-weight: 600; line-height: 1.25; }
+      table.canon td.livro span { display: block; font-family: "Source Sans 3", sans-serif; font-size: .84rem; font-weight: 400; color: var(--ink-soft); margin-top: 3px; line-height: 1.4; }
+      .selo { display: inline-block; font-size: .78rem; font-weight: 700; border-radius: 999px; padding: 2px 10px; white-space: nowrap; }
+      .selo-sim { background: var(--gold-soft); border: 1px solid var(--gold); color: var(--ink); }
+      .selo-nao { background: var(--wine-soft); border: 1px solid var(--wine); color: var(--wine); }
+      @media (prefers-color-scheme: dark) { .selo-nao { color: var(--ink); } }
+      .selo-nota { display: block; font-size: .84rem; color: var(--ink-soft); margin-top: 5px; line-height: 1.4; }
+      .canon-resumo { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin: 0 0 18px; }
+      @media (max-width: 700px) { .canon-resumo { grid-template-columns: 1fr 1fr; } }
+      .canon-num { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 14px 14px 10px; text-align: center; box-shadow: var(--shadow); }
+      .canon-num strong { display: block; font-family: "EB Garamond", Georgia, serif; font-size: 1.9rem; color: var(--wine); line-height: 1; }
+      .canon-num span { font-size: .88rem; color: var(--ink-soft); line-height: 1.35; display: block; margin-top: 6px; }
+      .canon-num span strong { display: inline; font-family: inherit; font-size: inherit; color: var(--ink); }
+      @media (max-width: 700px) {
+        table.canon thead { display: none; }
+        table.canon, table.canon tbody, table.canon tr, table.canon td { display: block; width: 100%; }
+        table.canon tr { padding: 12px 14px; border-bottom: 1px solid var(--line); }
+        table.canon tr:last-child { border-bottom: none; }
+        table.canon td { border-bottom: none; padding: 3px 0; }
+        table.canon td.livro { font-size: 1.25rem; }
+        table.canon td.celula::before { content: attr(data-rotulo) ": "; font-weight: 700; font-size: .78rem; letter-spacing: .05em; text-transform: uppercase; color: var(--gold); }
+      }
+
+      /* ---------- três dias de trevas ---------- */
+      .trevas-status { display: inline-block; font-family: "Source Sans 3", sans-serif; font-size: .74rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; border-radius: 999px; padding: 3px 10px; margin-bottom: 8px; white-space: nowrap; }
+      .trevas-status.nao-verificado { background: var(--gold-soft); color: var(--gold); border: 1px solid var(--gold); }
+      .trevas-status.nao-aprovado { background: var(--surface-2); color: var(--ink-soft); border: 1px solid var(--line); }
+      .trevas-status.desmentido { background: var(--wine-soft); color: var(--wine); border: 1px solid var(--wine); }
+      @media (prefers-color-scheme: dark) { .trevas-status.desmentido, .trevas-status.nao-verificado { color: var(--ink); } }
+      .trevas-check { list-style: none; margin: 0 0 14px; padding: 0; }
+      .trevas-check li { padding: 8px 0 8px 30px; border-top: 1px dashed var(--line); position: relative; color: var(--ink-soft); font-size: .97rem; }
+      .trevas-check li:first-child { border-top: none; }
+      .trevas-check li::before { content: "☐"; position: absolute; left: 2px; top: 7px; color: var(--gold); font-size: 1.05rem; line-height: 1.3; }
+      .trevas-check li strong { color: var(--ink); }
+      .trevas-linha { list-style: none; margin: 0 0 10px; padding: 0; }
+      .trevas-linha li { display: flex; gap: 14px; padding: 10px 0; border-top: 1px dashed var(--line); flex-wrap: wrap; }
+      .trevas-linha li:first-child { border-top: none; }
+      .trevas-linha .quando { flex: 0 0 150px; font-weight: 700; color: var(--gold); font-size: .94rem; }
+      .trevas-linha .o-que { flex: 1 1 300px; color: var(--ink-soft); font-size: .97rem; }
+      .trevas-linha .o-que strong { color: var(--ink); }
+      .nota-oleo { background: var(--gold-soft); border: 2px solid var(--gold); border-radius: 8px; padding: 22px 24px; box-shadow: var(--shadow); margin-bottom: 6px; }
+      .nota-oleo h3 { margin: 0 0 10px; font-size: 1.6rem; line-height: 1.2; }
+      .nota-oleo p { margin: 0 0 10px; color: var(--ink-soft); }
+      .nota-oleo p:last-child { margin-bottom: 0; }
+      .nota-oleo strong { color: var(--ink); }
+      .nota-oleo .oleo-def { background: var(--surface); border: 1px solid var(--gold); border-radius: 6px; padding: 14px 16px; font-family: "EB Garamond", Georgia, serif; font-size: 1.18rem; line-height: 1.45; color: var(--ink); margin: 0 0 10px; }
+
+      /* ---------- calendário cristão ---------- */
+      .cal-caixa { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; box-shadow: var(--shadow); padding: 16px; margin-bottom: 16px; }
+      .cal-barra { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; }
+      .cal-titulo { margin: 0; flex: 1; text-align: center; font-size: 1.55rem; font-weight: 600; }
+      .cal-btn { background: var(--surface-2); border: 1px solid var(--line); color: var(--ink); border-radius: 8px; padding: 7px 14px; font-family: inherit; font-weight: 700; font-size: 1.05rem; cursor: pointer; line-height: 1.2; }
+      .cal-btn:hover { border-color: var(--gold); color: var(--wine); }
+      .cal-btn-hoje { font-size: .88rem; }
+      .cal-semana, .cal-grade { display: grid; grid-template-columns: repeat(7, 1fr); gap: 5px; }
+      .cal-semana span { text-align: center; font-size: .74rem; letter-spacing: .07em; text-transform: uppercase; color: var(--ink-soft); font-weight: 700; padding: 2px 0 6px; }
+      .cal-dia { background: var(--surface); border: 1px solid var(--line); border-top: 3px solid var(--line); border-radius: 6px; min-height: 86px; padding: 5px 6px; text-align: left; font-family: inherit; cursor: pointer; color: var(--ink); display: flex; flex-direction: column; gap: 2px; width: 100%; }
+      .cal-dia:hover { border-color: var(--gold); }
+      .cal-dia .cal-num { font-weight: 700; font-size: .95rem; line-height: 1.2; }
+      .cal-dia.dom .cal-num { color: var(--wine); }
+      .cal-dia.fora { opacity: .38; }
+      .cal-dia.hoje { background: var(--gold-soft); border-color: var(--gold); }
+      .cal-dia.sel { box-shadow: inset 0 0 0 2px var(--wine); }
+      .cal-dia.t-advento, .cal-dia.t-quaresma { border-top-color: #7d5ba6; }
+      .cal-dia.t-natal, .cal-dia.t-pascal { border-top-color: var(--gold); }
+      .cal-dia.t-comum { border-top-color: #5c8a4d; }
+      .cal-dia.t-triduo { border-top-color: var(--wine); }
+      .cal-festa { display: block; font-size: .68rem; line-height: 1.25; color: var(--ink-soft); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+      .cal-festa.principal { color: var(--wine); font-weight: 700; }
+      .cal-mais { font-size: .66rem; color: var(--gold); font-weight: 700; }
+      .cal-legenda { display: flex; flex-wrap: wrap; gap: 7px 18px; margin-top: 14px; font-size: .85rem; color: var(--ink-soft); }
+      .cal-legenda .item { display: inline-flex; align-items: center; }
+      .amostra { display: inline-block; width: 15px; height: 5px; border-radius: 2px; margin-right: 6px; flex: none; }
+      .amostra.t-advento, .amostra.t-quaresma { background: #7d5ba6; }
+      .amostra.t-natal, .amostra.t-pascal { background: var(--gold); }
+      .amostra.t-comum { background: #5c8a4d; }
+      .amostra.t-triduo { background: var(--wine); }
+      .cal-detalhe { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; box-shadow: var(--shadow); padding: 18px 20px; margin-bottom: 6px; }
+      .cal-detalhe h3 { margin: 0 0 6px; font-size: 1.45rem; font-weight: 600; }
+      .cal-detalhe .cal-tempo { display: inline-flex; align-items: center; font-size: .85rem; font-weight: 700; color: var(--ink-soft); margin: 0 0 10px; }
+      .cal-detalhe ul { list-style: none; margin: 0; padding: 0; }
+      .cal-detalhe li { padding: 9px 0; border-top: 1px dashed var(--line); }
+      .cal-detalhe li:first-child { border-top: none; padding-top: 2px; }
+      .cal-detalhe li strong { font-family: "EB Garamond", Georgia, serif; font-size: 1.18rem; font-weight: 600; }
+      .cal-detalhe li .grau { color: var(--gold); font-weight: 700; font-size: .85rem; margin-left: 6px; white-space: nowrap; }
+      .cal-detalhe li p { margin: 3px 0 0; color: var(--ink-soft); font-size: .96rem; }
+      .cal-detalhe .cal-simples { color: var(--ink-soft); margin: 0 0 6px; }
+      .cal-detalhe .cal-missa { margin: 10px 0 0; font-size: .92rem; color: var(--wine); font-weight: 600; }
+      @media (max-width: 620px) {
+        .cal-caixa { padding: 10px; }
+        .cal-dia { min-height: 62px; padding: 4px; border-radius: 5px; }
+        .cal-dia .cal-num { font-size: .85rem; }
+        .cal-festa { font-size: .58rem; }
+        .cal-titulo { font-size: 1.22rem; }
+        .cal-btn { padding: 6px 10px; }
+      }
+
+
+      /* ---------- portas, busca geral, indice A-Z, lema ---------- */
+      .lema { font-family: "EB Garamond", Georgia, serif; font-style: italic; font-size: 1.08rem; color: var(--gold); margin: 0 auto 14px; max-width: 640px; }
+      .lema .lema-ref { font-style: normal; font-size: .92rem; color: var(--ink-soft); }
+      section.portas { padding-top: 26px; }
+      .busca-geral { max-width: 720px; margin: 0 auto 22px; }
+      .busca-geral label { display: block; font-family: "EB Garamond", Georgia, serif; font-size: 1.3rem; font-weight: 600; margin-bottom: 8px; text-align: center; }
+      .busca-geral input {
+        width: 100%; padding: 13px 18px; font: inherit; font-size: 1.02rem;
+        color: var(--ink); background: var(--surface);
+        border: 1px solid var(--line); border-radius: 999px; box-shadow: var(--shadow);
+      }
+      .busca-geral input:focus { outline: 2px solid var(--gold); outline-offset: 1px; }
+      .busca-resultados {
+        margin-top: 8px; background: var(--surface); border: 1px solid var(--line);
+        border-radius: 8px; box-shadow: var(--shadow); overflow: hidden; text-align: left;
+      }
+      .busca-item { display: flex; align-items: baseline; gap: 10px; padding: 10px 16px; text-decoration: none; color: var(--ink); border-bottom: 1px solid var(--line); }
+      .busca-item:last-child { border-bottom: none; }
+      .busca-item:hover, .busca-item:focus { background: var(--surface-2); }
+      .busca-item-titulo { font-weight: 600; }
+      .busca-item-tipo { margin-left: auto; flex: none; font-size: .74rem; letter-spacing: .06em; text-transform: uppercase; color: var(--gold); font-weight: 700; }
+      .busca-mais { padding: 8px 16px; font-size: .88rem; color: var(--ink-soft); }
+      .busca-vazio { margin: 10px 0 0; text-align: center; color: var(--ink-soft); font-size: .95rem; }
+      .portas-intro { text-align: center; max-width: 680px; margin: 0 auto 16px; color: var(--ink-soft); }
+      .portas-intro strong { color: var(--ink); }
+      .portas-grade { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+      @media (max-width: 700px) { .portas-grade { grid-template-columns: 1fr; } }
+      .porta {
+        background: var(--surface); border: 1px solid var(--line); border-radius: 8px;
+        box-shadow: var(--shadow); padding: 22px 24px; display: flex; flex-direction: column; gap: 10px;
+      }
+      .porta h3 { margin: 0; font-size: 1.45rem; font-weight: 600; }
+      .porta .porta-modo { font-size: .74rem; letter-spacing: .09em; text-transform: uppercase; color: var(--gold); font-weight: 700; }
+      .porta p { margin: 0; color: var(--ink-soft); }
+      .porta-acoes { margin-top: auto; display: flex; flex-direction: column; gap: 8px; padding-top: 6px; }
+      .porta-btn {
+        display: block; text-align: center; text-decoration: none; cursor: pointer;
+        font: inherit; font-weight: 700; font-size: .98rem;
+        padding: 11px 16px; border-radius: 999px; border: 1px solid var(--wine);
+        background: var(--wine); color: #fff;
+      }
+      .porta-btn:hover { filter: brightness(1.08); }
+      @media (prefers-color-scheme: dark) { .porta-btn { color: #1c1216; } }
+      .porta-btn.secundario { background: transparent; color: var(--wine); }
+      .porta-btn.secundario:hover { background: var(--wine-soft); filter: none; }
+      .continuar-info { font-size: .9rem; color: var(--ink-soft); text-align: center; min-height: 1.2em; }
+      .prova { scroll-margin-top: 72px; }
+      .az-letras { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 20px; }
+      .az-letras a {
+        text-decoration: none; font-weight: 700; font-size: .92rem; color: var(--wine);
+        border: 1px solid var(--line); border-radius: 6px; padding: 4px 10px; background: var(--surface);
+      }
+      .az-letras a:hover { background: var(--wine-soft); }
+      .az-grupo { scroll-margin-top: 72px; margin-bottom: 18px; }
+      .az-letra { font-size: 1.6rem; color: var(--gold); margin: 0 0 6px; border-bottom: 1px solid var(--line); padding-bottom: 2px; }
+      .az-lista { list-style: none; margin: 0; padding: 0; columns: 2; column-gap: 36px; }
+      @media (max-width: 700px) { .az-lista { columns: 1; } }
+      .az-lista li { padding: 5px 0; break-inside: avoid; border-bottom: 1px dashed var(--line); }
+      .az-lista a { text-decoration: none; font-weight: 600; }
+      .az-lista a:hover { text-decoration: underline; }
+      .az-tipo { font-size: .72rem; letter-spacing: .05em; text-transform: uppercase; color: var(--ink-soft); white-space: nowrap; }
+      .lema-rodape { font-family: "EB Garamond", Georgia, serif; font-style: italic; font-size: 1.05rem; color: var(--gold); margin: 0 0 8px; }
+
+      /* ---------- fecho ---------- */
+      .fecho { text-align: center; padding: 34px 0 10px; }
+      .fecho h2 { font-size: 2rem; margin: 0 0 8px; }
+      .fecho p { max-width: 640px; margin: 0 auto 10px; color: var(--ink-soft); }
+      footer { border-top: 1px solid var(--line); margin-top: 36px; padding: 20px 0 34px; color: var(--ink-soft); font-size: .88rem; text-align: center; }
+
+      /* ---------- fale conosco: formulario de contato ---------- */
+      .contato-caixa { background: var(--surface); border: 1px solid var(--gold); border-radius: 8px; padding: 22px 24px; box-shadow: var(--shadow); margin-bottom: 22px; }
+      .contato-caixa h3 { margin: 0 0 6px; font-size: 1.5rem; line-height: 1.2; font-weight: 600; }
+      .contato-caixa > p { margin: 0 0 16px; color: var(--ink-soft); }
+      .contato-linha { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+      @media (max-width: 700px) { .contato-linha { grid-template-columns: 1fr; } .contato-caixa { padding: 18px; } }
+      .contato-campo { margin-bottom: 14px; }
+      .contato-campo label { display: block; font-weight: 700; font-size: .95rem; margin-bottom: 5px; }
+      .contato-campo label .opcional { font-weight: 400; color: var(--ink-soft); font-size: .88rem; }
+      .contato-campo input, .contato-campo select, .contato-campo textarea {
+        width: 100%; padding: 11px 13px; font: inherit; font-size: 1rem;
+        color: var(--ink); background: var(--surface);
+        border: 1px solid var(--line); border-radius: 8px;
+      }
+      .contato-campo textarea { resize: vertical; min-height: 150px; line-height: 1.5; }
+      .contato-campo input:focus, .contato-campo select:focus, .contato-campo textarea:focus { outline: 2px solid var(--gold); outline-offset: 1px; }
+      .contato-enviar {
+        display: inline-block; background: var(--wine); color: #fff; border: 1px solid var(--wine);
+        font: inherit; font-weight: 700; font-size: 1rem;
+        padding: 12px 30px; border-radius: 999px; cursor: pointer;
+      }
+      .contato-enviar:hover { filter: brightness(1.08); }
+      @media (prefers-color-scheme: dark) { .contato-enviar { color: #1c1216; } }
+      .contato-nota { font-size: .9rem; color: var(--ink-soft); margin: 12px 0 0; }
+
+      @media (max-width: 700px) {
+        article.verbete { grid-template-columns: 1fr; padding: 16px; gap: 14px; }
+        article.verbete figure img { max-height: 300px; }
+        table.consulta thead { display: none; }
+        table.consulta, table.consulta tbody, table.consulta tr, table.consulta td { display: block; width: 100%; }
+        table.consulta tr { padding: 10px 14px; border-bottom: 1px solid var(--line); }
+        table.consulta td { border-bottom: none; padding: 1px 0; white-space: normal; }
+        .papa { grid-template-columns: 36px 1fr; padding: 10px 4px; }
+        .papa .anos { display: block; margin-left: 0; }
+      }
+      /* ---------- paginas: cada parte em sua pagina ---------- */
+      /* Sem JavaScript, o site segue como sempre foi: tudo numa pagina so.
+         Com JavaScript (classe .paginas-js no <html>), so a pagina ativa
+         aparece; as demais saem da vista, mas nao do documento — busca,
+         progresso do curso e links antigos continuam valendo. */
+      html.paginas-js main > section:not(.pagina-ativa),
+      html.paginas-js main > .fecho:not(.pagina-ativa),
+      html.paginas-js header.hero:not(.pagina-ativa),
+      html.paginas-js #o-barqueiro:not(.pagina-ativa),
+      html.paginas-js #destaques:not(.pagina-ativa),
+      html.paginas-js #portas:not(.pagina-ativa),
+      html.paginas-js #paginas:not(.pagina-ativa) { display: none; }
+      [id] { scroll-margin-top: 72px; }
+      .barra-atalhos a.ativo { background: var(--surface-2); color: var(--wine); }
+
+      /* barras de navegacao dentro de cada pagina de conteudo */
+      .pagina-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 14px; font-size: .92rem; font-weight: 600; }
+      .pagina-nav a { text-decoration: none; }
+      .pagina-nav a:hover { text-decoration: underline; }
+      .pagina-nav .pagina-nav-casa { color: var(--wine); }
+      .pagina-nav .pagina-nav-sep { color: var(--line); }
+      .pagina-nav-topo { border-bottom: 1px dashed var(--line); padding-bottom: 10px; margin-bottom: 20px; }
+      .pagina-nav-rodape { border-top: 1px dashed var(--line); padding-top: 12px; margin-top: 30px; }
+
+      /* diretorio de paginas, na pagina inicial */
+      .paginas-grade { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+      @media (max-width: 900px) { .paginas-grade { grid-template-columns: repeat(2, 1fr); } }
+      @media (max-width: 600px) { .paginas-grade { grid-template-columns: 1fr; } }
+      .paginas-grupo { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 16px 18px; box-shadow: var(--shadow); }
+      .paginas-grupo h3 {
+        margin: 0 0 8px; font-family: "Source Sans 3", sans-serif;
+        font-size: .78rem; letter-spacing: .09em; text-transform: uppercase;
+        color: var(--gold); font-weight: 700;
+      }
+      .paginas-grupo ul { list-style: none; margin: 0; padding: 0; }
+      .paginas-grupo li { padding: 3px 0; border-bottom: 1px dashed var(--line); }
+      .paginas-grupo li:last-child { border-bottom: none; }
+      .paginas-grupo a { text-decoration: none; font-weight: 600; font-size: .95rem; color: var(--ink-soft); }
+      .paginas-grupo a:hover { color: var(--wine); text-decoration: underline; }
+
+      @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    </style>
+    <style>.carrossel .slide { display: grid; margin-bottom: 10px; } .carrossel-barra { display: none; }</style>
+  </head>
+  <body>
+    <main class="wrap">
+      <nav class="pagina-nav pagina-nav-topo"><a class="pagina-nav-casa" href="https://linhadafe.com/">← A Linha da Fé</a><span class="pagina-nav-sep">·</span><a href="/d-sebastiao">D. Sebastião e o Sebastianismo</a><span class="pagina-nav-sep">·</span><a href="/escravidao">Contra a Escravidão</a><span class="pagina-nav-sep">·</span><a href="/linha-do-tempo">Linha do Tempo</a></nav>
+<section id="jesuitas-brasil" data-atualizado="2026-11-28">
+        <div class="sec-head">
+          <h2>Os Primeiros Jesuítas do Brasil — a fé ganha a terra <span class="nivel nivel-hist">História</span></h2>
+          <p>Esta é a página do capítulo em que a Linha da Fé cruza o Atlântico e ganha uma terra nova. Ela desdobra dois marcos da <a href="/linha-do-tempo">Linha do Tempo</a> — <strong>1500</strong> e <strong>1549</strong> — e apresenta os homens que fundaram a Igreja no Brasil: o <strong>Pe. Manuel da Nóbrega</strong>, chefe da primeira missão; o <strong>Pe. Juan de Azpilcueta Navarro</strong>, o primeiro a pregar na língua da terra; os companheiros <strong>Leonardo Nunes</strong>, <strong>Antônio Pires</strong>, <strong>Vicente Rodrigues</strong> e <strong>Diogo Jácome</strong>; e o jovem <strong>José de Anchieta</strong>, que chegou em 1553. E traz os documentos, que são a alma da página: a <strong>Carta de Pero Vaz de Caminha</strong> ao rei D. Manuel — a primeira carta escrita do Brasil — e trechos das <strong>Cartas dos Primeiros Jesuítas do Brasil</strong>, na edição clássica do Pe. Serafim Leite. Os dois textos são de <strong>domínio público</strong> e estão citados com a fonte. E há ainda uma testemunha de fora da missão: <strong>Hans Staden</strong>, o artilheiro alemão capturado pelos tupinambás em 1554, cujo livro — o primeiro alemão sobre o Brasil — descreve o mesmo mundo que os padres encontraram.</p>
+        </div>
+
+        <div class="citacao">
+          <blockquote>“Contudo, o melhor fruto que dela se pode tirar parece-me que será salvar esta gente. E esta deve ser a principal semente que Vossa Alteza em ela deve lançar.”</blockquote>
+          <cite>Carta de Pero Vaz de Caminha ao rei D. Manuel · Porto Seguro, 1º de maio de 1500 — o escrivão da frota de Cabral diz ao rei qual é o maior tesouro da terra nova: a sua gente</cite>
+        </div>
+
+        <div class="dif">
+          <h3>A moldura — Portugal e Brasil: uma história só</h3>
+          <div class="dif-cols">
+            <div>
+              <h4>322 anos de história comum (1500–1822)</h4>
+              <p>Durante mais de três séculos, Portugal e Brasil não foram dois países que se visitavam: foram <strong>um só mundo</strong> — a mesma língua, a mesma Coroa, a mesma fé, as mesmas festas e os mesmos santos dos dois lados do Atlântico. Quem nascia na Bahia e quem nascia no Porto era súdito do mesmo rei e filho da mesma Igreja. É dentro desta moldura que tudo o que esta página conta acontece.</p>
+            </div>
+            <div>
+              <h4>A fé como ponte</h4>
+              <p>E a ponte tinha nome: <strong>a Igreja</strong>. Eram padres que cruzavam o oceano na armada dos governadores, cartas que levavam meses a chegar e formavam a opinião da Europa, bispos que ligavam a terra nova à <a href="https://linhadafe.com/#sucessao">sucessão dos apóstolos</a>. Antes de haver estradas no Brasil, já havia uma rede a ligá-lo a Portugal e a Roma: a rede das <strong>cartas</strong> e a das <strong>missões</strong>.</p>
+            </div>
+            <div>
+              <h4>1808 — a colônia vira sede do império</h4>
+              <p>O ponto mais alto dessa unidade é um fato único na história das colonizações: em <strong>1808</strong>, fugindo das tropas de Napoleão, <strong>D. João VI</strong> transfere a corte inteira para o <strong>Rio de Janeiro</strong>. Pela primeira — e única — vez, uma colônia torna-se a capital do império; em 1815, o Brasil é elevado a <strong>reino</strong>, unido a Portugal e aos Algarves. A independência de 1822 separou as coroas; não separou nem a língua nem a fé.</p>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="subtitulo-bloco" id="carta-caminha">O primeiro documento — a Carta de Caminha ao rei (1500)</h3>
+        <p class="texto-simples">Antes de haver jesuítas, houve uma carta. <strong>Pero Vaz de Caminha</strong>, escrivão da frota de Pedro Álvares Cabral, escreveu ao rei <strong>D. Manuel I</strong> contando o achamento da terra nova: o desembarque, os índios, a natureza — e a <a href="https://linhadafe.com/#missa">primeira Missa</a>. A carta foi escrita em <strong>Porto Seguro</strong> e datada de <strong>sexta-feira, 1º de maio de 1500</strong>; partiu para Portugal com Gaspar de Lemos, na nau dos mantimentos. Ficou guardada durante séculos e só foi publicada em <strong>1817</strong>; o original conserva-se no <strong>Arquivo Nacional da Torre do Tombo</strong>, em Lisboa. É chamada, com justiça, a <strong>“certidão de nascimento” do Brasil</strong>: o país nasce, na escrita, debaixo da cruz levantada na praia. Os trechos abaixo vêm com a <strong>grafia atualizada</strong>; o texto é de domínio público.</p>
+
+        <figure class="arte-sacra"><img src="assets/a-primeira-missa-no-brasil-de-victor-meire-87e755.jpg" alt="“A Primeira Missa no Brasil”, de Victor Meirelles (1861): o sacerdote celebra diante da cruz, cercado pelos portugueses ajoelhados e pelos índios que assistem" loading="lazy" /><figcaption>“A Primeira Missa no Brasil”, de Victor Meirelles (1861) — a pintura mais famosa do episódio, feita a partir da própria Carta de Caminha. O verbete da Primeira Missa está entre os <a href="https://linhadafe.com/#missa">Heróis da Fé</a>.</figcaption></figure>
+
+        <div class="oracoes-grid">
+          <div class="trecho-doc">
+            <span class="doc-rotulo">A terra</span>
+            <blockquote>“Águas são muitas; infinitas. Em tal maneira é graciosa que, querendo-a aproveitar, dar-se-á nela tudo, por bem das águas que tem.”</blockquote>
+            <p class="doc-nota">Caminha não encontrou ouro nem prata — e disse-o ao rei com franqueza. O que encontrou foi uma terra de bons ares e águas sem fim: a frase <strong>“dar-se-á nela tudo”</strong> tornou-se a primeira profecia do Brasil.</p>
+          </div>
+          <div class="trecho-doc">
+            <span class="doc-rotulo">A gente</span>
+            <blockquote>“Parece-me gente de tal inocência que, se nós entendêssemos a sua fala e eles a nossa, seriam logo cristãos, visto que não têm nem entendem crença alguma, segundo as aparências. (…) E imprimir-se-á facilmente neles qualquer cunho que lhe quiserem dar.”</blockquote>
+            <p class="doc-nota">É o olhar de 1500 sobre os índios: inocência quase de paraíso — e a intuição que guiará os jesuítas meio século depois: <strong>tudo depende da língua</strong>. Quem aprender a fala da terra, ganha a terra.</p>
+          </div>
+          <div class="trecho-doc">
+            <span class="doc-rotulo">A Missa</span>
+            <blockquote>“E, quando levantaram a Deus, que nos pusemos em joelhos, eles se puseram todos assim como nós estávamos, com as mãos levantadas e em tal maneira assossegados, que certifico a Vossa Alteza que nos fez muita devoção.”</blockquote>
+            <p class="doc-nota">Caminha conta a missa do domingo, 26 de abril, na ilhota da Coroa Vermelha: os índios, que nada entendiam da língua, <strong>imitaram os portugueses ajoelhados</strong> — o primeiro gesto de fé em terra brasileira, feito por quem ainda não tinha palavras para ele.</p>
+          </div>
+          <div class="trecho-doc">
+            <span class="doc-rotulo">O fecho</span>
+            <blockquote>“Deste Porto Seguro, da Vossa Ilha de Vera Cruz, hoje, sexta-feira, primeiro dia de maio de 1500. Pero Vaz de Caminha.”</blockquote>
+            <p class="doc-nota">Repare no nome: a terra ainda se chamava <strong>Ilha de Vera Cruz</strong> — ilha, porque se julgava ser uma; Vera Cruz, pela cruz. Depois seria Terra de Santa Cruz, e por fim Brasil. A carta fecha com um beija-mão ao rei — e abre uma história de 322 anos.</p>
+          </div>
+        </div>
+
+        <h3 class="subtitulo-bloco">Os homens de 1549 — a primeira missão</h3>
+        <p class="texto-simples">Quase meio século depois da carta, a “principal semente” de Caminha ganha semeadores. O rei <strong>D. João III</strong> pediu missionários a <strong>Santo Inácio de Loyola</strong> para a terra nova — a Companhia de Jesus tinha apenas <strong>nove anos</strong> de aprovação papal. Os seis partiram de Lisboa a <strong>1º de fevereiro de 1549</strong>, na armada de <strong>Tomé de Sousa</strong>, o primeiro governador-geral, e desembarcaram na Bahia de Todos os Santos a <strong>29 de março de 1549</strong>, depois de <strong>56 dias</strong> de viagem. Eram <strong>quatro padres e dois irmãos</strong> — os primeiros jesuítas das Américas.</p>
+
+        <article class="verbete" id="nobrega">
+          <figure><img src="assets/fundacao-da-cidade-de-sao-paulo-de-oscar-p-d5d1f6.jpg" alt="“Fundação da Cidade de São Paulo”, de Oscar Pereira da Silva (1909): a missa de fundação no planalto de Piratininga, com os jesuítas ao centro e os índios em volta" loading="lazy" /></figure>
+          <div>
+            <h3>Pe. Manuel da Nóbrega</h3>
+            <p class="tag">1517 – 1570 · O chefe da missão — o organizador de tudo</p>
+            <p>Nasceu em <strong>Sanfins do Douro</strong>, no norte de Portugal, a 18 de outubro de 1517. Estudou em <strong>Salamanca</strong> e em <strong>Coimbra</strong>, onde se formou em direito canônico e filosofia (1541); entrou na Companhia de Jesus em 1544. Quando D. João III pediu a Santo Inácio homens para o Brasil, foi Nóbrega o escolhido para chefiar a missão — a primeira da Companhia na América. Desembarcou na Bahia a 29 de março de 1549 e pôs-se a organizar tudo: a missão, os colégios, as aldeias, as viagens pela costa.</p>
+            <p>Foi o <strong>primeiro provincial</strong> jesuíta do Brasil (1553–1559) e ajudou a fundar três das maiores cidades do país: <strong>Salvador</strong> (1549), <strong>São Paulo</strong> — a missa de fundação, a 25 de janeiro de 1554, no planalto de Piratininga, com o jovem Anchieta ao lado — e o <strong>Rio de Janeiro</strong> (1565), onde fundou o colégio de que foi o primeiro reitor. Conselheiro dos governadores Tomé de Sousa e Mem de Sá, defendeu os índios contra os colonos que os queriam escravizar e pediu ao rei a criação de um bispado no Brasil — criado em <a href="/linha-do-tempo">1551</a> — também como proteção para eles. Escreveu o <strong><em>Diálogo sobre a conversão do gentio</em></strong> (1556–1557), considerado a primeira obra em prosa da literatura brasileira, e as cartas que registam o nascimento do país. Morreu no Rio de Janeiro a <strong>18 de outubro de 1570</strong> — no dia exato em que completava 53 anos.</p>
+            <p class="img-nota">Imagem: “Fundação da Cidade de São Paulo” (1909), de Oscar Pereira da Silva, acervo do Museu Paulista (Museu do Ipiranga) — a missa de 25 de janeiro de 1554, com Nóbrega ao centro. Como todas as imagens dele, é uma recriação feita séculos depois: não existe retrato de Nóbrega feito em vida.</p>
+          </div>
+        </article>
+
+        <div class="perfis-ordens">
+          <div class="perfil-ordem" id="azpilcueta">
+            <h4>Pe. Juan de Azpilcueta Navarro</h4>
+            <p class="tag">c. 1522 – 1557 · O primeiro a pregar na língua da terra</p>
+            <ul class="ficha">
+              <li><span class="rotulo">Origem</span><strong>Burlada, na Navarra</strong> (Espanha) — da família de <strong>São Francisco Xavier</strong> e sobrinho do Doutor Navarro, Martín de Azpilcueta, lente de Coimbra.</li>
+              <li><span class="rotulo">Formação</span>Universidade de Coimbra; entrou na Companhia de Jesus em <strong>1542</strong>.</li>
+              <li><span class="rotulo">No Brasil</span><strong>1549–1557</strong>: as aldeias da Bahia e a expedição ao rio São Francisco.</li>
+            </ul>
+            <p>Os portugueses, que tropeçavam no nome basco <em>Azpilcueta</em>, chamaram-no simplesmente <strong>Navarro</strong> — o nome da sua terra. Foi o primeiro dos missionários a <strong>aprender a língua dos índios e a pregar nela</strong>, desde 1550: Nóbrega conta que os índios, depois de uma procissão, pediam “que o padre Navarro lhes cantasse, como na procissão o fazia”. Trabalhou nas aldeias ao redor de Salvador e, em 1553, acompanhou como capelão a expedição de <strong>Francisco Bruza de Espinosa</strong> em busca das nascentes do rio São Francisco — uma caminhada de cerca de <strong>2.300 km</strong> pelo sertão, que ele próprio contou numa carta de 1555. Morreu na Bahia em <strong>1557</strong>, com cerca de 35 anos, gasto pela missão. A gramática da língua que ele desbravou seria publicada, décadas depois, pelo seu herdeiro neste ofício: <a href="#anchieta">Anchieta</a>.</p>
+          </div>
+
+          <div class="perfil-ordem">
+            <h4>Pe. Leonardo Nunes — o Abarebebê</h4>
+            <p class="tag">† 1554 · O “padre voador”</p>
+            <ul class="ficha">
+              <li><span class="rotulo">Origem</span>Vila de São Vicente da Beira, Portugal; entrou na Companhia em Coimbra a <strong>6 de fevereiro de 1548</strong>.</li>
+              <li><span class="rotulo">Campo</span>Porto Seguro e Ilhéus; depois, o sul — a capitania de <strong>São Vicente</strong>.</li>
+              <li><span class="rotulo">Morte</span><strong>30 de junho de 1554</strong>, num naufrágio ao largo da costa do Brasil.</li>
+            </ul>
+            <p>Os índios deram-lhe o nome que o imortalizou: <strong>Abarebebê</strong> — “padre voador”, em tupi antigo — porque ele não parava: andava de aldeia em aldeia com uma rapidez que espantava. Nóbrega enviou-o primeiro às aldeias de Ilhéus e Porto Seguro e depois para o sul: foi o <strong>primeiro jesuíta da capitania de São Vicente</strong>, onde fundou um colégio e ajudou a levantar a igreja de São João Batista, em Peruíbe — cujas ruínas levam até hoje o seu nome indígena: as <strong>Ruínas do Abarebebê</strong>. Escolhido para ir a Roma contar as missões ao Papa e a Santo Inácio, morreu no mar: o navio em que viajava afundou numa tempestade.</p>
+          </div>
+
+          <div class="perfil-ordem">
+            <h4>Pe. Antônio Pires</h4>
+            <p class="tag">O mestre de obras da missão</p>
+            <ul class="ficha">
+              <li><span class="rotulo">Função</span><strong>mestre de obras</strong> e, com os anos, <strong>vice-provincial</strong> da missão — os títulos que o Pe. Serafim Leite lhe dá nas <em>Cartas</em>.</li>
+              <li><span class="rotulo">Campo</span>a Bahia nascente e, a partir de 1552, <strong>Pernambuco</strong>.</li>
+            </ul>
+            <p>Se Nóbrega desenhava a missão, Antônio Pires levantava-a com as mãos: era o mestre de obras do grupo, o responsável por erguer igrejas, casas e colégios na Salvador que nascia. Em 1552, Nóbrega deixou-o em <strong>Pernambuco</strong>, a abrir caminho no norte; com o tempo, tornou-se <strong>vice-provincial</strong> — o braço direito do chefe numa costa de mil léguas, onde cada ordem levava meses a chegar.</p>
+          </div>
+
+          <div class="perfil-ordem">
+            <h4>Ir. Vicente Rodrigues</h4>
+            <p class="tag">O primeiro mestre-escola do Brasil</p>
+            <ul class="ficha">
+              <li><span class="rotulo">Estado</span>entrou como <strong>irmão</strong> jesuíta em 1549; foi ordenado padre mais tarde.</li>
+              <li><span class="rotulo">Campo</span><strong>Porto Seguro</strong>, para onde foi substituir Leonardo Nunes, e a Bahia.</li>
+            </ul>
+            <p>O Pe. Serafim Leite dá-lhe um título que mais ninguém tem: <strong>o primeiro mestre-escola do Brasil</strong>. Gastou-se na tarefa mais humilde e mais fundadora de todas: ensinar meninos — índios, mamelucos e filhos de colonos — a ler, a escrever e a rezar. Antes de haver um país, houve uma escola; e a escola tinha um mestre.</p>
+          </div>
+
+          <div class="perfil-ordem">
+            <h4>Ir. Diogo Jácome</h4>
+            <p class="tag">Torneiro e catequista</p>
+            <ul class="ficha">
+              <li><span class="rotulo">Ofício</span><strong>torneiro</strong> — trabalhava a madeira no torno — e catequista, no retrato que dele faz Serafim Leite.</li>
+              <li><span class="rotulo">Campo</span>a Bahia, Ilhéus e <strong>Porto Seguro</strong>.</li>
+            </ul>
+            <p>O outro irmão do grupo era um artesão. Diogo Jácome acompanhou Nóbrega na <strong>primeira viagem missionária</strong>, a Porto Seguro, ainda em 1549, e trabalhou com Leonardo Nunes nas aldeias de Ilhéus e Porto Seguro. A missão também se fazia com as mãos: entre a madeira torneada e a doutrina ensinada, ele é a prova de que a Companhia mandou para o Brasil não só pregadores, mas um corpo inteiro — padres, mestres e artífices.</p>
+          </div>
+
+          <div class="perfil-ordem">
+            <h4>E a obra cresceu</h4>
+            <p class="tag">De seis homens a dois séculos de missão</p>
+            <p>Em <strong>1550</strong> chegou a segunda leva de jesuítas; em <strong>1551</strong>, a primeira diocese do Brasil; em <strong>1553</strong>, o jovem Anchieta. A semente de 1549 tornou-se a espinha dorsal da educação e da evangelização da terra: quando o marquês de Pombal expulsou a Companhia, em <strong>1759</strong>, havia cerca de <strong>670 jesuítas</strong> no Brasil, espalhados por aldeias, colégios e missões em todo o território. O fio continua na <a href="/linha-do-tempo">Linha do Tempo</a> — Vieira, Pombal e a corte no Rio.</p>
+          </div>
+        </div>
+
+        <article class="verbete" id="anchieta">
+          <figure><img src="assets/pintura-classica-de-sao-jose-de-anchieta-a-f2a0d2.jpg" alt="Pintura clássica de São José de Anchieta a escrever com uma vara, na areia da praia de Iperoig, o poema em latim à Virgem Maria, ao pôr do sol" loading="lazy" /></figure>
+          <div>
+            <h3>São José de Anchieta</h3>
+            <p class="tag">1534 – 1597 · O Apóstolo do Brasil — o jovem que chegou em 1553</p>
+            <p>Nasceu a 19 de março de 1534 em <strong>San Cristóbal de La Laguna</strong>, em Tenerife, nas ilhas Canárias, e estudou em Coimbra. Chegou à Bahia em <strong>1553</strong>, com <strong>19 anos</strong> — ainda não era padre: era um jovem religioso da Companhia, de saúde frágil. A 25 de janeiro de 1554, estava ao lado de Nóbrega na missa que fundou <strong>São Paulo</strong>, no Pátio do Colégio.</p>
+            <p>Aprendeu a língua da terra a fundo — o ofício que <a href="#azpilcueta">Azpilcueta</a> abrira — e escreveu a sua primeira gramática: a <strong><em>Arte de gramática da língua mais usada na costa do Brasil</em></strong> (Coimbra, 1595), além de peças de teatro, cartas e poemas em português, espanhol, latim e tupi. Em 1563, feito refém dos tamoios em <strong>Iperoig</strong> (hoje Ubatuba) enquanto Nóbrega negociava a paz, compôs de memória, escrevendo na areia da praia, um longo poema em latim à Virgem Maria — milhares de versos que a maré apagava e a memória guardava. Ordenado padre em 1566, gastou a vida entre aldeias, colégios e caminhos do litoral; morreu a 9 de junho de 1597 em <strong>Reritiba</strong>, no Espírito Santo — a aldeia que hoje é a cidade de Anchieta. O Papa Francisco canonizou-o em <strong>2014</strong>: <strong>São José de Anchieta, o Apóstolo do Brasil</strong>.</p>
+            <p class="img-nota">Imagem: pintura clássica de Anchieta a escrever o poema à Virgem na areia de Iperoig, durante o cativeiro entre os tamoios (1563) — a cena mais amada da sua vida.</p>
+          </div>
+        </article>
+
+        <h3 class="subtitulo-bloco">As Cartas — a obra contada por eles mesmos</h3>
+        <p class="texto-simples">Os jesuítas escreviam sem parar: ao rei, ao provincial em Lisboa, aos irmãos de Coimbra, a Santo Inácio em Roma. Era regra da Companhia — e tornou-se o <strong>maior arquivo do Brasil nascente</strong>: quase tudo o que sabemos dos primeiros anos vem destas cartas. A edição clássica é a do <strong>Pe. Serafim Leite, S.J.</strong>, <strong><em>Cartas dos Primeiros Jesuítas do Brasil</em></strong> (três volumes), completada pelos <em>Monumenta Brasiliae</em> — é dela que saem os retratos e os títulos dados a cada um nesta página. Dois trechos bastam para ouvir a voz deles:</p>
+
+        <div class="trecho-doc">
+          <span class="doc-rotulo">Nóbrega descreve a terra · Bahia, agosto de 1549</span>
+          <blockquote>“A informação que vos posso dar destas partes do Brasil, Pais e Irmãos caríssimos, é que esta terra tem mil léguas de costa, toda povoada de gente, que anda nua, tanto mulheres como homens…”</blockquote>
+          <p class="doc-nota">Da primeira carta de Nóbrega aos jesuítas de Portugal — <strong>mil léguas de costa</strong>: é a medida do tamanho da empresa, escrita por quem tinha seis homens para ela. (Apud Serafim Leite, <em>Cartas dos Primeiros Jesuítas do Brasil</em>, vol. I; grafia atualizada.)</p>
+        </div>
+
+        <div class="trecho-doc">
+          <span class="doc-rotulo">Nóbrega e Navarro · Bahia, 9 de agosto de 1549</span>
+          <blockquote>“Fizemos procissão com grande música, à qual respondiam as trombetas. Ficaram os índios espantados de tal maneira que depois pediam ao padre Navarro que lhes cantasse, como na procissão o fazia.”</blockquote>
+          <p class="doc-nota">Meses depois de desembarcar, a missão já tinha descoberto o seu caminho: <strong>a música e a língua</strong>. E repare quem os índios pediam: o padre Navarro — o que cantava, e que em breve pregaria, na língua deles.</p>
+        </div>
+
+        <h3 class="subtitulo-bloco" id="staden">A testemunha de fora — Hans Staden e o mundo que os padres encontraram</h3>
+        <p class="texto-simples">Tudo o que esta página contou até aqui foi escrito <strong>por dentro</strong>: a carta do escrivão da frota de Cabral e as cartas dos próprios missionários. Mas o mesmo mundo foi descrito, nos mesmos anos e no mesmo litoral, por uma testemunha que não era padre, não era português e não tinha parte nenhuma no projeto da missão: <strong>Hans Staden</strong> (c. 1525–1576), um <strong>artilheiro alemão de Hesse</strong> a serviço dos portugueses nas fortalezas da costa. No <strong>início de 1554</strong> — cinco anos depois do desembarque de Nóbrega e no ano seguinte ao da chegada de Anchieta —, Staden foi <strong>capturado pelos tupinambás</strong> na região de <strong>Bertioga</strong>, na capitania de São Vicente: o mesmo litoral onde Leonardo Nunes, o Abarebebê, plantara a missão do sul. Viveu cerca de <strong>nove meses cativo</strong> numa aldeia tupinambá, sob a ameaça constante do <strong>ritual antropofágico</strong> reservado aos inimigos de guerra, até ser resgatado. De volta à Europa, contou tudo em livro: a <em>História verídica…</em>, publicada em <strong>Marburgo, em 1557</strong> — no Brasil, <strong><em>Duas viagens ao Brasil</em></strong> —, o <strong>primeiro livro alemão sobre o Brasil</strong>, famoso até hoje pelas suas xilogravuras.</p>
+
+        <div class="perfis-ordens">
+          <div class="perfil-ordem">
+            <h4>O que ele viu</h4>
+            <p class="tag">As aldeias, a guerra e o litoral — o cenário inteiro da missão</p>
+            <ul class="ficha">
+              <li><span class="rotulo">Quem</span><strong>Hans Staden</strong>, de Homberg, em Hesse (c. 1525–1576) — soldado e artilheiro a soldo de Portugal.</li>
+              <li><span class="rotulo">Onde e quando</span>capturado no <strong>início de 1554</strong>, perto de <strong>Bertioga</strong> (capitania de São Vicente); cativo por cerca de <strong>nove meses</strong>, até ao resgate.</li>
+              <li><span class="rotulo">O livro</span><strong>Marburgo, 1557</strong> — a <em>História verídica…</em>, no Brasil <em>Duas viagens ao Brasil</em>: o primeiro livro alemão sobre a terra nova, com as célebres xilogravuras.</li>
+            </ul>
+            <p>Staden descreve o Brasil de dentro de uma aldeia inimiga: as <strong>aldeias tupinambás</strong> e os seus costumes, a <strong>guerra</strong> permanente entre as tribos, o <strong>ritual</strong> que aguardava os prisioneiros — e, do outro lado, o <strong>mundo costeiro português</strong> das fortalezas e das feitorias, o mesmo onde os jesuítas tentavam plantar aldeias e colégios. É o cenário inteiro da missão, desenhado por quem o sofreu na pele.</p>
+          </div>
+
+          <div class="perfil-ordem">
+            <h4>O mesmo mundo das Cartas</h4>
+            <p class="tag">Uma testemunha leiga e estrangeira confirma o ambiente</p>
+            <p>Leia as <em>Cartas</em> de Nóbrega e de Anchieta — e depois leia Staden: é <strong>o mesmo mundo</strong>. As aldeias onde Navarro aprendeu a pregar na língua da terra, a guerra entre tupinambás e tamoios que anos depois faria Anchieta refém em Iperoig, o perigo real de cada caminho pela costa: o alemão descreve <strong>por fora</strong>, como prisioneiro, aquilo que os padres descrevem <strong>por dentro</strong>, como missionários. Duas testemunhas que não se conheciam contam a mesma terra — e é assim que se sabe que o cenário das Cartas não é exagero de carta edificante: é o Brasil de 1550, visto dos dois lados.</p>
+          </div>
+        </div>
+
+        <p class="texto-simples">A nota honesta, como esta página gosta de fazer: <strong>Staden não era missionário, nem um católico do projeto jesuíta</strong> — era um soldado protestante da Alemanha a ganhar a vida nas fortalezas de Portugal. Ele não confirma a fé de ninguém, e o livro dele não é fonte de doutrina. O valor dele é outro, e é grande: o de <strong>testemunha ocular do cenário</strong>. Quando as Cartas falam de aldeias, de guerra e de perigo, é o mundo de Staden que está atrás das palavras. Os anos dele — <strong>1554</strong> e <strong>1557</strong> — estão marcados na <a href="/linha-do-tempo">Linha do Tempo</a>, entre a chegada dos jesuítas (1549) e a espera de D. Sebastião (1578).</p>
+
+        <h3 class="subtitulo-bloco">O que ficou — o legado</h3>
+        <div class="provas">
+          <div class="prova">
+            <span class="num-prova">Legado 1 · Cidades</span>
+            <h3>Cidades que nasceram de uma missa</h3>
+            <p>Salvador, ajudada a fundar em 1549; <strong>São Paulo</strong>, nascida da missa de 25 de janeiro de 1554 no Pátio do Colégio; o <strong>Rio de Janeiro</strong>, fundado em 1565 com o colégio de Nóbrega. Três das maiores cidades do Brasil têm, na sua certidão, uma missa e um colégio jesuíta.</p>
+            <p class="ref">Cartas de Nóbrega (1549–1570) · Serafim Leite, História da Companhia de Jesus no Brasil</p>
+          </div>
+          <div class="prova">
+            <span class="num-prova">Legado 2 · A língua</span>
+            <h3>A língua da terra, posta por escrito</h3>
+            <p>Azpilcueta prega em tupi desde 1550; Anchieta publica a gramática da língua em 1595. Da mistura do tupi com o português nasce a <strong>língua geral</strong>, falada em grande parte do Brasil por séculos: a fé entrou pela língua do povo — exatamente como Caminha previra em 1500.</p>
+            <p class="ref">Anchieta, Arte de gramática (Coimbra, 1595)</p>
+          </div>
+          <div class="prova">
+            <span class="num-prova">Legado 3 · Os índios</span>
+            <h3>A defesa dos índios</h3>
+            <p>Nóbrega insurgiu-se contra o cativeiro dos índios e enfrentou os colonos que os queriam escravizar — na linha da bula <em>Sublimis Deus</em> (1537), que declarara os índios homens verdadeiros, donos da sua liberdade (ver a <a href="https://linhadafe.com/#doutrina-social">Doutrina Social</a>). Um século depois, o <strong>Pe. Antônio Vieira</strong> herdaria esta mesma luta, nos sermões e diante dos reis — o fio está na <a href="/linha-do-tempo">Linha do Tempo</a>.</p>
+            <p class="ref">Sublimis Deus (1537) · Cartas de Nóbrega · Sermões de Vieira</p>
+          </div>
+          <div class="prova">
+            <span class="num-prova">Legado 4 · Escolas</span>
+            <h3>Escolas antes de estradas</h3>
+            <p>O primeiro colégio do Brasil abriu em Salvador em <strong>1550</strong>; Vicente Rodrigues foi o seu primeiro mestre-escola. Por dois séculos, os colégios e as aldeias da Companhia foram a escola da terra: foi neles que o Brasil aprendeu a ler — e a escrever as suas próprias cartas.</p>
+            <p class="ref">Serafim Leite, Cartas dos Primeiros Jesuítas do Brasil · Monumenta Brasiliae</p>
+          </div>
+        </div>
+
+        <div class="conclusao">
+          <h3>Em uma frase para guardar</h3>
+          <p><strong>A 29 de março de 1549, seis jesuítas — Nóbrega, Azpilcueta Navarro, Leonardo Nunes, Antônio Pires, Vicente Rodrigues e Diogo Jácome — desembarcaram na Bahia com Tomé de Sousa e começaram, com cartas, escolas e aldeias, a plantar na terra a “principal semente” que Caminha anunciara ao rei em 1500; em 1553 chegou Anchieta, e a missão ganhou o seu apóstolo.</strong></p>
+          <div class="fontes">
+            <h4>Fontes</h4>
+            <ul>
+              <li><strong>A Carta de Caminha:</strong> Pero Vaz de Caminha, <em>Carta a El Rei D. Manuel sobre o achamento do Brasil</em> (Porto Seguro, 1º de maio de 1500) — original no <strong>Arquivo Nacional da Torre do Tombo</strong>, Lisboa; publicada pela primeira vez em 1817, na <em>Corografia Brasílica</em> de Manuel Aires de Casal; texto de <strong>domínio público</strong>, aqui citado com a grafia atualizada.</li>
+              <li><strong>As Cartas dos jesuítas:</strong> Pe. Serafim Leite, S.J. (org.), <em>Cartas dos Primeiros Jesuítas do Brasil</em>, 3 vols. — a edição clássica das cartas da primeira missão (1549 em diante); e <em>Monumenta Brasiliae</em> (Monumenta Historica Societatis Iesu, Roma) — de onde vêm os retratos e títulos de cada um: Nóbrega, fundador da Província; Azpilcueta, missionário dos índios; Antônio Pires, mestre de obras e vice-provincial; Vicente Rodrigues, primeiro mestre-escola do Brasil; Diogo Jácome, torneiro e catequista; Leonardo Nunes, fundador do colégio de São Vicente.</li>
+              <li><strong>Nóbrega:</strong> <em>Cartas do Brasil</em> (1549–1570) e <em>Diálogo sobre a conversão do gentio</em> (1556–1557); a carta de 9 de agosto de 1549, com a procissão e o padre Navarro, é citada por Varnhagen e recolhida por Serafim Leite.</li>
+              <li><strong>Anchieta:</strong> <em>Arte de gramática da língua mais usada na costa do Brasil</em> (Coimbra, 1595); o poema à Virgem composto em Iperoig (1563); canonização pelo Papa Francisco em 3 de abril de 2014.</li>
+              <li><strong>A testemunha de fora:</strong> Hans Staden, <em>História verídica e descrição de uma terra de selvagens…</em> (Marburgo, 1557) — o primeiro livro alemão sobre o Brasil, relato do cativeiro entre os tupinambás (1554); no Brasil, <em>Duas viagens ao Brasil</em>, edição da <strong>L&PM</strong> (coleção Pocket Descobertas), com introdução de <strong>Eduardo Bueno</strong> — a edição que chamou a atenção para esta testemunha do cenário que os padres encontraram.</li>
+              <li><strong>As pinturas:</strong> Victor Meirelles, <em>A Primeira Missa no Brasil</em> (1861); Oscar Pereira da Silva, <em>Fundação da Cidade de São Paulo</em> (1909), acervo do Museu Paulista — são recriações posteriores: não há retratos dos primeiros jesuítas feitos em vida.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="tl-fecho">
+          <p>Continue pela linha: volte à <a href="/linha-do-tempo">Linha do Tempo</a> para ver 1500, 1549 e 1554–1557 no eixo inteiro, de Adão e Eva até hoje; encontre estes homens entre os Heróis da Fé, na <a href="https://linhadafe.com/#consulta">Consulta rápida</a> e nos <a href="https://linhadafe.com/#eras">Marcos no tempo e no espaço</a>; e reze a cena de onde tudo partiu no verbete da <a href="https://linhadafe.com/#missa">Primeira Missa no Brasil</a>. E siga o fio até ao maior jesuíta da língua portuguesa: o Pe. Antônio Vieira, herdeiro desta missão, é a ponte para <a href="/d-sebastiao">o rei que Portugal espera</a>.</p>
+          <p class="lema">“Não a nós, Senhor, não a nós, mas ao teu nome dá a glória.” <span class="lema-ref">(Sl 115,1)</span></p>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
