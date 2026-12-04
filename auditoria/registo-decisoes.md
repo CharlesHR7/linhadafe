@@ -41,3 +41,28 @@ Mantido pelo Diretor-Geral, conforme o Protocolo de Governança (`~/workspace/PR
   - Item 9 (Josefo, reescrita corpo + Fontes): `index.html` apenas.
 - **Verificação servida (4/dez/2026, descarga directa de www.linhadafe.com):** home (25.050.188 bytes) com todas as strings corrigidas presentes e todas as erradas ausentes (incl. "por quase mil anos", "mais antiga que chegou até nós", "Roma saudou a abolição", "nunca houve certeza" = 0); satélites `/novenas`, `/linha-do-tempo`, `/d-sebastiao`, `/escravidao` igualmente verificadas, string a string.
 - **Pendências:** item 3 (harmonização cronológica) — adiado, aguarda decisão separada do proprietário; Fase 1 (fonte única/governação) — por decidir.
+
+## 2026-12-04 — Item 3 (cronologia bíblica Abraão/Êxodo): VERIFICAÇÃO APRESENTADA, decisão pendente
+- **Pedido do proprietário:** verificar agora o item 3 adiado — Etapa A apenas, sem alterações ao site.
+- **Levantamento (Diretor-Geral):** a divergência vive em **oito loci**, não três: Abraão em `index.html` l. 5060 (tabela `#consulta`: «c. séc. XIX a.C.»), l. 5100 (`#eras`: «c. 1800 a.C.»), Linha do Tempo nos dois ficheiros («c. 2000–1700 · datas tradicionais, aproximadas»; marco «c. 2000»), l. 7501 (cartão do Judaísmo: «c. séc. XIX»), ll. 11342/11471 (`#arvore-abraao` e suas Fontes: «c. 1800» ×2); Êxodo em `#eras` («c. 1300–1000») e na Linha do Tempo (bloco «séc. XIII–XI»; marco «c. 1250 · data tradicional»). Correcção ao parecer: as Fontes da l. 11471 são de `#arvore-abraao`, não de `#judaismo`; corpo de `#judaismo`, verbete `#abraao` e lição `#moises-exodo` não contêm datações numéricas.
+- **Verificação (Agentes 1 e 2, convergentes):** nenhum valor de Abraão é falso (todos dentro do arco tradicional c. 2100/2000–1700; o problema é divergência interna); a Igreja não define data nenhuma (CIC §§ 59–64 sem anos) — liberdade cronológica; classificações honestas: Abraão **TRADICIONAL** (primária)·ESTIMADA (secundária); Êxodo baixo (séc. XIII) **ESTIMADA·CONTROVERSA**; Êxodo alto (c. 1446, 1Rs 6,1; LXX 440 → c. 1406) **TRADICIONAL·CONTROVERSA**; única âncora DOCUMENTADA: Estela de Merneptah (c. 1208). Problemas reais: o rótulo «data tradicional» do marco c. 1250 está errado (1250 é a datação estimada) e as caudas «até 1000 a.C.»/«séc. XI» estão fora se lidas como data do Êxodo.
+- **Recomendação final da equipa:** pessoa de Abraão com um só intervalo em todo o site, «c. 2000–1800 a.C.» (TRADICIONAL); era patriarcal pelo modelo já existente na Linha do Tempo, «c. 2000–1700» (A3 intocado; A2 alinhado); Êxodo «c. 1270–1250 a.C. · datação baixa, estimada» (não 1250 isolado), com a datação alta registada com o fundamento no corpo do marco e, com a variante da LXX, na nota metodológica (locus novo E2b). Redacções exactas locus a locus no dossier.
+- **Dossier:** `auditoria/verificacao-item-3-cronologia-2026-12-04.md`.
+- **Decisão do proprietário:** APROVADA em 4/dez/2026 — "Aprovo tudo em bloco, incluindo a nota nova E2b": todas as redacções harmonizadas da secção 5 do dossier, incluindo o locus novo E2b. Execução na entrada seguinte.
+
+## 2026-12-04 — Item 3 (cronologia bíblica): EXECUTADO e VERIFICADO NO AR (Etapa C)
+- **Execução:** Diretor-Geral (Agente 0), pelas redacções exactas da secção 5 do dossier de verificação; nenhum locus divergiu do texto citado no dossier (sem paragens nem adaptações). `split.py` NÃO foi corrido (congelado); edição manual em todas as cópias do repo.
+- **Revisão independente:** Agente 4 (Editor-Chefe) reviu o diff completo locus a locus — A1, A2, A4, A5, A6, E1, E2 e E2b APPROVED; A3 confirmado INTOCADO; zero colaterais (8 hunks em `index.html`, 2 em `linha-do-tempo.html`); HTML válido — **CLEARED FOR COMMIT**.
+- **Commit:** `cf72fcc` (main, push confirmado; 2 ficheiros, 12 inserções/10 supressões).
+- **Registo por locus (ficheiros tocados):**
+  - A1 («c. 2000–1800 a.C.», tabela `#consulta`): `index.html`.
+  - A2 (título `#eras` — «tempos das origens, sem data · os Patriarcas: c. 2000–1700 a.C. · datas tradicionais, aproximadas»): `index.html`.
+  - A4 (cartão do Judaísmo — «Aliança com Abraão (c. 2000–1800 a.C.)…»): `index.html`.
+  - A5 (`#arvore-abraao` — «c. 2000–1800 a.C. · A raiz comum»): `index.html`.
+  - A6 (Fontes de `#arvore-abraao` — «Abraão, c. 2000–1800 a.C. (cronologia tradicional aproximada);…», resto intacto): `index.html`.
+  - E1 (título `#eras` — «c. séc. XIII–XI a.C. · do Êxodo à era dos juízes»): `index.html`.
+  - E2 (marco do Êxodo — «c. 1270–1250 a.C. · datação baixa, estimada» + frase que regista a datação alta, c. 1446/1Rs 6,1): `index.html`, `linha-do-tempo.html`.
+  - E2b (NOVO — item «O Êxodo tem duas datações em disputa» na nota «Como ler as datas — com honestidade», com Merneptah c. 1208 e a variante da LXX, 440 → c. 1406): `index.html`, `linha-do-tempo.html`.
+  - A3 (bloco dos Patriarcas, modelo da casa): INTOCADO nos dois ficheiros, por decisão expressa.
+- **Verificação servida (4/dez/2026, descarga directa de www.linhadafe.com):** home (25.050.945 bytes) e `/linha-do-tempo` com todas as strings novas presentes («c. 2000–1800 a.C.» ×4 na home; E2 e E2b nos dois ficheiros) e todas as divergentes antigas a 0 («c. 1800 a.C.», «c. séc. XIX a.C.», «c. 1300 – 1000 a.C.», «c. 1250 a.C. · data tradicional»); A3 intacto no ar.
+- **Pendências:** Fase 0 fica INTEGRALMENTE executada (bloco de 8 + item 3). Fase 1 (fonte única/governação) — por decidir.
