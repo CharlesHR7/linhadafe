@@ -140,3 +140,9 @@ Mantido pelo Diretor-Geral, conforme o Protocolo de Governança (`~/workspace/PR
 - **Revisão:** dupla, sobre as fontes primárias e institucionais (texto de Santo André conferido em múltiplas fontes — EWTN/Arquidiocese de Nova Orleães e a impressão de 1914; temas de Santo Afonso conferidos nas edições tradicionais portuguesas da novena); referências bíblicas verificadas uma a uma; dias da semana de 2026 conferidos (30/nov = segunda-feira; 16/dez = quarta-feira; 24/dez = quinta-feira). Nenhum ponto doutrinal duvidoso — nada ficou em rascunho.
 - **Verificação servida (download + grep, após deploy):** `GET /novenas` → 200, com as âncoras e textos novos presentes (Santo André ×1, dias 1 e 9 da Novena de Natal ×1, “A Gruta de Belém”, jaculatória ×2 — abertura + Fontes); home servida com o mesmo conteúdo na secção embutida.
 - **Estado:** PUBLICADO E VERIFICADO NO AR. Item sazonal da fila consolidada (grupo Conteúdo em falta, ponto 3.4/§185) concluído.
+
+## 2026-12-05 — Agenda “A acontecer — próximos dias” (item 2.4): Alternativa B APROVADA com EXECUÇÃO da versão 1
+- **Decisão do proprietário:** “Aprovo a agenda híbrida — preparar e executar a versão 1” — 5/dez/2026, ~10:06.
+- **Âmbito autorizado:** o do parecer `auditoria/parecer-agenda-acontecer-home-2026-12-05.md` — bloco após a introdução do hero e antes da imagem/carrossel; janela de 14 dias; máximo de 5 itens; base litúrgica reutilizada do calendário existente (sem segunda cópia); sobreposição editorial datada para novenas/campanhas confirmadas; saída automática; versão 1 limitada à home.
+- **Pacote de execução:** `auditoria/pacote-execucao-agenda-2026-12-05.md` (especificação, registos editoriais da v1 com fontes, revisão dupla 4+6, manutenção mensal assumida pela equipa).
+- **Estado:** APROVADO — EM EXECUÇÃO (entrada de execução e verificação servida a registar na conclusão).
