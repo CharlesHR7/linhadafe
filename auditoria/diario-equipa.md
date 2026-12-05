@@ -69,3 +69,9 @@ Registo corrente das sessões da equipa permanente. O Diretor-Geral (Agente 0) c
 ## 2026-12-05 (sábado) — Agenda “A acontecer”: Alternativa B APROVADA com execução da v1
 - **Palavra do proprietário (~10:06):** “Aprovo a agenda híbrida — preparar e executar a versão 1” — a decisão pendente do parecer de hoje fecha-se com autorização de execução no âmbito recomendado (só a home; janela de 14 dias; máximo de 5 itens).
 - **Feito nesta corrida:** pacote de execução escrito (`auditoria/pacote-execucao-agenda-2026-12-05.md`); decisão registada; construção da v1 pelo Diretor-Geral com revisão dupla (Agentes 4 e 6) antes do commit; verificação servida por download + grep. Registo de execução na conclusão.
+
+## 2026-12-05 (sábado) — Agenda “A acontecer” v1 EXECUTADA e verificada no ar
+- **Construção:** bloco no hero (após a introdução, antes da imagem/carrossel), híbrido — base litúrgica partilhada do calendário (`window.LDF_FESTAS`, sem segunda cópia) + sobreposição editorial datada (Santo André, Novena de Natal, Coleta CNBB 12–13/dez confirmada na fonte). Commits `473b3d3` (registo/pacote) e `6a63fb5` (conteúdo, só `index.html`).
+- **Revisão dupla:** Agente 4 APROVADO sem correcções; Agente 6 APROVADO (observação cosmética de telemóvel corrigida no commit).
+- **Provas:** simulações com relógio em 5/9/17/24/25 de dezembro — todos os critérios de aceitação do parecer cumpridos, incluindo sobre os scripts extraídos do ficheiro servido; download + grep de linhadafe.com com todos os marcadores presentes.
+- **Manutenção:** mensal (~20–30 min, sessão de segunda-feira) + revisões de época; campanhas só com reconfirmação anual. Item 2.4 da fila CONCLUÍDO.

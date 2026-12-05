@@ -60,13 +60,14 @@
 - **O que é:** a página já não é órfã no sitemap nem no menu, mas nenhum link interno aponta para ela — todos apontam para a cópia embutida (`#novenas`). É a duplicação (1.1) em miniatura.
 - **O que precisa a seguir:** a parte de ligação resolve-se dentro da Opção A (2.1), **aprovada pelo proprietário em 4/dez/2026** e enfileirada para a sessão do Agente 6 de segunda-feira 7/dez; a parte de fundo (duas cópias da devoção) só se resolve com 1.1. Sem parecer separado necessário — registado para não se perder.
 
-### 2.4 Camada temporal de entrada — “A acontecer / Próximos dias” — **APROVADO COM EXECUÇÃO DA V1** (5/dez/2026)
+### 2.4 Camada temporal de entrada — “A acontecer / Próximos dias” — **EXECUTADO E VERIFICADO NO AR** (5/dez/2026, commit `6a63fb5`)
 - **Origem:** observação do proprietário — *“se eu entrar, não encontro de cara uma coisa que está bem aí para acontecer.”*
 - **O que é:** uma agenda curta e visível no topo da home, com o que está a decorrer e o que começa nos 14 dias seguintes (máximo de 5 itens), ligando para os destinos já existentes. Hoje deveria mostrar, entre outros: Santo André a decorrer até 24/dez, Imaculada a 8/dez, Guadalupe a 12/dez, a coleta da CNBB a 12–13/dez se confirmada para o ano, e a Novena de Natal a começar a 16/dez.
 - **Parecer:** `parecer-agenda-acontecer-home-2026-12-05.md` (§8 completo). Diagnóstico: o carrossel tem 14 slides e só mostra um de cada vez; o calendário e o aviso “Próxima data” estão longe da entrada e não representam intervalos nem campanhas. A camada nova é um índice temporal, não um substituto do carrossel.
 - **Classificação:** grupo **DESCOBERTA**, família da Opção A. Não é Opção B, não é Fase 2 e não depende da decisão-mãe 1.1 se a versão 1 ficar limitada à home e não for replicada pelas satélites.
 - **Recomendação da equipa:** Alternativa B — modelo híbrido: base litúrgica reutilizada do calendário existente + sobreposição editorial datada para novenas/campanhas; entrada, ordenação e saída automáticas; colocação após a introdução do hero e antes da imagem/carrossel; manutenção mensal breve, sem edição diária. Custo estimado: 2–4 dias de trabalho repartidos.
-- **Decisão do proprietário (5/dez/2026, ~10:06):** “Aprovo a agenda híbrida — preparar e executar a versão 1” — Alternativa B aprovada **com execução** no âmbito recomendado. Pacote: `pacote-execucao-agenda-2026-12-05.md`. Estado de execução e verificação servida: ver registo de decisões (entrada de execução).
+- **Decisão do proprietário (5/dez/2026, ~10:06):** “Aprovo a agenda híbrida — preparar e executar a versão 1” — Alternativa B aprovada **com execução** no âmbito recomendado. Pacote: `pacote-execucao-agenda-2026-12-05.md`.
+- **Executado (5/dez/2026):** v1 no ar na home — bloco híbrido (base litúrgica partilhada do calendário via `window.LDF_FESTAS`, sem segunda cópia + sobreposição editorial datada: Santo André, Novena de Natal, Coleta CNBB 12–13/dez); revisão dupla 4+6 aprovada; simulações de aceitação (5/9/17/24/25 dez) cumpridas também sobre o ficheiro servido; verificação por download + grep. Registo completo em `registo-decisoes.md`. Manutenção mensal da equipa (~20–30 min) + revisões de época; campanhas só com reconfirmação anual. **Nada resta deste item.**
 
 ---
 
