@@ -92,7 +92,7 @@
 
 ### 3.4 Litúrgico e devocional (Agentes 1, 4, 5)
 - **Salmos: 3 de 150** em texto completo; falta a introdução ao Saltério (géneros, estrutura, uso na Liturgia das Horas — que o site pratica).
-- **Novena de Santo André (30/nov–24/dez) por publicar** — hoje só existe no carrossel de notícias. **Novena de Natal (16–24/dez) mencionada mas não publicada.** `novenas.html` promete crescimento e entrega uma novena completa (S. José). Nota de sazonalidade: ambas as novenas têm janela litúrgica a decorrer ou iminente em dezembro — se o proprietário quiser alguma ainda neste ciclo, a palavra tem de vir antes do parecer de vaga genérico.
+- **Novenas de Santo André e de Natal — PUBLICADAS (5/dez/2026, commit `7bd027d`, verificadas no ar)** por decisão expressa do proprietário («A equipa prepara e publica as duas novenas», 5/dez ~09:03), dentro da curadoria plena de 28/nov. Detalhe no registo de decisões. `novenas.html` promete crescimento e entrega uma novena completa (S. José). Nota de sazonalidade: ambas as novenas têm janela litúrgica a decorrer ou iminente em dezembro — se o proprietário quiser alguma ainda neste ciclo, a palavra tem de vir antes do parecer de vaga genérico.
 - **Fila permanente do calendário litúrgico** (modelo das peças datadas já aprovadas): completar o ciclo de novenas por tempo litúrgico.
 
 ### 3.5 Reequilíbrios e correcções de marcação (Fase 2 — itens 10–15 da auditoria, §5) — **PARECER PENDENTE** (revisão dupla)
@@ -124,6 +124,13 @@ Estes itens **não são lacunas nem Fase 0**: são revisões de conteúdo existe
 ### 4.4 Itens estacionados de experiência — **ESTACIONADO**
 - **Carrossel de notícias: `aria-labels` desfasados em um** (acessibilidade). Achado menor, parqueado.
 - **O que precisa a seguir:** palavra do proprietário para desparquear, ou absorção num futuro pacote de acessibilidade do Agente 6 (a equipa pode propô-lo nesse parecer).
+
+### 4.5 Modo de aprendizagem gamificado (tipo Duolingo) no módulo de catequese — **PARECER PENDENTE — HORIZONTE LONGO** (registado 4/dez/2026, ~23:18)
+- **Origem:** ideia exploratória do proprietário, ao abrigo do Protocolo de Governança — *"considera também para o Linha da Fé no módulo de catequese"*; a mesma moldura de horizonte que ele deu à ideia gémea do lado do Hangar 101: **"para o final de tudo, lá no fim, quando o app já tiver consolidado"**. Frase exploratória não é autorização: o item entra em Etapa A e senta-se na fila, visível e **não iniciado**, até o turno normal da equipa o alcançar.
+- **O que é (a avaliar):** um modo de aprendizagem de formato gamificado aplicado à catequese — lições progressivas em doses pequenas, ciclos de revisão espaçada, verificações de conhecimento — sobre o material catequético existente (o Curso e os Fundamentos), não um produto novo ao lado.
+- **A questão central da avaliação (doutrinal/editorial, antes de qualquer desenho):** a catequese é **formação, não entretenimento**. O parecer §8 terá de dizer onde a mecânica de jogo **serve** a aprendizagem (memorização, hábito diário, revisão que fixa) e onde **trivializaria** o conteúdo (pontos e sequências sobre matéria sagrada, competição entre fiéis, recompensas como fim) — e se há uma forma que passe nesse crivo. A régua da casa governa (Cristo e a Igreja: Bíblia, S. Tomás, CIC); matéria de formação pede o cuidado da revisão dupla.
+- **Pré-condições declaradas:** pressupõe a casa consolidada — as decisões de estrutura (1.1, 1.3) e o lugar definitivo do Curso resolvidos. Sem data, sem urgência, sem qualquer trabalho preparatório fora do turno.
+- **O que precisa a seguir:** nada agora. Quando o turno normal da equipa chegar a este item: parecer §8 conjunto (Agentes 1 e 2 no fundo doutrinal/catequético, 4 na revisão, 5 e 6 na forma e na viabilidade) → decisão do proprietário.
 
 ---
 
