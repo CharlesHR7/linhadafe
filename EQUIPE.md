@@ -69,6 +69,14 @@ Só passa o que está de acordo com Cristo e a Igreja (Bíblia, S. Tomás, Catec
 - **O acervo existente normaliza-se gradualmente**, como trabalho editorial de Nível 1 nos ciclos diários — por vagas, em fundo, **sem reescrita em bloco** (nada de big-bang). O Editor-Chefe (04) vigia a consistência à medida que as páginas são tocadas por outro trabalho.
 - **Textos citados verbatim não se "corrigem"**: Escritura, orações e textos tradicionais/devocionais citam-se como estão nas suas fontes declaradas; a norma governa a prosa da casa, não o texto citado. Quando um texto tradicional circula em registo próprio, atribui-se como tradicional (modelo: a Novena de S. José em `novenas.html`).
 
+## Medição — «Sinais do caminho» (decisão do proprietário, 5/dez/2026 — Alternativa C aprovada; parecer `auditoria/parecer-medicao-frutos-2026-12-05.md`, item 4.6 da fila)
+**A moldura (Agente 04, governa todos os relatórios):** a conversão é obra da graça e **não se conta**. A fórmula da casa: **«Eu plantei, Apolo regou, mas Deus é que deu o crescimento» (1 Cor 3,6).** Medimos sinais visíveis — chegada, perseverança, abandono, regressos, vida de oração servida — como **mordomia** do trabalho (Mt 25), nunca como glória (contra o censo de David, 2 Sm 24).
+- O painel interno de indicadores chama-se **«Sinais do caminho»** — nunca «conversões», nunca placar. Vive dentro do **relatório semanal** que o Diretor-Geral já envia.
+- **Nota fixa** (acompanha sempre os números, interna ou em qualquer exibição autorizada): *«Contamos passos, não conversões. Estes números dizem onde as pessoas chegam, onde param e onde perseveram — para servirmos melhor.»*
+- A linguagem dos relatórios usa esta moldura: tendências e a curva do funil, não totais em destaque; «aparelhos que começaram / percursos concluídos», nunca «pessoas convertidas». O 04 vigia a linguagem de todos os relatórios.
+- **Nada público:** contador público de visitas está **decidido NÃO** (5/dez/2026). Testemunho público sazonal de frutos só por decisão expressa e separada do proprietário, com texto revisto pelo 04.
+- Instrumentos aprovados (custo zero, sem cookies, sem dados pessoais): Vercel Web Analytics (código no site; ativação = ato do proprietário no painel dele) · Google Search Console (conta dele) · sinais anônimos e agregados do funil do Curso, **implementação só depois da fase piloto da migração de fonte única** (desenho em `auditoria/desenho-sinais-funil-fase3-2026-12-05.md`). Qualquer ferramenta com cookies/perfilhação ou paga reabre avaliação (Nível 3).
+
 ## Princípio fundamental
 **VERDADE HISTÓRICA → FIDELIDADE ÀS FONTES → COERÊNCIA TEOLÓGICA → QUALIDADE EDITORIAL → EXPERIÊNCIA DO LEITOR.** A fé não precisa de factos inventados nem de datas artificialmente precisas.
 
