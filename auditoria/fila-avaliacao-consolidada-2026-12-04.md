@@ -16,21 +16,21 @@
 
 ## 1. ESTRUTURA
 
-### 1.1 Fonte única de verdade (governação do hub × satélites) — **DECISÃO PENDENTE** (decisão de governação, §5 item 17 da auditoria; núcleo da Fase 1)
-- **O que é:** o site está publicado duas vezes (duplicação hub × satélites re-medida em 98,3–99,1%); as três cópias do hub já divergiram (md5 diferentes); `split.py` está congelado e o repo é, de facto, a fonte viva. Falta a decisão formal: gerar as satélites a partir de uma fonte, ou satélites como páginas canónicas e hub como índice — e trazer o pipeline para dentro do repo.
+### 1.1 Fonte única de verdade (governação do hub × satélites) — **DECIDIDO — EM EXECUÇÃO** (decisão do proprietário, 5/dez/2026, ~10:59; núcleo da Fase 1)
+- **O que é:** o site está publicado duas vezes (duplicação hub × satélites re-medida em 98,3–99,1%); as três cópias do hub já divergiram (md5 diferentes); `split.py` está congelado e o repo é, de facto, a fonte viva.
 - **Fundamento:** Missão 1, P1 (CRÍTICO) e P9; parecer da Fase 0 (sugestão §12 do Agente 6, ALTA); parecer estrutural, E1 (CRÍTICO).
-- **O que precisa a seguir:** palavra do proprietário sobre o modelo de fonte única. É a **pré-condição** dos itens 1.2 (Opção B), 2.2 parcial e 4.1 — sem ela, qualquer harmonização faz-se duas vezes.
-- **Nota de reconciliação:** a regra provisória ("pipeline congelado; repo = fonte viva") já foi adoptada como condição da Fase 0 e praticada nas duas execuções de 4/dez; o que falta é a decisão definitiva da Fase 1, não a regra de emergência.
+- **Decisão do proprietário (5/dez/2026):** o **repositório é a fonte única e viva** do site; a regra provisória torna-se permanente; o **`split.py` está definitivamente aposentado** (arquivado fora do repo, não apagado). Modelo: satélites como páginas canónicas; a home deixa de embutir cópias e passa a ligar às canónicas.
+- **Execução em movimento:** plano por fases em `auditoria/plano-migracao-fonte-unica-2026-12-05.md` — Fase 0 (inventário/mapa/salvaguardas, sem tocar no site) → piloto (`d-sebastiao`) → uma satélite de cada vez → fecho. Backup, reversibilidade, revisão dupla onde o conteúdo é tocado, verificação servida e registo antes/depois em cada fase; divergência de fundo entre cópias = paragem e escalonamento. Desbloqueia 1.2 (preparação), 2.3 (fundo) e 4.1.
 
-### 1.2 Opção B do parecer estrutural — harmonização dos três sistemas (Partes × Curso × menu) — **DECISÃO PENDENTE** (preparar ou estacionar)
+### 1.2 Opção B do parecer estrutural — harmonização dos três sistemas (Partes × Curso × menu) — **DECIDIDO — PREPARAÇÃO AGENDADA** (5/dez/2026, na Fase 1, após a migração de fonte única)
 - **O que é:** declarar a hierarquia entre os três sistemas de organização, reordenar fisicamente o documento por uma ordem declarada, fundir os pares duplicados (`santos`/`santos-guia`, `concilios`/`concilios-guia`) num verbete canónico com remissão, reforçar a Parte II (4 verbetes contra 44 secções "Fundamentos" fora dela) por remissões, e trazer os módulos 7–8 do Curso para junto do percurso. Resolve E4, E5, E6, E8 do parecer estrutural.
 - **Fundamento:** parecer estrutural (Alternativa B); corresponde às Fases 1–2 do plano da Missão 1.
-- **O que precisa a seguir:** (a) decisão do proprietário — mandar preparar o parecer de execução ou estacionar; (b) se preparar: só depois da decisão 1.1 (fonte única).
+- **Decisão do proprietário (5/dez/2026):** a Opção B será **PREPARADA dentro da Fase 1, depois de a migração de fonte única (1.1) assentar**. Preparação = plano/parecer de execução, reportado no relatório diário — **não é execução silenciosa da harmonização**.
 
-### 1.3 Opção C do parecer estrutural = Fase 4 da auditoria — reestruturação em URLs próprias — **DECISÃO PENDENTE** (registar como decisão estratégica futura)
+### 1.3 Opção C do parecer estrutural = Fase 4 da auditoria — reestruturação em URLs próprias — **REGISTADO COMO FUTURO ESTRATÉGICO** (5/dez/2026 — sem trabalho, sem data)
 - **O que é:** cada tópico com a sua página; a home vira portal. Resolve de raiz E1–E5 e E7. Custo estimado na Missão 1: 4–8 semanas faseadas. **Decisão exclusivamente do proprietário.**
 - **Fundamento:** parecer estrutural (Alternativa C); Missão 1, §7 Fase 4.
-- **O que precisa a seguir:** apenas o registo formal como decisão futura, sem data — a equipa recomenda julgá-la depois, com dados de visitas (quantas chegam, por onde entram), não com impressões.
+- **Decisão do proprietário (5/dez/2026):** registada como **futuro estratégico**, tal como recomendado — julga-se mais tarde, com dados de visitas (quantas chegam, por onde entram), não com impressões. Nenhum trabalho preparatório fora do turno.
 
 ### 1.4 Fase 2 da auditoria — reequilíbrios com revisão dupla (âmbito geral) — **PARECER PENDENTE**
 - **O que é:** o pacote de reequilíbrios da §5 da auditoria (itens 10–15) enquanto fase: Pio XII/`guerras-mundiais`, sombra da evangelização em `jesuitas-brasil`, elenco da abolição em `escravidao`, verbetes da Parte I, normalização de citações, links do Catecismo em português. Os itens individuais estão detalhados no grupo 3 (Conteúdo). Como **fase**, nunca foi aprovada.
@@ -39,7 +39,7 @@
 ### 1.5 Manutenção estrutural de fundo (git, CSS, verificações) — **PARECER PENDENTE**
 - **O que é:** `.git` com 107 MB em 8 commits e crescimento de ~25 MB por commit do vigia diário sobre o ficheiro monolítico; CSS de ~85 KB duplicado byte a byte em 6 ficheiros; nenhuma verificação automática pré-deploy (a integridade actual depende de cuidado manual). Inclui a recomendação da Missão 1 (§8.2) de avaliar a migração dos destaques de notícias para fora do ficheiro monolítico.
 - **Fundamento:** Missão 1, P9 e §8.
-- **O que precisa a seguir:** parecer do Agente 6 dentro da Fase 1 (depende de 1.1); nenhuma urgência declarada, mas o custo cresce com cada publicação diária.
+- **O que precisa a seguir:** parecer do Agente 6 dentro da Fase 1 (a dependência de 1.1 resolveu-se com a decisão de 5/dez/2026; a questão do pipeline fecha-se com a aposentadoria definitiva do `split.py` — não há pipeline para trazer para o repo); nenhuma urgência declarada, mas o custo cresce com cada publicação diária.
 
 ---
 
@@ -56,9 +56,9 @@
 - **Estado:** diagnóstico verificado (`/favicon.ico` → 404; ícone só como URIs `data:`, que o Google não usa); inicialmente atribuído à segunda-feira, foi antecipado pelo proprietário ("Pode fazer o favicon junto") e executado na corrida da Opção A: ficheiros reais da marca na raiz (`favicon.ico` 16/24/32/48, SVG, PNG 16/32/48/192/512, apple-touch-icon) e as 6 páginas a apontar para os URLs reais da raiz. Verificação servida: `/favicon.ico` 200 com os tamanhos dentro. Corresponde a E10 do parecer estrutural.
 - **O que precisa a seguir:** nada. O Google só actualiza o resultado na próxima indexação (dias) — fora do controlo da equipa.
 
-### 2.3 `/novenas` órfã funcional — **parte de ligação EXECUTADA dentro de 2.1** (4/dez, commit `3c18e70`); parte de fundo pendente de 1.1
+### 2.3 `/novenas` órfã funcional — **parte de ligação EXECUTADA dentro de 2.1** (4/dez, commit `3c18e70`); parte de fundo EM RESOLUÇÃO pela migração de fonte única (1.1, decidida 5/dez)
 - **O que é:** a página já não é órfã no sitemap nem no menu, mas nenhum link interno aponta para ela — todos apontam para a cópia embutida (`#novenas`). É a duplicação (1.1) em miniatura.
-- **O que precisa a seguir:** a parte de ligação resolve-se dentro da Opção A (2.1), **aprovada pelo proprietário em 4/dez/2026** e enfileirada para a sessão do Agente 6 de segunda-feira 7/dez; a parte de fundo (duas cópias da devoção) só se resolve com 1.1. Sem parecer separado necessário — registado para não se perder.
+- **O que precisa a seguir:** a parte de fundo (duas cópias da devoção) resolve-se com a migração de fonte única (1.1), decidida a 5/dez/2026 — a fase da satélite `novenas.html` é a última do plano (Fase 5), por sazonalidade. Sem parecer separado necessário — registado para não se perder.
 
 ### 2.4 Camada temporal de entrada — “A acontecer / Próximos dias” — **EXECUTADO E VERIFICADO NO AR** (5/dez/2026, commit `6a63fb5`)
 - **Origem:** observação do proprietário — *“se eu entrar, não encontro de cara uma coisa que está bem aí para acontecer.”*
@@ -117,9 +117,9 @@ Estes itens **não são lacunas nem Fase 0**: são revisões de conteúdo existe
 
 ## 4. EXPERIÊNCIA
 
-### 4.1 Extracção das imagens da home (25 MB → ~2–3 MB de HTML) — **PARECER PENDENTE** (Degrau 2 da Fase 1)
+### 4.1 Extracção das imagens da home (25 MB → ~2–3 MB de HTML) — **DESBLOQUEADO** (1.1 decidido 5/dez/2026; arranca após a migração de fonte única)
 - **O que é:** 52 imagens em base64 são 91,2% do `index.html`; transferência real ~17,7 MB, ~15–20 s em 4G antes de renderizar. Extrair para ficheiros (WebP, `srcset`, dimensões, lazy), com cache longo para `/assets/*`. É E3 (ALTO) do parecer estrutural e a maior vitória única de performance do projecto.
-- **O que precisa a seguir:** parecer do Agente 6 (com o Agente 5) dentro da Fase 1; depende de 1.1 (fonte única) para não se fazer duas vezes. **Pré-condição da Vaga 5 visual (4.3):** nada de novo entra em base64.
+- **O que precisa a seguir:** parecer do Agente 6 (com o Agente 5) dentro da Fase 1; a dependência de 1.1 está **resolvida pela decisão de 5/dez/2026** — o trabalho arranca quando a migração de fonte única fechar (plano `auditoria/plano-migracao-fonte-unica-2026-12-05.md`, Fase 6), para não se fazer duas vezes. **Pré-condição da Vaga 5 visual (4.3):** nada de novo entra em base64.
 
 ### 4.2 Legendas, créditos e moldura das satélites — **PARECER PENDENTE** (Degrau 2 da Fase 1, pacote do Agente 5)
 - **O que é:** 57 `<figure>` e só 12 `<figcaption>`; 1 único crédito de imagem explícito em todo o acervo; a Primeira Missa de Meirelles (1861) nunca declarada como reconstrução romântica oitocentista; dourado `--gold:#a07d1c` abaixo de 4,5:1 em texto pequeno; sem botão voltar-ao-topo; satélites sem moldura completa (header/footer/ARIA) — a parte de navegação das satélites está em E7/Opção A (2.1), a parte de legenda/crédito está aqui.
@@ -153,9 +153,9 @@ Estes itens **não são lacunas nem Fase 0**: são revisões de conteúdo existe
 - **O que é:** o título promete heróis; os heróis são 11 verbetes da Parte III numa obra cuja massa é catequese e apologética (44 "Fundamentos" + 25 "Aprofundamento"). Não é defeito de conteúdo — é tensão entre a promessa da porta e a casa real.
 - **O que precisa a seguir:** palavra expressa do proprietário (decisão nº 4 do parecer estrutural). Nenhuma das resoluções possíveis (mudar a promessa, crescer a Parte III, declarar o âmbito) se prepara sem ele dizer que quer mexer nisto.
 
-### 5.3 Norma linguística declarada — **DECISÃO PENDENTE** (decisão de governação, §5 item 16 da auditoria)
-- **O que é:** norma híbrida não declarada — predomina PT-PT ("facto" ×44, "telemóvel") mas irrompe PT-BR sem critério ("no celular", "você"); o próprio roteiro do Terço muda de registo. A equipa recomendou na auditoria **PT-BR** (o público é brasileiro); a decisão é do proprietário.
-- **O que precisa a seguir:** declaração do proprietário; depois, uniformização progressiva (texto novo desde a declaração; acervo antigo por vagas, em fundo — esforço médio-grande estimado na auditoria, 4–8 semanas em fundo). Inclui verificar a originalidade do registo do roteiro do Terço e atribuí-lo como tradicional, como `novenas.html` já faz com a Novena de S. José.
+### 5.3 Norma linguística declarada — **DECIDIDO: PT-BR** (proprietário, 5/dez/2026 — em vigor; normalização gradual em curso)
+- **O que é:** norma híbrida não declarada — predomina PT-PT ("facto" ×44, "telemóvel") mas irrompe PT-BR sem critério ("no celular", "você"); o próprio roteiro do Terço muda de registo. A equipa recomendou na auditoria **PT-BR** (o público é brasileiro).
+- **Decisão do proprietário (5/dez/2026):** **a norma da casa é o português do Brasil**, com efeitos imediatos. Texto novo nasce em PT-BR; o acervo normaliza-se **gradualmente** como trabalho editorial de Nível 1 nos ciclos diários (estimativa da auditoria: 4–8 semanas em fundo) — **sem reescrita em bloco**. A norma está escrita na carta (`EQUIPE.md`, secção «Norma linguística»). Inclui verificar a originalidade do registo do roteiro do Terço e atribuí-lo como tradicional, como `novenas.html` já faz com a Novena de S. José. Textos citados verbatim (Escritura, orações tradicionais) não se "corrigem" para a norma.
 
 ### 5.4 Verbete de S. Francisco Xavier — **ESTACIONADO**
 - **O que é:** entrada sobre S. Francisco Xavier parqueada (sem parecer emitido; sem fundamentação registada além do parqueamento).
@@ -188,8 +188,8 @@ Estes itens **não são lacunas nem Fase 0**: são revisões de conteúdo existe
 
 ## 8. ORDEM SUGERIDA DE ATAQUE (recomendação do Diretor-Geral — não é decisão)
 
-1. **Decisões rápidas dele (uma sessão):** Opção A (2.1) · preparar/estacionar a Opção B (1.2) · registar a Opção C como futura (1.3) · norma linguística (5.3). As tensões de identidade (5.1, 5.2) só quando ele quiser.
-2. **A decisão-mãe:** fonte única (1.1) — destrava 1.2, 4.1 e metade de tudo o resto.
+1. **Decisões rápidas dele (uma sessão):** Opção A (2.1) — FEITA 4/dez · Opção B (1.2), Opção C (1.3) e norma linguística (5.3) — **FEITAS 5/dez/2026** (B: preparar na Fase 1 pós-migração · C: futuro estratégico · 5.3: PT-BR em vigor). As tensões de identidade (5.1, 5.2) só quando ele quiser.
+2. **A decisão-mãe:** fonte única (1.1) — **DECIDIDA 5/dez/2026**; migração em execução por fases (plano próprio) — destrava 1.2 (preparação), 2.3 (fundo) e 4.1.
 3. **Pareceres a preparar pela equipa (Etapa A), por esta ordem:** Fase 1 completa (1.1 + 2.1 + 4.1 + 4.2 + 1.5) → reequilíbrios da Fase 2 por sub-pacote (3.5) → Vaga 1 bíblica (3.1) → restantes vagas por área (3.2, 3.3, 3.4) → visual (4.3, depois de 4.1).
 4. **Sazonalidade a vigiar:** novenas de Santo André e de Natal (3.4) têm janela em dezembro — se forem para avançar neste ciclo, a decisão precede a ordem genérica acima.
 
