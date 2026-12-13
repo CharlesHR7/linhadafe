@@ -192,6 +192,7 @@ Estes itens **não são lacunas nem Fase 0**: são revisões de conteúdo existe
 - **Execução (5/dez/2026):** **Fase 1 — código no ar:** script do Vercel Web Analytics (snippet oficial HTML: shim `window.va` + `/_vercel/insights/script.js`) nas 6 páginas públicas, commit `2da5d11`, **verificação servida** (6/6 páginas servem 200 com o snippet). Inerte até à **ativação no painel Vercel = ato do proprietário** (passo-a-passo de 1 minuto em `auditoria/actos-proprietario-medicao-2026-12-05.md`) — **PENDENTE dele**. **Fase 2 — Search Console:** método recomendado preparado (propriedade de Domínio + TXT no DNS; alternativa: prefixo do URL + etiqueta HTML colocada pela equipa) no mesmo ficheiro de atos — verificação é ato dele na conta Google. **Fase 3 — DESENHO apenas:** `auditoria/desenho-sinais-funil-fase3-2026-12-05.md` (sinais anônimos e agregados: `curso_inicio`/`curso_modulo`/`curso_concluido`, novenas, Terço, leitura do NT, cliques da agenda; emissão só em transições; transporte por preferência). **Dependência registada: a implementação da Fase 3 só corre depois da fase piloto da migração de fonte única (item 1.1).**
 - **Moldura em vigor:** secção «Medição — Sinais do caminho» escrita na carta `EQUIPE.md` (1 Cor 3,6 + nota fixa «Contamos passos, não conversões…»); os relatórios semanais passam a usar essa linguagem e a secção «Sinais do caminho» quando houver dados.
 - **O que precisa a seguir:** os dois atos curtos do proprietário (ativação Vercel; verificação Search Console) — sem prazo; a Fase 3 aguarda a dependência 1.1. Nada público, nenhum gasto.
+- **Actualização 11/dez/2026 (ciclo diário, metas M-1 do plano v2):** Search Console **JÁ VERIFICADO** (propriedade de Domínio existente desde 28/nov; «verified owner» via domain name provider — M-1.2/M-1.3 cumpridas por antecipação; primeiros sinais: 10 cliques, 10 páginas indexadas). Pedido de re-indexação do favicon tentado 2× a 11/dez — **recusado pelo Google** («try again later»); nova tentativa em ciclo posterior. Ativação do Vercel Web Analytics **BLOQUEADA por falta de login guardado do Vercel na sessão** — aguarda o proprietário iniciar sessão uma vez. Cópia à Reitoria da Basílica (M-1.5): submetida no formulário «Contato com o Reitor» com o texto exacto aprovado — **entrega NÃO CONFIRMADA** pelo site (sem mensagem de sucesso); não repetir sem saber se chegou. Registo completo no diário da equipa, entrada de 11/dez/2026.
 
 ### 4.7 Fluxo e cativação — nenhum beco sem saída — **DIRECTIVA DO PROPRIETÁRIO (5/dez/2026, ~11:38) — EM EXECUÇÃO nos ciclos diários (Níveis 1–2)**
 - **Origem:** directiva do proprietário — «Tornar os assuntos interessantes e cativantes, de forma que as pessoas se interessem e queiram saber mais e buscar mais. […] Se o site não propuser um fluxo onde isso ocorra, o trabalho fica perdido.» Escrita na carta como **princípio permanente «Cativar e Conduzir»** (`EQUIPE.md`): (a) cada assunto apresentado para despertar interesse e vontade de ir mais longe — sem clickbait, sem comprometer verdade/fontes/régua; (b) **fluxo**: cada página/tópico entrega um próximo passo natural (relacionados, Curso, novena da época, agenda).
@@ -274,3 +275,21 @@ Estes itens **não são lacunas nem Fase 0**: são revisões de conteúdo existe
 **Nada foi implementado. Esta fila é o mapa do que falta avaliar e decidir — daqui seguimos, item a item, pela ordem que o proprietário aprovar.**
 
 — Diretor-Geral (Agente 0), Equipa A Linha da Fé · 4/dez/2026
+
+---
+
+## ADENDA — 10/dez/2026
+
+- **Série "Antífonas do Ó" (17–23/dez) — PARECER A PREPARAR:** sugestão do vigia editorial de 10/dez (hoje as Antífonas só aparecem mencionadas nas referências do Advento, sem peça própria). O proprietário aprovou a preparação do parecer em 10/dez/2026 ("Ok"). Âmbito do parecer: formato (peça única vs. série curta diária 17–23/dez), fontes litúrgicas primárias, encaixe na agenda do Advento/Novena de Natal e custo editorial. Parecer ≠ publicação: a decisão de executar é dele, depois de ler o parecer.
+
+---
+
+## ADENDA — 11/dez/2026
+
+- **Tema "A sexualidade conjugal segundo o Catecismo" — PARECER A AVALIAR (item novo, origem: o proprietário):** em 11/dez/2026, conversa com o proprietário sobre o ensino do CIC nesta matéria (fins do acto conjugal — CIC 2362–2363, 2366, 2369; continência periódica/tabelinha — CIC 2368, 2370; distinção preparação vs. substituição do acto; CIC 2352). O proprietário aprovou registar o tema para a equipa avaliar («Sim, regista como tema para a equipa avaliar»). Âmbito do parecer: peça formativa única vs. série curta; fontes primárias (CIC, Humanae Vitae, Familiaris Consortio); tom sóbrio e formativo da casa, sem sensacionalismo nem detalhe desnecessário; encaixe editorial (área de família/moral). Parecer ≠ publicação: tema sensível — a decisão de executar e o corte final são dele.
+
+---
+
+## ADENDA — 13/dez/2026
+
+- **«Antífonas do Ó» (17–23/dez) — PARECER ENTREGUE (meta M-5.1 cumprida na data):** parecer em `auditoria/parecer-antifonas-do-o-2026-12-13.md` (formato §8; ouvidos 01, 02, 04, 06, 07, 08). Verificado: hoje as Antífonas têm apenas a menção (correcta, 17–23) dentro da secção do Advento — sem peça própria; a janela 17–23/dez corre dentro da Novena de Natal (16–24/dez). **Recomendação: Alternativa C — híbrida** (peça única completa até à manhã de 17/dez + entrada na agenda «A acontecer» + remissão cruzada com a Novena de Natal + 7 stories, um por dia, em pacote único revisto). **Estado: PARECER ENTREGUE — DECISÃO PENDENTE (D-2 do plano v2, antes de 17/dez).** Nada escrito para o site nem publicado.
